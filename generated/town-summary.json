@@ -5,17 +5,17 @@
   "metrics": {
     "homes": 24,
     "roads": 6,
-    "festivals": 23,
-    "contributions": 30162,
+    "festivals": 24,
+    "contributions": 30386,
     "source": "github-public",
-    "commits": 28300,
-    "issues": 487,
-    "pullRequests": 1082,
+    "commits": 28514,
+    "issues": 489,
+    "pullRequests": 1091,
     "reviews": 204
   },
   "checkpoints": [
     4,
-    21.972432432432434,
+    22.306593406593407,
     27.3
   ],
   "events": [
@@ -23,15 +23,15 @@
       "time": 0,
       "type": "public-activity-summary",
       "data": {
-        "commits": 28300,
-        "issues": 487,
-        "pullRequests": 1082,
+        "commits": 28514,
+        "issues": 489,
+        "pullRequests": 1091,
         "reviews": 204,
         "scope": "aggregate-context; no date attribution"
       }
     },
     {
-      "time": 6.796756756756757,
+      "time": 6.393406593406594,
       "type": "town-building",
       "date": "2026-02-09",
       "value": 1,
@@ -41,13 +41,13 @@
       }
     },
     {
-      "time": 6.796756756756757,
+      "time": 6.393406593406594,
       "type": "road",
       "date": "2026-02-09",
       "value": 0
     },
     {
-      "time": 9.08,
+      "time": 8.714285714285714,
       "type": "town-building",
       "date": "2026-03-14",
       "value": 25,
@@ -57,13 +57,13 @@
       }
     },
     {
-      "time": 9.08,
+      "time": 8.714285714285714,
       "type": "road",
       "date": "2026-03-14",
       "value": 1
     },
     {
-      "time": 11.77837837837838,
+      "time": 11.457142857142857,
       "type": "town-building",
       "date": "2026-04-22",
       "value": 49,
@@ -73,23 +73,23 @@
       }
     },
     {
-      "time": 11.77837837837838,
+      "time": 11.457142857142857,
       "type": "road",
       "date": "2026-04-22",
       "value": 2
     },
     {
-      "time": 11.985945945945947,
+      "time": 11.66813186813187,
       "type": "festival",
       "date": "2026-04-25",
       "value": 31,
       "data": {
-        "column": 21,
+        "column": 20,
         "streak": 4
       }
     },
     {
-      "time": 12.124324324324325,
+      "time": 11.80879120879121,
       "type": "town-building",
       "date": "2026-04-27",
       "value": 73,
@@ -99,13 +99,13 @@
       }
     },
     {
-      "time": 12.124324324324325,
+      "time": 11.80879120879121,
       "type": "road",
       "date": "2026-04-27",
       "value": 3
     },
     {
-      "time": 12.331891891891894,
+      "time": 12.019780219780221,
       "type": "town-building",
       "date": "2026-04-30",
       "value": 97,
@@ -115,13 +115,13 @@
       }
     },
     {
-      "time": 12.331891891891894,
+      "time": 12.019780219780221,
       "type": "road",
       "date": "2026-04-30",
       "value": 4
     },
     {
-      "time": 12.747027027027029,
+      "time": 12.441758241758244,
       "type": "town-building",
       "date": "2026-05-06",
       "value": 121,
@@ -131,13 +131,13 @@
       }
     },
     {
-      "time": 12.747027027027029,
+      "time": 12.441758241758244,
       "type": "road",
       "date": "2026-05-06",
       "value": 5
     },
     {
-      "time": 12.954594594594596,
+      "time": 12.652747252747254,
       "type": "town-building",
       "date": "2026-05-09",
       "value": 145,
@@ -147,17 +147,17 @@
       }
     },
     {
-      "time": 12.954594594594596,
+      "time": 12.652747252747254,
       "type": "festival",
       "date": "2026-05-09",
       "value": 40,
       "data": {
-        "column": 23,
+        "column": 22,
         "streak": 2
       }
     },
     {
-      "time": 15.307027027027027,
+      "time": 15.043956043956046,
       "type": "town-building",
       "date": "2026-06-12",
       "value": 169,
@@ -167,7 +167,7 @@
       }
     },
     {
-      "time": 15.791351351351354,
+      "time": 15.536263736263738,
       "type": "town-building",
       "date": "2026-06-19",
       "value": 193,
@@ -177,7 +177,7 @@
       }
     },
     {
-      "time": 15.99891891891892,
+      "time": 15.747252747252748,
       "type": "town-building",
       "date": "2026-06-22",
       "value": 217,
@@ -187,7 +187,7 @@
       }
     },
     {
-      "time": 17.175135135135136,
+      "time": 16.942857142857143,
       "type": "town-building",
       "date": "2026-07-09",
       "value": 241,
@@ -197,17 +197,17 @@
       }
     },
     {
-      "time": 17.313513513513513,
+      "time": 17.083516483516483,
       "type": "festival",
       "date": "2026-07-11",
       "value": 23,
       "data": {
-        "column": 32,
+        "column": 31,
         "streak": 4
       }
     },
     {
-      "time": 17.451891891891893,
+      "time": 17.224175824175823,
       "type": "town-building",
       "date": "2026-07-13",
       "value": 265,
@@ -217,7 +217,7 @@
       }
     },
     {
-      "time": 17.521081081081082,
+      "time": 17.294505494505493,
       "type": "town-building",
       "date": "2026-07-14",
       "value": 289,
@@ -227,7 +227,7 @@
       }
     },
     {
-      "time": 17.521081081081082,
+      "time": 17.294505494505493,
       "type": "town-building",
       "date": "2026-07-14",
       "value": 313,
@@ -237,7 +237,7 @@
       }
     },
     {
-      "time": 17.521081081081082,
+      "time": 17.294505494505493,
       "type": "town-building",
       "date": "2026-07-14",
       "value": 337,
@@ -247,7 +247,7 @@
       }
     },
     {
-      "time": 17.59027027027027,
+      "time": 17.364835164835164,
       "type": "town-building",
       "date": "2026-07-15",
       "value": 361,
@@ -257,7 +257,7 @@
       }
     },
     {
-      "time": 17.59027027027027,
+      "time": 17.364835164835164,
       "type": "town-building",
       "date": "2026-07-15",
       "value": 385,
@@ -267,7 +267,7 @@
       }
     },
     {
-      "time": 17.59027027027027,
+      "time": 17.364835164835164,
       "type": "town-building",
       "date": "2026-07-15",
       "value": 409,
@@ -277,7 +277,7 @@
       }
     },
     {
-      "time": 17.59027027027027,
+      "time": 17.364835164835164,
       "type": "town-building",
       "date": "2026-07-15",
       "value": 433,
@@ -287,7 +287,7 @@
       }
     },
     {
-      "time": 17.59027027027027,
+      "time": 17.364835164835164,
       "type": "town-building",
       "date": "2026-07-15",
       "value": 457,
@@ -297,7 +297,7 @@
       }
     },
     {
-      "time": 17.59027027027027,
+      "time": 17.364835164835164,
       "type": "town-building",
       "date": "2026-07-15",
       "value": 481,
@@ -307,7 +307,7 @@
       }
     },
     {
-      "time": 17.59027027027027,
+      "time": 17.364835164835164,
       "type": "town-building",
       "date": "2026-07-15",
       "value": 505,
@@ -317,7 +317,7 @@
       }
     },
     {
-      "time": 17.65945945945946,
+      "time": 17.435164835164834,
       "type": "town-building",
       "date": "2026-07-16",
       "value": 529,
@@ -327,7 +327,7 @@
       }
     },
     {
-      "time": 17.65945945945946,
+      "time": 17.435164835164834,
       "type": "town-building",
       "date": "2026-07-16",
       "value": 553,
@@ -337,190 +337,200 @@
       }
     },
     {
-      "time": 17.797837837837836,
+      "time": 17.575824175824174,
       "type": "festival",
       "date": "2026-07-18",
       "value": 731,
       "data": {
-        "column": 33,
+        "column": 32,
         "streak": 6
       }
     },
     {
-      "time": 18.282162162162162,
+      "time": 18.068131868131868,
       "type": "festival",
       "date": "2026-07-25",
-      "value": 471,
+      "value": 469,
+      "data": {
+        "column": 33,
+        "streak": 7
+      }
+    },
+    {
+      "time": 18.56043956043956,
+      "type": "festival",
+      "date": "2026-08-01",
+      "value": 1048,
       "data": {
         "column": 34,
         "streak": 7
       }
     },
     {
-      "time": 18.766486486486485,
+      "time": 19.052747252747253,
       "type": "festival",
-      "date": "2026-08-01",
-      "value": 1049,
+      "date": "2026-08-08",
+      "value": 565,
       "data": {
         "column": 35,
         "streak": 7
       }
     },
     {
-      "time": 19.25081081081081,
+      "time": 19.545054945054947,
       "type": "festival",
-      "date": "2026-08-08",
-      "value": 565,
+      "date": "2026-08-15",
+      "value": 1611,
       "data": {
         "column": 36,
         "streak": 7
       }
     },
     {
-      "time": 19.735135135135135,
+      "time": 20.037362637362637,
       "type": "festival",
-      "date": "2026-08-15",
-      "value": 1611,
+      "date": "2026-08-22",
+      "value": 1866,
       "data": {
         "column": 37,
         "streak": 7
       }
     },
     {
-      "time": 20.21945945945946,
+      "time": 20.529670329670328,
       "type": "festival",
-      "date": "2026-08-22",
-      "value": 1866,
+      "date": "2026-08-29",
+      "value": 564,
       "data": {
         "column": 38,
         "streak": 7
       }
     },
     {
-      "time": 20.703783783783784,
+      "time": 21.021978021978022,
       "type": "festival",
-      "date": "2026-08-29",
-      "value": 564,
+      "date": "2026-09-05",
+      "value": 447,
       "data": {
         "column": 39,
         "streak": 7
       }
     },
     {
-      "time": 21.188108108108107,
+      "time": 21.514285714285712,
       "type": "festival",
-      "date": "2026-09-05",
-      "value": 447,
+      "date": "2026-09-12",
+      "value": 890,
       "data": {
         "column": 40,
         "streak": 7
       }
     },
     {
-      "time": 21.672432432432434,
+      "time": 22.006593406593407,
       "type": "festival",
-      "date": "2026-09-12",
-      "value": 890,
+      "date": "2026-09-19",
+      "value": 754,
       "data": {
         "column": 41,
         "streak": 7
       }
     },
     {
-      "time": 22.156756756756756,
+      "time": 22.498901098901097,
       "type": "festival",
-      "date": "2026-09-19",
-      "value": 754,
+      "date": "2026-09-26",
+      "value": 1184,
       "data": {
         "column": 42,
         "streak": 7
       }
     },
     {
-      "time": 22.64108108108108,
+      "time": 22.99120879120879,
       "type": "festival",
-      "date": "2026-09-26",
-      "value": 1184,
+      "date": "2026-10-03",
+      "value": 657,
       "data": {
         "column": 43,
         "streak": 7
       }
     },
     {
-      "time": 23.125405405405406,
+      "time": 23.483516483516485,
       "type": "festival",
-      "date": "2026-10-03",
-      "value": 657,
+      "date": "2026-10-10",
+      "value": 1694,
       "data": {
         "column": 44,
         "streak": 7
       }
     },
     {
-      "time": 23.60972972972973,
+      "time": 23.975824175824176,
       "type": "festival",
-      "date": "2026-10-10",
-      "value": 1694,
+      "date": "2026-10-17",
+      "value": 1630,
       "data": {
         "column": 45,
         "streak": 7
       }
     },
     {
-      "time": 24.094054054054055,
+      "time": 24.46813186813187,
       "type": "festival",
-      "date": "2026-10-17",
-      "value": 1630,
+      "date": "2026-10-24",
+      "value": 1581,
       "data": {
         "column": 46,
         "streak": 7
       }
     },
     {
-      "time": 24.57837837837838,
+      "time": 24.96043956043956,
       "type": "festival",
-      "date": "2026-10-24",
-      "value": 1581,
+      "date": "2026-10-31",
+      "value": 2335,
       "data": {
         "column": 47,
         "streak": 7
       }
     },
     {
-      "time": 25.0627027027027,
+      "time": 25.45274725274725,
       "type": "festival",
-      "date": "2026-10-31",
-      "value": 2335,
+      "date": "2026-11-07",
+      "value": 2793,
       "data": {
         "column": 48,
         "streak": 7
       }
     },
     {
-      "time": 25.547027027027028,
+      "time": 25.945054945054945,
       "type": "festival",
-      "date": "2026-11-07",
-      "value": 2793,
+      "date": "2026-11-14",
+      "value": 3581,
       "data": {
         "column": 49,
         "streak": 7
       }
     },
     {
-      "time": 26.031351351351354,
+      "time": 26.437362637362636,
       "type": "festival",
-      "date": "2026-11-14",
-      "value": 3581,
+      "date": "2026-11-21",
+      "value": 3033,
       "data": {
         "column": 50,
         "streak": 7
       }
     },
     {
-      "time": 26.515675675675674,
+      "time": 26.92967032967033,
       "type": "festival",
-      "date": "2026-11-21",
-      "value": 3033,
+      "date": "2026-11-28",
+      "value": 2620,
       "data": {
         "column": 51,
         "streak": 7
@@ -529,11 +539,11 @@
     {
       "time": 27,
       "type": "festival",
-      "date": "2026-11-28",
-      "value": 2466,
+      "date": "2026-11-29",
+      "value": 73,
       "data": {
         "column": 52,
-        "streak": 7
+        "streak": 1
       }
     }
   ]

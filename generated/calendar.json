@@ -1,55 +1,8 @@
 {
   "login": "N0zoM1z0",
   "calendar": {
-    "totalContributions": 30162,
+    "totalContributions": 30386,
     "weeks": [
-      {
-        "firstDay": "2025-11-23",
-        "contributionDays": [
-          {
-            "date": "2025-11-23",
-            "weekday": 0,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-24",
-            "weekday": 1,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-25",
-            "weekday": 2,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-26",
-            "weekday": 3,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-27",
-            "weekday": 4,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-28",
-            "weekday": 5,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          },
-          {
-            "date": "2025-11-29",
-            "weekday": 6,
-            "contributionCount": 0,
-            "contributionLevel": "NONE"
-          }
-        ]
-      },
       {
         "firstDay": "2025-11-30",
         "contributionDays": [
@@ -1625,13 +1578,13 @@
           {
             "date": "2026-07-22",
             "weekday": 3,
-            "contributionCount": 53,
+            "contributionCount": 52,
             "contributionLevel": "FIRST_QUARTILE"
           },
           {
             "date": "2026-07-23",
             "weekday": 4,
-            "contributionCount": 34,
+            "contributionCount": 33,
             "contributionLevel": "FIRST_QUARTILE"
           },
           {
@@ -1654,7 +1607,7 @@
           {
             "date": "2026-07-26",
             "weekday": 0,
-            "contributionCount": 205,
+            "contributionCount": 204,
             "contributionLevel": "SECOND_QUARTILE"
           },
           {
@@ -2489,8 +2442,19 @@
           {
             "date": "2026-11-28",
             "weekday": 6,
-            "contributionCount": 252,
-            "contributionLevel": "SECOND_QUARTILE"
+            "contributionCount": 406,
+            "contributionLevel": "THIRD_QUARTILE"
+          }
+        ]
+      },
+      {
+        "firstDay": "2026-11-29",
+        "contributionDays": [
+          {
+            "date": "2026-11-29",
+            "weekday": 0,
+            "contributionCount": 73,
+            "contributionLevel": "FIRST_QUARTILE"
           }
         ]
       }
