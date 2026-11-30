@@ -5,7 +5,7 @@
   "metrics": {
     "swaps": 4,
     "matchedDates": 154,
-    "contributions": 24146,
+    "contributions": 24141,
     "cascades": 2,
     "reserve": 0
   },
@@ -162,7 +162,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-03",
-      "value": 53,
+      "value": 52,
       "data": {
         "depth": 0,
         "column": 35,
@@ -188,7 +188,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-05",
-      "value": 87,
+      "value": 86,
       "data": {
         "depth": 0,
         "column": 35,
@@ -201,7 +201,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-06",
-      "value": 114,
+      "value": 113,
       "data": {
         "depth": 0,
         "column": 35,
@@ -214,7 +214,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-07",
-      "value": 44,
+      "value": 43,
       "data": {
         "depth": 0,
         "column": 35,
@@ -1137,7 +1137,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-01",
-      "value": 70,
+      "value": 69,
       "data": {
         "depth": 0,
         "column": 34,
@@ -2659,7 +2659,7 @@
     {
       "time": 10.26,
       "type": "no-moves",
-      "value": 24146
+      "value": 24141
     }
   ]
 }

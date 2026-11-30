@@ -1,10 +1,10 @@
 {
   "source": "github-public",
-  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-11-30 to 2026-11-29.",
+  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-12-01 to 2026-11-30.",
   "languages": [
     {
       "name": "C++",
-      "weight": 19234,
+      "weight": 19247,
       "color": "#f34b7d"
     },
     {
@@ -28,14 +28,14 @@
       "color": "#355570"
     },
     {
+      "name": "C",
+      "weight": 151,
+      "color": "#555555"
+    },
+    {
       "name": "Lean",
       "weight": 145,
       "color": "#88b591"
-    },
-    {
-      "name": "C",
-      "weight": 98,
-      "color": "#555555"
     },
     {
       "name": "C#",
@@ -64,7 +64,7 @@
     }
   ],
   "activity": {
-    "commits": 28514,
+    "commits": 28580,
     "issues": 489,
     "pullRequests": 1091,
     "reviews": 204

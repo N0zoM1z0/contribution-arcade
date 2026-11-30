@@ -5,9 +5,9 @@
   "metrics": {
     "planets": 53,
     "stations": 38,
-    "refueled": 30386,
+    "refueled": 30447,
     "fuelBurned": 37,
-    "fuelRemaining": 30349,
+    "fuelRemaining": 30410,
     "fuelPerJump": 1
   },
   "checkpoints": [
@@ -676,7 +676,7 @@
       "time": 34.290000000000006,
       "type": "planet-arrive",
       "date": "2026-07-26",
-      "value": 1048,
+      "value": 1047,
       "data": {
         "column": 34,
         "fuel": 1441
@@ -686,10 +686,10 @@
       "time": 34.290000000000006,
       "type": "station-refuel",
       "date": "2026-07-26",
-      "value": 1048,
+      "value": 1047,
       "data": {
         "column": 34,
-        "fuel": 2489,
+        "fuel": 2488,
         "activeDays": 7
       }
     },
@@ -701,27 +701,27 @@
       "data": {
         "from": 34,
         "to": 35,
-        "fuel": 2488
+        "fuel": 2487
       }
     },
     {
       "time": 36.00000000000001,
       "type": "planet-arrive",
       "date": "2026-08-02",
-      "value": 565,
+      "value": 561,
       "data": {
         "column": 35,
-        "fuel": 2488
+        "fuel": 2487
       }
     },
     {
       "time": 36.00000000000001,
       "type": "station-refuel",
       "date": "2026-08-02",
-      "value": 565,
+      "value": 561,
       "data": {
         "column": 35,
-        "fuel": 3053,
+        "fuel": 3048,
         "activeDays": 7
       }
     },
@@ -733,7 +733,7 @@
       "data": {
         "from": 35,
         "to": 36,
-        "fuel": 3052
+        "fuel": 3047
       }
     },
     {
@@ -743,7 +743,7 @@
       "value": 1611,
       "data": {
         "column": 36,
-        "fuel": 3052
+        "fuel": 3047
       }
     },
     {
@@ -753,7 +753,7 @@
       "value": 1611,
       "data": {
         "column": 36,
-        "fuel": 4663,
+        "fuel": 4658,
         "activeDays": 7
       }
     },
@@ -765,7 +765,7 @@
       "data": {
         "from": 36,
         "to": 37,
-        "fuel": 4662
+        "fuel": 4657
       }
     },
     {
@@ -775,7 +775,7 @@
       "value": 1866,
       "data": {
         "column": 37,
-        "fuel": 4662
+        "fuel": 4657
       }
     },
     {
@@ -785,7 +785,7 @@
       "value": 1866,
       "data": {
         "column": 37,
-        "fuel": 6528,
+        "fuel": 6523,
         "activeDays": 7
       }
     },
@@ -797,7 +797,7 @@
       "data": {
         "from": 37,
         "to": 38,
-        "fuel": 6527
+        "fuel": 6522
       }
     },
     {
@@ -807,7 +807,7 @@
       "value": 564,
       "data": {
         "column": 38,
-        "fuel": 6527
+        "fuel": 6522
       }
     },
     {
@@ -817,7 +817,7 @@
       "value": 564,
       "data": {
         "column": 38,
-        "fuel": 7091,
+        "fuel": 7086,
         "activeDays": 7
       }
     },
@@ -829,7 +829,7 @@
       "data": {
         "from": 38,
         "to": 39,
-        "fuel": 7090
+        "fuel": 7085
       }
     },
     {
@@ -839,7 +839,7 @@
       "value": 447,
       "data": {
         "column": 39,
-        "fuel": 7090
+        "fuel": 7085
       }
     },
     {
@@ -849,7 +849,7 @@
       "value": 447,
       "data": {
         "column": 39,
-        "fuel": 7537,
+        "fuel": 7532,
         "activeDays": 7
       }
     },
@@ -861,7 +861,7 @@
       "data": {
         "from": 39,
         "to": 40,
-        "fuel": 7536
+        "fuel": 7531
       }
     },
     {
@@ -871,7 +871,7 @@
       "value": 890,
       "data": {
         "column": 40,
-        "fuel": 7536
+        "fuel": 7531
       }
     },
     {
@@ -881,7 +881,7 @@
       "value": 890,
       "data": {
         "column": 40,
-        "fuel": 8426,
+        "fuel": 8421,
         "activeDays": 7
       }
     },
@@ -893,7 +893,7 @@
       "data": {
         "from": 40,
         "to": 41,
-        "fuel": 8425
+        "fuel": 8420
       }
     },
     {
@@ -903,7 +903,7 @@
       "value": 754,
       "data": {
         "column": 41,
-        "fuel": 8425
+        "fuel": 8420
       }
     },
     {
@@ -913,7 +913,7 @@
       "value": 754,
       "data": {
         "column": 41,
-        "fuel": 9179,
+        "fuel": 9174,
         "activeDays": 7
       }
     },
@@ -925,7 +925,7 @@
       "data": {
         "from": 41,
         "to": 42,
-        "fuel": 9178
+        "fuel": 9173
       }
     },
     {
@@ -935,7 +935,7 @@
       "value": 1184,
       "data": {
         "column": 42,
-        "fuel": 9178
+        "fuel": 9173
       }
     },
     {
@@ -945,7 +945,7 @@
       "value": 1184,
       "data": {
         "column": 42,
-        "fuel": 10362,
+        "fuel": 10357,
         "activeDays": 7
       }
     },
@@ -957,7 +957,7 @@
       "data": {
         "from": 42,
         "to": 43,
-        "fuel": 10361
+        "fuel": 10356
       }
     },
     {
@@ -967,7 +967,7 @@
       "value": 657,
       "data": {
         "column": 43,
-        "fuel": 10361
+        "fuel": 10356
       }
     },
     {
@@ -977,7 +977,7 @@
       "value": 657,
       "data": {
         "column": 43,
-        "fuel": 11018,
+        "fuel": 11013,
         "activeDays": 7
       }
     },
@@ -989,7 +989,7 @@
       "data": {
         "from": 43,
         "to": 44,
-        "fuel": 11017
+        "fuel": 11012
       }
     },
     {
@@ -999,7 +999,7 @@
       "value": 1694,
       "data": {
         "column": 44,
-        "fuel": 11017
+        "fuel": 11012
       }
     },
     {
@@ -1009,7 +1009,7 @@
       "value": 1694,
       "data": {
         "column": 44,
-        "fuel": 12711,
+        "fuel": 12706,
         "activeDays": 7
       }
     },
@@ -1021,7 +1021,7 @@
       "data": {
         "from": 44,
         "to": 45,
-        "fuel": 12710
+        "fuel": 12705
       }
     },
     {
@@ -1031,7 +1031,7 @@
       "value": 1630,
       "data": {
         "column": 45,
-        "fuel": 12710
+        "fuel": 12705
       }
     },
     {
@@ -1041,7 +1041,7 @@
       "value": 1630,
       "data": {
         "column": 45,
-        "fuel": 14340,
+        "fuel": 14335,
         "activeDays": 7
       }
     },
@@ -1053,7 +1053,7 @@
       "data": {
         "from": 45,
         "to": 46,
-        "fuel": 14339
+        "fuel": 14334
       }
     },
     {
@@ -1063,7 +1063,7 @@
       "value": 1581,
       "data": {
         "column": 46,
-        "fuel": 14339
+        "fuel": 14334
       }
     },
     {
@@ -1073,7 +1073,7 @@
       "value": 1581,
       "data": {
         "column": 46,
-        "fuel": 15920,
+        "fuel": 15915,
         "activeDays": 7
       }
     },
@@ -1085,7 +1085,7 @@
       "data": {
         "from": 46,
         "to": 47,
-        "fuel": 15919
+        "fuel": 15914
       }
     },
     {
@@ -1095,7 +1095,7 @@
       "value": 2335,
       "data": {
         "column": 47,
-        "fuel": 15919
+        "fuel": 15914
       }
     },
     {
@@ -1105,7 +1105,7 @@
       "value": 2335,
       "data": {
         "column": 47,
-        "fuel": 18254,
+        "fuel": 18249,
         "activeDays": 7
       }
     },
@@ -1117,7 +1117,7 @@
       "data": {
         "from": 47,
         "to": 48,
-        "fuel": 18253
+        "fuel": 18248
       }
     },
     {
@@ -1127,7 +1127,7 @@
       "value": 2793,
       "data": {
         "column": 48,
-        "fuel": 18253
+        "fuel": 18248
       }
     },
     {
@@ -1137,7 +1137,7 @@
       "value": 2793,
       "data": {
         "column": 48,
-        "fuel": 21046,
+        "fuel": 21041,
         "activeDays": 7
       }
     },
@@ -1149,7 +1149,7 @@
       "data": {
         "from": 48,
         "to": 49,
-        "fuel": 21045
+        "fuel": 21040
       }
     },
     {
@@ -1159,7 +1159,7 @@
       "value": 3581,
       "data": {
         "column": 49,
-        "fuel": 21045
+        "fuel": 21040
       }
     },
     {
@@ -1169,7 +1169,7 @@
       "value": 3581,
       "data": {
         "column": 49,
-        "fuel": 24626,
+        "fuel": 24621,
         "activeDays": 7
       }
     },
@@ -1181,7 +1181,7 @@
       "data": {
         "from": 49,
         "to": 50,
-        "fuel": 24625
+        "fuel": 24620
       }
     },
     {
@@ -1191,7 +1191,7 @@
       "value": 3033,
       "data": {
         "column": 50,
-        "fuel": 24625
+        "fuel": 24620
       }
     },
     {
@@ -1201,7 +1201,7 @@
       "value": 3033,
       "data": {
         "column": 50,
-        "fuel": 27658,
+        "fuel": 27653,
         "activeDays": 7
       }
     },
@@ -1213,7 +1213,7 @@
       "data": {
         "from": 50,
         "to": 51,
-        "fuel": 27657
+        "fuel": 27652
       }
     },
     {
@@ -1223,7 +1223,7 @@
       "value": 2620,
       "data": {
         "column": 51,
-        "fuel": 27657
+        "fuel": 27652
       }
     },
     {
@@ -1233,7 +1233,7 @@
       "value": 2620,
       "data": {
         "column": 51,
-        "fuel": 30277,
+        "fuel": 30272,
         "activeDays": 7
       }
     },
@@ -1245,28 +1245,28 @@
       "data": {
         "from": 51,
         "to": 52,
-        "fuel": 30276
+        "fuel": 30271
       }
     },
     {
       "time": 65.07000000000002,
       "type": "planet-arrive",
       "date": "2026-11-29",
-      "value": 73,
+      "value": 139,
       "data": {
         "column": 52,
-        "fuel": 30276
+        "fuel": 30271
       }
     },
     {
       "time": 65.07000000000002,
       "type": "station-refuel",
       "date": "2026-11-29",
-      "value": 73,
+      "value": 139,
       "data": {
         "column": 52,
-        "fuel": 30349,
-        "activeDays": 1
+        "fuel": 30410,
+        "activeDays": 2
       }
     }
   ]
