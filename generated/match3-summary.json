@@ -5,7 +5,7 @@
   "metrics": {
     "swaps": 4,
     "matchedDates": 154,
-    "contributions": 24141,
+    "contributions": 24161,
     "cascades": 2,
     "reserve": 0
   },
@@ -227,7 +227,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-08",
-      "value": 30,
+      "value": 29,
       "data": {
         "depth": 0,
         "column": 35,
@@ -240,7 +240,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-09",
-      "value": 146,
+      "value": 145,
       "data": {
         "depth": 0,
         "column": 36,
@@ -1501,7 +1501,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-11-28",
-      "value": 406,
+      "value": 428,
       "data": {
         "depth": 0,
         "column": 51,
@@ -2659,7 +2659,7 @@
     {
       "time": 10.26,
       "type": "no-moves",
-      "value": 24141
+      "value": 24161
     }
   ]
 }

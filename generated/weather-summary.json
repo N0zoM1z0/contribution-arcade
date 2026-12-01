@@ -367,7 +367,7 @@
     {
       "time": 27,
       "type": "sunny",
-      "value": 561,
+      "value": 560,
       "data": {
         "column": 35,
         "record": false,
@@ -377,7 +377,7 @@
     {
       "time": 27.72,
       "type": "sunny",
-      "value": 1611,
+      "value": 1610,
       "data": {
         "column": 36,
         "record": true,
@@ -527,7 +527,7 @@
     {
       "time": 38.519999999999996,
       "type": "sunny",
-      "value": 2620,
+      "value": 2642,
       "data": {
         "column": 51,
         "record": false,
@@ -537,11 +537,11 @@
     {
       "time": 39.239999999999995,
       "type": "sunny",
-      "value": 139,
+      "value": 773,
       "data": {
         "column": 52,
         "record": false,
-        "streak": 141
+        "streak": 142
       }
     }
   ]
