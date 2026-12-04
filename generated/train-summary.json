@@ -1,17 +1,17 @@
 {
   "username": "N0zoM1z0",
   "id": "train",
-  "duration": 41.275,
+  "duration": 41.309999999999995,
   "metrics": {
     "weeks": 53,
     "stops": 38,
-    "contributions": 32040,
+    "contributions": 32901,
     "seasonChanges": 5
   },
   "checkpoints": [
     1.2,
     15.289999999999997,
-    38.275
+    38.309999999999995
   ],
   "events": [
     {
@@ -1155,12 +1155,12 @@
       "time": 38.4,
       "type": "station-stop",
       "date": "2026-11-29",
-      "value": 1706,
+      "value": 2567,
       "data": {
         "column": 52,
-        "activeDays": 5,
+        "activeDays": 6,
         "arrive": 38.4,
-        "depart": 38.915
+        "depart": 38.949999999999996
       }
     }
   ]

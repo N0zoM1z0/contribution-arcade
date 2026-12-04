@@ -4,8 +4,8 @@
   "duration": 8.66,
   "metrics": {
     "swaps": 2,
-    "matchedDates": 155,
-    "contributions": 24970,
+    "matchedDates": 157,
+    "contributions": 26601,
     "cascades": 2,
     "reserve": 0
   },
@@ -1058,6 +1058,32 @@
     {
       "time": 1.6,
       "type": "gem-match",
+      "date": "2026-12-02",
+      "value": 758,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 3,
+        "originalColumn": 52,
+        "originalRow": 3
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-12-03",
+      "value": 873,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 4,
+        "originalColumn": 52,
+        "originalRow": 4
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
       "date": "2026-07-08",
       "value": 2,
       "data": {
@@ -1570,12 +1596,6 @@
         "depth": 0,
         "falls": [
           {
-            "date": "2026-11-29",
-            "column": 52,
-            "fromRow": 0,
-            "row": 1
-          },
-          {
             "date": "2026-11-08",
             "column": 49,
             "fromRow": 0,
@@ -1585,12 +1605,6 @@
             "date": "2026-11-22",
             "column": 51,
             "fromRow": 0,
-            "row": 2
-          },
-          {
-            "date": "2026-11-30",
-            "column": 52,
-            "fromRow": 1,
             "row": 2
           },
           {
@@ -1627,6 +1641,12 @@
             "date": "2026-11-23",
             "column": 51,
             "fromRow": 1,
+            "row": 3
+          },
+          {
+            "date": "2026-11-29",
+            "column": 52,
+            "fromRow": 0,
             "row": 3
           },
           {
@@ -1675,6 +1695,12 @@
             "date": "2026-11-25",
             "column": 51,
             "fromRow": 3,
+            "row": 4
+          },
+          {
+            "date": "2026-11-30",
+            "column": 52,
+            "fromRow": 1,
             "row": 4
           },
           {
@@ -2515,7 +2541,7 @@
     {
       "time": 7.160000000000001,
       "type": "no-moves",
-      "value": 24970
+      "value": 26601
     }
   ]
 }

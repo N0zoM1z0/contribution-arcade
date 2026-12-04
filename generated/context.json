@@ -1,10 +1,10 @@
 {
   "source": "github-public",
-  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-12-04 to 2026-12-03.",
+  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-12-05 to 2026-12-04.",
   "languages": [
     {
       "name": "C++",
-      "weight": 20664,
+      "weight": 21520,
       "color": "#f34b7d"
     },
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "TypeScript",
-      "weight": 1137,
+      "weight": 1139,
       "color": "#3178c6"
     },
     {
@@ -64,9 +64,9 @@
     }
   ],
   "activity": {
-    "commits": 30156,
-    "issues": 489,
-    "pullRequests": 1102,
+    "commits": 31014,
+    "issues": 490,
+    "pullRequests": 1104,
     "reviews": 211
   }
 }
