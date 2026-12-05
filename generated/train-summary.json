@@ -1,17 +1,17 @@
 {
   "username": "N0zoM1z0",
   "id": "train",
-  "duration": 41.309999999999995,
+  "duration": 41.345,
   "metrics": {
     "weeks": 53,
     "stops": 38,
-    "contributions": 32901,
+    "contributions": 33894,
     "seasonChanges": 5
   },
   "checkpoints": [
     1.2,
     15.289999999999997,
-    38.309999999999995
+    38.345
   ],
   "events": [
     {
@@ -810,7 +810,7 @@
       "time": 23.279999999999998,
       "type": "station-stop",
       "date": "2026-08-09",
-      "value": 1608,
+      "value": 1606,
       "data": {
         "column": 36,
         "activeDays": 7,
@@ -945,7 +945,7 @@
       "time": 28.95,
       "type": "station-stop",
       "date": "2026-09-20",
-      "value": 1184,
+      "value": 1197,
       "data": {
         "column": 42,
         "activeDays": 7,
@@ -1008,7 +1008,7 @@
       "time": 31.785,
       "type": "station-stop",
       "date": "2026-10-11",
-      "value": 1630,
+      "value": 1629,
       "data": {
         "column": 45,
         "activeDays": 7,
@@ -1029,7 +1029,7 @@
       "time": 32.73,
       "type": "station-stop",
       "date": "2026-10-18",
-      "value": 1581,
+      "value": 1632,
       "data": {
         "column": 46,
         "activeDays": 7,
@@ -1050,7 +1050,7 @@
       "time": 33.675,
       "type": "station-stop",
       "date": "2026-10-25",
-      "value": 2335,
+      "value": 2370,
       "data": {
         "column": 47,
         "activeDays": 7,
@@ -1092,7 +1092,7 @@
       "time": 35.565,
       "type": "station-stop",
       "date": "2026-11-08",
-      "value": 3581,
+      "value": 3585,
       "data": {
         "column": 49,
         "activeDays": 7,
@@ -1113,7 +1113,7 @@
       "time": 36.51,
       "type": "station-stop",
       "date": "2026-11-15",
-      "value": 3034,
+      "value": 3230,
       "data": {
         "column": 50,
         "activeDays": 7,
@@ -1134,7 +1134,7 @@
       "time": 37.455,
       "type": "station-stop",
       "date": "2026-11-22",
-      "value": 2649,
+      "value": 2660,
       "data": {
         "column": 51,
         "activeDays": 7,
@@ -1155,12 +1155,12 @@
       "time": 38.4,
       "type": "station-stop",
       "date": "2026-11-29",
-      "value": 2567,
+      "value": 3253,
       "data": {
         "column": 52,
-        "activeDays": 6,
+        "activeDays": 7,
         "arrive": 38.4,
-        "depart": 38.949999999999996
+        "depart": 38.985
       }
     }
   ]

@@ -1,10 +1,10 @@
 {
   "username": "N0zoM1z0",
   "id": "match3",
-  "duration": 8.66,
+  "duration": 7,
   "metrics": {
-    "swaps": 2,
-    "matchedDates": 157,
+    "swaps": 0,
+    "matchedDates": 155,
     "contributions": 26601,
     "cascades": 2,
     "reserve": 0
@@ -12,7 +12,7 @@
   "checkpoints": [
     1.25,
     2.42,
-    7.16
+    5.5
   ],
   "events": [
     {
@@ -734,7 +734,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-10-11",
-      "value": 322,
+      "value": 321,
       "data": {
         "depth": 0,
         "column": 45,
@@ -981,7 +981,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-10-22",
-      "value": 294,
+      "value": 309,
       "data": {
         "depth": 0,
         "column": 46,
@@ -994,7 +994,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-10-23",
-      "value": 225,
+      "value": 257,
       "data": {
         "depth": 0,
         "column": 46,
@@ -1007,7 +1007,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-10-24",
-      "value": 258,
+      "value": 262,
       "data": {
         "depth": 0,
         "column": 46,
@@ -1072,7 +1072,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-12-03",
-      "value": 873,
+      "value": 876,
       "data": {
         "depth": 0,
         "column": 52,
@@ -1292,58 +1292,6 @@
     {
       "time": 1.6,
       "type": "gem-match",
-      "date": "2026-10-28",
-      "value": 473,
-      "data": {
-        "depth": 0,
-        "column": 47,
-        "row": 3,
-        "originalColumn": 47,
-        "originalRow": 3
-      }
-    },
-    {
-      "time": 1.6,
-      "type": "gem-match",
-      "date": "2026-10-29",
-      "value": 477,
-      "data": {
-        "depth": 0,
-        "column": 47,
-        "row": 4,
-        "originalColumn": 47,
-        "originalRow": 4
-      }
-    },
-    {
-      "time": 1.6,
-      "type": "gem-match",
-      "date": "2026-10-30",
-      "value": 412,
-      "data": {
-        "depth": 0,
-        "column": 47,
-        "row": 5,
-        "originalColumn": 47,
-        "originalRow": 5
-      }
-    },
-    {
-      "time": 1.6,
-      "type": "gem-match",
-      "date": "2026-10-31",
-      "value": 460,
-      "data": {
-        "depth": 0,
-        "column": 47,
-        "row": 6,
-        "originalColumn": 47,
-        "originalRow": 6
-      }
-    },
-    {
-      "time": 1.6,
-      "type": "gem-match",
       "date": "2026-04-30",
       "value": 18,
       "data": {
@@ -1417,6 +1365,58 @@
         "row": 6,
         "originalColumn": 28,
         "originalRow": 6
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-09-24",
+      "value": 259,
+      "data": {
+        "depth": 0,
+        "column": 42,
+        "row": 4,
+        "originalColumn": 42,
+        "originalRow": 4
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-09-25",
+      "value": 167,
+      "data": {
+        "depth": 0,
+        "column": 42,
+        "row": 5,
+        "originalColumn": 42,
+        "originalRow": 5
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-09-26",
+      "value": 169,
+      "data": {
+        "depth": 0,
+        "column": 42,
+        "row": 6,
+        "originalColumn": 42,
+        "originalRow": 6
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-10-29",
+      "value": 508,
+      "data": {
+        "depth": 0,
+        "column": 47,
+        "row": 4,
+        "originalColumn": 47,
+        "originalRow": 4
       }
     },
     {
@@ -1513,19 +1513,6 @@
     {
       "time": 1.6,
       "type": "gem-match",
-      "date": "2026-09-25",
-      "value": 167,
-      "data": {
-        "depth": 0,
-        "column": 42,
-        "row": 5,
-        "originalColumn": 42,
-        "originalRow": 5
-      }
-    },
-    {
-      "time": 1.6,
-      "type": "gem-match",
       "date": "2026-10-02",
       "value": 254,
       "data": {
@@ -1552,6 +1539,32 @@
     {
       "time": 1.6,
       "type": "gem-match",
+      "date": "2026-09-12",
+      "value": 219,
+      "data": {
+        "depth": 0,
+        "column": 40,
+        "row": 6,
+        "originalColumn": 40,
+        "originalRow": 6
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-09-19",
+      "value": 244,
+      "data": {
+        "depth": 0,
+        "column": 41,
+        "row": 6,
+        "originalColumn": 41,
+        "originalRow": 6
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
       "date": "2026-11-14",
       "value": 356,
       "data": {
@@ -1566,7 +1579,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-11-21",
-      "value": 334,
+      "value": 460,
       "data": {
         "depth": 0,
         "column": 50,
@@ -1589,9 +1602,22 @@
       }
     },
     {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-12-05",
+      "value": 327,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 6,
+        "originalColumn": 52,
+        "originalRow": 6
+      }
+    },
+    {
       "time": 2.2,
       "type": "gravity",
-      "value": 50,
+      "value": 51,
       "data": {
         "depth": 0,
         "falls": [
@@ -1614,9 +1640,9 @@
             "row": 3
           },
           {
-            "date": "2026-09-20",
-            "column": 42,
-            "fromRow": 0,
+            "date": "2026-10-27",
+            "column": 47,
+            "fromRow": 2,
             "row": 3
           },
           {
@@ -1644,12 +1670,6 @@
             "row": 3
           },
           {
-            "date": "2026-11-29",
-            "column": 52,
-            "fromRow": 0,
-            "row": 3
-          },
-          {
             "date": "2026-04-27",
             "column": 21,
             "fromRow": 1,
@@ -1668,9 +1688,9 @@
             "row": 4
           },
           {
-            "date": "2026-09-21",
-            "column": 42,
-            "fromRow": 1,
+            "date": "2026-10-28",
+            "column": 47,
+            "fromRow": 3,
             "row": 4
           },
           {
@@ -1698,9 +1718,9 @@
             "row": 4
           },
           {
-            "date": "2026-11-30",
+            "date": "2026-11-29",
             "column": 52,
-            "fromRow": 1,
+            "fromRow": 0,
             "row": 4
           },
           {
@@ -1752,9 +1772,9 @@
             "row": 5
           },
           {
-            "date": "2026-09-24",
+            "date": "2026-09-20",
             "column": 42,
-            "fromRow": 4,
+            "fromRow": 0,
             "row": 5
           },
           {
@@ -1785,6 +1805,12 @@
             "date": "2026-11-26",
             "column": 51,
             "fromRow": 4,
+            "row": 5
+          },
+          {
+            "date": "2026-11-30",
+            "column": 52,
+            "fromRow": 1,
             "row": 5
           },
           {
@@ -1860,14 +1886,14 @@
             "row": 6
           },
           {
-            "date": "2026-10-06",
-            "column": 44,
-            "fromRow": 2,
+            "date": "2026-09-21",
+            "column": 42,
+            "fromRow": 1,
             "row": 6
           },
           {
-            "date": "2026-10-27",
-            "column": 47,
+            "date": "2026-10-06",
+            "column": 44,
             "fromRow": 2,
             "row": 6
           },
@@ -1892,6 +1918,12 @@
           {
             "date": "2026-11-27",
             "column": 51,
+            "fromRow": 5,
+            "row": 6
+          },
+          {
+            "date": "2026-12-04",
+            "column": 52,
             "fromRow": 5,
             "row": 6
           }
@@ -1954,45 +1986,6 @@
     {
       "time": 2.42,
       "type": "gem-match",
-      "date": "2026-09-20",
-      "value": 212,
-      "data": {
-        "depth": 1,
-        "column": 42,
-        "row": 3,
-        "originalColumn": 42,
-        "originalRow": 0
-      }
-    },
-    {
-      "time": 2.42,
-      "type": "gem-match",
-      "date": "2026-09-21",
-      "value": 217,
-      "data": {
-        "depth": 1,
-        "column": 42,
-        "row": 4,
-        "originalColumn": 42,
-        "originalRow": 1
-      }
-    },
-    {
-      "time": 2.42,
-      "type": "gem-match",
-      "date": "2026-09-24",
-      "value": 259,
-      "data": {
-        "depth": 1,
-        "column": 42,
-        "row": 5,
-        "originalColumn": 42,
-        "originalRow": 4
-      }
-    },
-    {
-      "time": 2.42,
-      "type": "gem-match",
       "date": "2026-04-27",
       "value": 12,
       "data": {
@@ -2032,6 +2025,45 @@
     {
       "time": 2.42,
       "type": "gem-match",
+      "date": "2026-10-28",
+      "value": 473,
+      "data": {
+        "depth": 1,
+        "column": 47,
+        "row": 4,
+        "originalColumn": 47,
+        "originalRow": 3
+      }
+    },
+    {
+      "time": 2.42,
+      "type": "gem-match",
+      "date": "2026-10-30",
+      "value": 416,
+      "data": {
+        "depth": 1,
+        "column": 47,
+        "row": 5,
+        "originalColumn": 47,
+        "originalRow": 5
+      }
+    },
+    {
+      "time": 2.42,
+      "type": "gem-match",
+      "date": "2026-10-31",
+      "value": 460,
+      "data": {
+        "depth": 1,
+        "column": 47,
+        "row": 6,
+        "originalColumn": 47,
+        "originalRow": 6
+      }
+    },
+    {
+      "time": 2.42,
+      "type": "gem-match",
       "date": "2026-11-02",
       "value": 308,
       "data": {
@@ -2046,7 +2078,7 @@
       "time": 2.42,
       "type": "gem-match",
       "date": "2026-11-10",
-      "value": 304,
+      "value": 306,
       "data": {
         "depth": 1,
         "column": 49,
@@ -2252,8 +2284,34 @@
     },
     {
       "time": 2.42,
+      "type": "gem-match",
+      "date": "2026-11-04",
+      "value": 408,
+      "data": {
+        "depth": 1,
+        "column": 48,
+        "row": 6,
+        "originalColumn": 48,
+        "originalRow": 3
+      }
+    },
+    {
+      "time": 2.42,
+      "type": "gem-match",
+      "date": "2026-11-13",
+      "value": 347,
+      "data": {
+        "depth": 1,
+        "column": 49,
+        "row": 6,
+        "originalColumn": 49,
+        "originalRow": 5
+      }
+    },
+    {
+      "time": 2.42,
       "type": "cascade",
-      "value": 27,
+      "value": 29,
       "data": {
         "depth": 1
       }
@@ -2261,7 +2319,7 @@
     {
       "time": 3.02,
       "type": "gravity",
-      "value": 7,
+      "value": 10,
       "data": {
         "depth": 1,
         "falls": [
@@ -2269,18 +2327,6 @@
             "date": "2026-11-08",
             "column": 49,
             "fromRow": 2,
-            "row": 3
-          },
-          {
-            "date": "2026-11-01",
-            "column": 48,
-            "fromRow": 3,
-            "row": 4
-          },
-          {
-            "date": "2026-11-09",
-            "column": 49,
-            "fromRow": 3,
             "row": 4
           },
           {
@@ -2288,6 +2334,18 @@
             "column": 50,
             "fromRow": 3,
             "row": 4
+          },
+          {
+            "date": "2026-11-01",
+            "column": 48,
+            "fromRow": 3,
+            "row": 5
+          },
+          {
+            "date": "2026-11-09",
+            "column": 49,
+            "fromRow": 3,
+            "row": 5
           },
           {
             "date": "2026-02-15",
@@ -2306,6 +2364,24 @@
             "column": 19,
             "fromRow": 5,
             "row": 6
+          },
+          {
+            "date": "2026-10-27",
+            "column": 47,
+            "fromRow": 3,
+            "row": 6
+          },
+          {
+            "date": "2026-11-03",
+            "column": 48,
+            "fromRow": 5,
+            "row": 6
+          },
+          {
+            "date": "2026-11-11",
+            "column": 49,
+            "fromRow": 5,
+            "row": 6
           }
         ],
         "refilledDates": []
@@ -2315,11 +2391,11 @@
       "time": 3.2399999999999998,
       "type": "gem-match",
       "date": "2026-11-08",
-      "value": 540,
+      "value": 542,
       "data": {
         "depth": 2,
         "column": 49,
-        "row": 3,
+        "row": 4,
         "originalColumn": 49,
         "originalRow": 0
       }
@@ -2332,7 +2408,7 @@
       "data": {
         "depth": 2,
         "column": 49,
-        "row": 4,
+        "row": 5,
         "originalColumn": 49,
         "originalRow": 1
       }
@@ -2345,7 +2421,7 @@
       "data": {
         "depth": 2,
         "column": 49,
-        "row": 5,
+        "row": 6,
         "originalColumn": 49,
         "originalRow": 3
       }
@@ -2370,176 +2446,6 @@
     },
     {
       "time": 4.06,
-      "type": "swap",
-      "value": 399,
-      "data": {
-        "a": {
-          "x": 44,
-          "y": 5
-        },
-        "b": {
-          "x": 44,
-          "y": 6
-        },
-        "dates": [
-          "2026-10-04",
-          "2026-10-06"
-        ],
-        "matchSize": 3
-      }
-    },
-    {
-      "time": 4.51,
-      "type": "gem-match",
-      "date": "2026-09-26",
-      "value": 156,
-      "data": {
-        "depth": 0,
-        "column": 42,
-        "row": 6,
-        "originalColumn": 42,
-        "originalRow": 6
-      }
-    },
-    {
-      "time": 4.51,
-      "type": "gem-match",
-      "date": "2026-10-03",
-      "value": 150,
-      "data": {
-        "depth": 0,
-        "column": 43,
-        "row": 6,
-        "originalColumn": 43,
-        "originalRow": 6
-      }
-    },
-    {
-      "time": 4.51,
-      "type": "gem-match",
-      "date": "2026-10-04",
-      "value": 93,
-      "data": {
-        "depth": 0,
-        "column": 44,
-        "row": 6,
-        "originalColumn": 44,
-        "originalRow": 0
-      }
-    },
-    {
-      "time": 5.109999999999999,
-      "type": "gravity",
-      "value": 1,
-      "data": {
-        "depth": 0,
-        "falls": [
-          {
-            "date": "2026-10-06",
-            "column": 44,
-            "fromRow": 5,
-            "row": 6
-          }
-        ],
-        "refilledDates": []
-      }
-    },
-    {
-      "time": 5.61,
-      "type": "swap",
-      "value": 1104,
-      "data": {
-        "a": {
-          "x": 50,
-          "y": 5
-        },
-        "b": {
-          "x": 50,
-          "y": 6
-        },
-        "dates": [
-          "2026-11-18",
-          "2026-11-20"
-        ],
-        "matchSize": 3
-      }
-    },
-    {
-      "time": 6.0600000000000005,
-      "type": "gem-match",
-      "date": "2026-11-04",
-      "value": 408,
-      "data": {
-        "depth": 0,
-        "column": 48,
-        "row": 6,
-        "originalColumn": 48,
-        "originalRow": 3
-      }
-    },
-    {
-      "time": 6.0600000000000005,
-      "type": "gem-match",
-      "date": "2026-11-13",
-      "value": 347,
-      "data": {
-        "depth": 0,
-        "column": 49,
-        "row": 6,
-        "originalColumn": 49,
-        "originalRow": 5
-      }
-    },
-    {
-      "time": 6.0600000000000005,
-      "type": "gem-match",
-      "date": "2026-11-18",
-      "value": 349,
-      "data": {
-        "depth": 0,
-        "column": 50,
-        "row": 6,
-        "originalColumn": 50,
-        "originalRow": 3
-      }
-    },
-    {
-      "time": 6.66,
-      "type": "gravity",
-      "value": 4,
-      "data": {
-        "depth": 0,
-        "falls": [
-          {
-            "date": "2026-11-01",
-            "column": 48,
-            "fromRow": 4,
-            "row": 5
-          },
-          {
-            "date": "2026-11-15",
-            "column": 50,
-            "fromRow": 4,
-            "row": 5
-          },
-          {
-            "date": "2026-11-03",
-            "column": 48,
-            "fromRow": 5,
-            "row": 6
-          },
-          {
-            "date": "2026-11-20",
-            "column": 50,
-            "fromRow": 5,
-            "row": 6
-          }
-        ],
-        "refilledDates": []
-      }
-    },
-    {
-      "time": 7.160000000000001,
       "type": "no-moves",
       "value": 26601
     }
