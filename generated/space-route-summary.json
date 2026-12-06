@@ -1,19 +1,19 @@
 {
   "username": "N0zoM1z0",
   "id": "space-route",
-  "duration": 68.67000000000002,
+  "duration": 70.38000000000001,
   "metrics": {
     "planets": 53,
-    "stations": 38,
-    "refueled": 33894,
-    "fuelBurned": 37,
-    "fuelRemaining": 33857,
+    "stations": 39,
+    "refueled": 34482,
+    "fuelBurned": 38,
+    "fuelRemaining": 34444,
     "fuelPerJump": 1
   },
   "checkpoints": [
     1.4,
-    32.580000000000005,
-    66.67000000000002
+    33.18000000000001,
+    68.38000000000001
   ],
   "events": [
     {
@@ -21,7 +21,7 @@
       "type": "ship-launch",
       "date": "2026-02-08",
       "data": {
-        "column": 10
+        "column": 9
       }
     },
     {
@@ -30,7 +30,7 @@
       "date": "2026-02-08",
       "value": 1,
       "data": {
-        "column": 10,
+        "column": 9,
         "fuel": 1,
         "activeDays": 1
       }
@@ -41,8 +41,8 @@
       "date": "2026-02-08",
       "value": 1,
       "data": {
-        "from": 10,
-        "to": 11,
+        "from": 9,
+        "to": 10,
         "fuel": 0
       }
     },
@@ -52,7 +52,7 @@
       "date": "2026-02-15",
       "value": 3,
       "data": {
-        "column": 11,
+        "column": 10,
         "fuel": 0
       }
     },
@@ -62,7 +62,7 @@
       "date": "2026-02-15",
       "value": 3,
       "data": {
-        "column": 11,
+        "column": 10,
         "fuel": 3,
         "activeDays": 2
       }
@@ -73,8 +73,8 @@
       "date": "2026-02-15",
       "value": 1,
       "data": {
-        "from": 11,
-        "to": 12,
+        "from": 10,
+        "to": 11,
         "fuel": 2
       }
     },
@@ -84,7 +84,7 @@
       "date": "2026-02-22",
       "value": 2,
       "data": {
-        "column": 12,
+        "column": 11,
         "fuel": 2
       }
     },
@@ -94,7 +94,7 @@
       "date": "2026-02-22",
       "value": 2,
       "data": {
-        "column": 12,
+        "column": 11,
         "fuel": 4,
         "activeDays": 2
       }
@@ -105,8 +105,8 @@
       "date": "2026-02-22",
       "value": 1,
       "data": {
-        "from": 12,
-        "to": 14,
+        "from": 11,
+        "to": 13,
         "fuel": 3
       }
     },
@@ -116,7 +116,7 @@
       "date": "2026-03-01",
       "value": 0,
       "data": {
-        "column": 13,
+        "column": 12,
         "fuel": 3
       }
     },
@@ -126,7 +126,7 @@
       "date": "2026-03-08",
       "value": 24,
       "data": {
-        "column": 14,
+        "column": 13,
         "fuel": 3
       }
     },
@@ -136,7 +136,7 @@
       "date": "2026-03-08",
       "value": 24,
       "data": {
-        "column": 14,
+        "column": 13,
         "fuel": 27,
         "activeDays": 2
       }
@@ -147,8 +147,8 @@
       "date": "2026-03-08",
       "value": 1,
       "data": {
-        "from": 14,
-        "to": 17,
+        "from": 13,
+        "to": 16,
         "fuel": 26
       }
     },
@@ -158,7 +158,7 @@
       "date": "2026-03-15",
       "value": 0,
       "data": {
-        "column": 15,
+        "column": 14,
         "fuel": 26
       }
     },
@@ -168,7 +168,7 @@
       "date": "2026-03-22",
       "value": 0,
       "data": {
-        "column": 16,
+        "column": 15,
         "fuel": 26
       }
     },
@@ -178,7 +178,7 @@
       "date": "2026-03-29",
       "value": 1,
       "data": {
-        "column": 17,
+        "column": 16,
         "fuel": 26
       }
     },
@@ -188,7 +188,7 @@
       "date": "2026-03-29",
       "value": 1,
       "data": {
-        "column": 17,
+        "column": 16,
         "fuel": 27,
         "activeDays": 1
       }
@@ -199,8 +199,8 @@
       "date": "2026-03-29",
       "value": 1,
       "data": {
-        "from": 17,
-        "to": 19,
+        "from": 16,
+        "to": 18,
         "fuel": 26
       }
     },
@@ -210,7 +210,7 @@
       "date": "2026-04-05",
       "value": 0,
       "data": {
-        "column": 18,
+        "column": 17,
         "fuel": 26
       }
     },
@@ -220,7 +220,7 @@
       "date": "2026-04-12",
       "value": 10,
       "data": {
-        "column": 19,
+        "column": 18,
         "fuel": 26
       }
     },
@@ -230,7 +230,7 @@
       "date": "2026-04-12",
       "value": 10,
       "data": {
-        "column": 19,
+        "column": 18,
         "fuel": 36,
         "activeDays": 2
       }
@@ -241,8 +241,8 @@
       "date": "2026-04-12",
       "value": 1,
       "data": {
-        "from": 19,
-        "to": 20,
+        "from": 18,
+        "to": 19,
         "fuel": 35
       }
     },
@@ -252,7 +252,7 @@
       "date": "2026-04-19",
       "value": 31,
       "data": {
-        "column": 20,
+        "column": 19,
         "fuel": 35
       }
     },
@@ -262,7 +262,7 @@
       "date": "2026-04-19",
       "value": 31,
       "data": {
-        "column": 20,
+        "column": 19,
         "fuel": 66,
         "activeDays": 5
       }
@@ -273,8 +273,8 @@
       "date": "2026-04-19",
       "value": 1,
       "data": {
-        "from": 20,
-        "to": 21,
+        "from": 19,
+        "to": 20,
         "fuel": 65
       }
     },
@@ -284,7 +284,7 @@
       "date": "2026-04-26",
       "value": 33,
       "data": {
-        "column": 21,
+        "column": 20,
         "fuel": 65
       }
     },
@@ -294,7 +294,7 @@
       "date": "2026-04-26",
       "value": 33,
       "data": {
-        "column": 21,
+        "column": 20,
         "fuel": 98,
         "activeDays": 4
       }
@@ -305,8 +305,8 @@
       "date": "2026-04-26",
       "value": 1,
       "data": {
-        "from": 21,
-        "to": 22,
+        "from": 20,
+        "to": 21,
         "fuel": 97
       }
     },
@@ -316,7 +316,7 @@
       "date": "2026-05-03",
       "value": 40,
       "data": {
-        "column": 22,
+        "column": 21,
         "fuel": 97
       }
     },
@@ -326,7 +326,7 @@
       "date": "2026-05-03",
       "value": 40,
       "data": {
-        "column": 22,
+        "column": 21,
         "fuel": 137,
         "activeDays": 3
       }
@@ -337,8 +337,8 @@
       "date": "2026-05-03",
       "value": 1,
       "data": {
-        "from": 22,
-        "to": 23,
+        "from": 21,
+        "to": 22,
         "fuel": 136
       }
     },
@@ -348,7 +348,7 @@
       "date": "2026-05-10",
       "value": 3,
       "data": {
-        "column": 23,
+        "column": 22,
         "fuel": 136
       }
     },
@@ -358,7 +358,7 @@
       "date": "2026-05-10",
       "value": 3,
       "data": {
-        "column": 23,
+        "column": 22,
         "fuel": 139,
         "activeDays": 3
       }
@@ -369,8 +369,8 @@
       "date": "2026-05-10",
       "value": 1,
       "data": {
-        "from": 23,
-        "to": 24,
+        "from": 22,
+        "to": 23,
         "fuel": 138
       }
     },
@@ -380,7 +380,7 @@
       "date": "2026-05-17",
       "value": 10,
       "data": {
-        "column": 24,
+        "column": 23,
         "fuel": 138
       }
     },
@@ -390,7 +390,7 @@
       "date": "2026-05-17",
       "value": 10,
       "data": {
-        "column": 24,
+        "column": 23,
         "fuel": 148,
         "activeDays": 4
       }
@@ -401,8 +401,8 @@
       "date": "2026-05-17",
       "value": 1,
       "data": {
-        "from": 24,
-        "to": 25,
+        "from": 23,
+        "to": 24,
         "fuel": 147
       }
     },
@@ -412,7 +412,7 @@
       "date": "2026-05-24",
       "value": 1,
       "data": {
-        "column": 25,
+        "column": 24,
         "fuel": 147
       }
     },
@@ -422,7 +422,7 @@
       "date": "2026-05-24",
       "value": 1,
       "data": {
-        "column": 25,
+        "column": 24,
         "fuel": 148,
         "activeDays": 1
       }
@@ -433,8 +433,8 @@
       "date": "2026-05-24",
       "value": 1,
       "data": {
-        "from": 25,
-        "to": 26,
+        "from": 24,
+        "to": 25,
         "fuel": 147
       }
     },
@@ -444,7 +444,7 @@
       "date": "2026-05-31",
       "value": 3,
       "data": {
-        "column": 26,
+        "column": 25,
         "fuel": 147
       }
     },
@@ -454,7 +454,7 @@
       "date": "2026-05-31",
       "value": 3,
       "data": {
-        "column": 26,
+        "column": 25,
         "fuel": 150,
         "activeDays": 1
       }
@@ -465,8 +465,8 @@
       "date": "2026-05-31",
       "value": 1,
       "data": {
-        "from": 26,
-        "to": 27,
+        "from": 25,
+        "to": 26,
         "fuel": 149
       }
     },
@@ -476,7 +476,7 @@
       "date": "2026-06-07",
       "value": 18,
       "data": {
-        "column": 27,
+        "column": 26,
         "fuel": 149
       }
     },
@@ -486,7 +486,7 @@
       "date": "2026-06-07",
       "value": 18,
       "data": {
-        "column": 27,
+        "column": 26,
         "fuel": 167,
         "activeDays": 1
       }
@@ -497,8 +497,8 @@
       "date": "2026-06-07",
       "value": 1,
       "data": {
-        "from": 27,
-        "to": 28,
+        "from": 26,
+        "to": 27,
         "fuel": 166
       }
     },
@@ -508,7 +508,7 @@
       "date": "2026-06-14",
       "value": 28,
       "data": {
-        "column": 28,
+        "column": 27,
         "fuel": 166
       }
     },
@@ -518,7 +518,7 @@
       "date": "2026-06-14",
       "value": 28,
       "data": {
-        "column": 28,
+        "column": 27,
         "fuel": 194,
         "activeDays": 4
       }
@@ -529,8 +529,8 @@
       "date": "2026-06-14",
       "value": 1,
       "data": {
-        "from": 28,
-        "to": 29,
+        "from": 27,
+        "to": 28,
         "fuel": 193
       }
     },
@@ -540,7 +540,7 @@
       "date": "2026-06-21",
       "value": 29,
       "data": {
-        "column": 29,
+        "column": 28,
         "fuel": 193
       }
     },
@@ -550,7 +550,7 @@
       "date": "2026-06-21",
       "value": 29,
       "data": {
-        "column": 29,
+        "column": 28,
         "fuel": 222,
         "activeDays": 1
       }
@@ -561,8 +561,8 @@
       "date": "2026-06-21",
       "value": 1,
       "data": {
-        "from": 29,
-        "to": 31,
+        "from": 28,
+        "to": 30,
         "fuel": 221
       }
     },
@@ -572,7 +572,7 @@
       "date": "2026-06-28",
       "value": 0,
       "data": {
-        "column": 30,
+        "column": 29,
         "fuel": 221
       }
     },
@@ -582,7 +582,7 @@
       "date": "2026-07-05",
       "value": 23,
       "data": {
-        "column": 31,
+        "column": 30,
         "fuel": 221
       }
     },
@@ -592,7 +592,7 @@
       "date": "2026-07-05",
       "value": 23,
       "data": {
-        "column": 31,
+        "column": 30,
         "fuel": 244,
         "activeDays": 4
       }
@@ -603,8 +603,8 @@
       "date": "2026-07-05",
       "value": 1,
       "data": {
-        "from": 31,
-        "to": 32,
+        "from": 30,
+        "to": 31,
         "fuel": 243
       }
     },
@@ -614,7 +614,7 @@
       "date": "2026-07-12",
       "value": 731,
       "data": {
-        "column": 32,
+        "column": 31,
         "fuel": 243
       }
     },
@@ -624,7 +624,7 @@
       "date": "2026-07-12",
       "value": 731,
       "data": {
-        "column": 32,
+        "column": 31,
         "fuel": 974,
         "activeDays": 6
       }
@@ -635,8 +635,8 @@
       "date": "2026-07-12",
       "value": 1,
       "data": {
-        "from": 32,
-        "to": 33,
+        "from": 31,
+        "to": 32,
         "fuel": 973
       }
     },
@@ -646,7 +646,7 @@
       "date": "2026-07-19",
       "value": 469,
       "data": {
-        "column": 33,
+        "column": 32,
         "fuel": 973
       }
     },
@@ -656,7 +656,7 @@
       "date": "2026-07-19",
       "value": 469,
       "data": {
-        "column": 33,
+        "column": 32,
         "fuel": 1442,
         "activeDays": 7
       }
@@ -667,8 +667,8 @@
       "date": "2026-07-19",
       "value": 1,
       "data": {
-        "from": 33,
-        "to": 34,
+        "from": 32,
+        "to": 33,
         "fuel": 1441
       }
     },
@@ -678,7 +678,7 @@
       "date": "2026-07-26",
       "value": 1047,
       "data": {
-        "column": 34,
+        "column": 33,
         "fuel": 1441
       }
     },
@@ -688,7 +688,7 @@
       "date": "2026-07-26",
       "value": 1047,
       "data": {
-        "column": 34,
+        "column": 33,
         "fuel": 2488,
         "activeDays": 7
       }
@@ -699,8 +699,8 @@
       "date": "2026-07-26",
       "value": 1,
       "data": {
-        "from": 34,
-        "to": 35,
+        "from": 33,
+        "to": 34,
         "fuel": 2487
       }
     },
@@ -710,7 +710,7 @@
       "date": "2026-08-02",
       "value": 560,
       "data": {
-        "column": 35,
+        "column": 34,
         "fuel": 2487
       }
     },
@@ -720,7 +720,7 @@
       "date": "2026-08-02",
       "value": 560,
       "data": {
-        "column": 35,
+        "column": 34,
         "fuel": 3047,
         "activeDays": 7
       }
@@ -731,8 +731,8 @@
       "date": "2026-08-02",
       "value": 1,
       "data": {
-        "from": 35,
-        "to": 36,
+        "from": 34,
+        "to": 35,
         "fuel": 3046
       }
     },
@@ -742,7 +742,7 @@
       "date": "2026-08-09",
       "value": 1606,
       "data": {
-        "column": 36,
+        "column": 35,
         "fuel": 3046
       }
     },
@@ -752,7 +752,7 @@
       "date": "2026-08-09",
       "value": 1606,
       "data": {
-        "column": 36,
+        "column": 35,
         "fuel": 4652,
         "activeDays": 7
       }
@@ -763,8 +763,8 @@
       "date": "2026-08-09",
       "value": 1,
       "data": {
-        "from": 36,
-        "to": 37,
+        "from": 35,
+        "to": 36,
         "fuel": 4651
       }
     },
@@ -774,7 +774,7 @@
       "date": "2026-08-16",
       "value": 1866,
       "data": {
-        "column": 37,
+        "column": 36,
         "fuel": 4651
       }
     },
@@ -784,7 +784,7 @@
       "date": "2026-08-16",
       "value": 1866,
       "data": {
-        "column": 37,
+        "column": 36,
         "fuel": 6517,
         "activeDays": 7
       }
@@ -795,8 +795,8 @@
       "date": "2026-08-16",
       "value": 1,
       "data": {
-        "from": 37,
-        "to": 38,
+        "from": 36,
+        "to": 37,
         "fuel": 6516
       }
     },
@@ -806,7 +806,7 @@
       "date": "2026-08-23",
       "value": 564,
       "data": {
-        "column": 38,
+        "column": 37,
         "fuel": 6516
       }
     },
@@ -816,7 +816,7 @@
       "date": "2026-08-23",
       "value": 564,
       "data": {
-        "column": 38,
+        "column": 37,
         "fuel": 7080,
         "activeDays": 7
       }
@@ -827,8 +827,8 @@
       "date": "2026-08-23",
       "value": 1,
       "data": {
-        "from": 38,
-        "to": 39,
+        "from": 37,
+        "to": 38,
         "fuel": 7079
       }
     },
@@ -838,7 +838,7 @@
       "date": "2026-08-30",
       "value": 447,
       "data": {
-        "column": 39,
+        "column": 38,
         "fuel": 7079
       }
     },
@@ -848,7 +848,7 @@
       "date": "2026-08-30",
       "value": 447,
       "data": {
-        "column": 39,
+        "column": 38,
         "fuel": 7526,
         "activeDays": 7
       }
@@ -859,8 +859,8 @@
       "date": "2026-08-30",
       "value": 1,
       "data": {
-        "from": 39,
-        "to": 40,
+        "from": 38,
+        "to": 39,
         "fuel": 7525
       }
     },
@@ -870,7 +870,7 @@
       "date": "2026-09-06",
       "value": 890,
       "data": {
-        "column": 40,
+        "column": 39,
         "fuel": 7525
       }
     },
@@ -880,7 +880,7 @@
       "date": "2026-09-06",
       "value": 890,
       "data": {
-        "column": 40,
+        "column": 39,
         "fuel": 8415,
         "activeDays": 7
       }
@@ -891,8 +891,8 @@
       "date": "2026-09-06",
       "value": 1,
       "data": {
-        "from": 40,
-        "to": 41,
+        "from": 39,
+        "to": 40,
         "fuel": 8414
       }
     },
@@ -902,7 +902,7 @@
       "date": "2026-09-13",
       "value": 754,
       "data": {
-        "column": 41,
+        "column": 40,
         "fuel": 8414
       }
     },
@@ -912,7 +912,7 @@
       "date": "2026-09-13",
       "value": 754,
       "data": {
-        "column": 41,
+        "column": 40,
         "fuel": 9168,
         "activeDays": 7
       }
@@ -923,8 +923,8 @@
       "date": "2026-09-13",
       "value": 1,
       "data": {
-        "from": 41,
-        "to": 42,
+        "from": 40,
+        "to": 41,
         "fuel": 9167
       }
     },
@@ -934,7 +934,7 @@
       "date": "2026-09-20",
       "value": 1197,
       "data": {
-        "column": 42,
+        "column": 41,
         "fuel": 9167
       }
     },
@@ -944,7 +944,7 @@
       "date": "2026-09-20",
       "value": 1197,
       "data": {
-        "column": 42,
+        "column": 41,
         "fuel": 10364,
         "activeDays": 7
       }
@@ -955,8 +955,8 @@
       "date": "2026-09-20",
       "value": 1,
       "data": {
-        "from": 42,
-        "to": 43,
+        "from": 41,
+        "to": 42,
         "fuel": 10363
       }
     },
@@ -966,7 +966,7 @@
       "date": "2026-09-27",
       "value": 657,
       "data": {
-        "column": 43,
+        "column": 42,
         "fuel": 10363
       }
     },
@@ -976,7 +976,7 @@
       "date": "2026-09-27",
       "value": 657,
       "data": {
-        "column": 43,
+        "column": 42,
         "fuel": 11020,
         "activeDays": 7
       }
@@ -987,8 +987,8 @@
       "date": "2026-09-27",
       "value": 1,
       "data": {
-        "from": 43,
-        "to": 44,
+        "from": 42,
+        "to": 43,
         "fuel": 11019
       }
     },
@@ -998,7 +998,7 @@
       "date": "2026-10-04",
       "value": 1694,
       "data": {
-        "column": 44,
+        "column": 43,
         "fuel": 11019
       }
     },
@@ -1008,7 +1008,7 @@
       "date": "2026-10-04",
       "value": 1694,
       "data": {
-        "column": 44,
+        "column": 43,
         "fuel": 12713,
         "activeDays": 7
       }
@@ -1019,8 +1019,8 @@
       "date": "2026-10-04",
       "value": 1,
       "data": {
-        "from": 44,
-        "to": 45,
+        "from": 43,
+        "to": 44,
         "fuel": 12712
       }
     },
@@ -1030,7 +1030,7 @@
       "date": "2026-10-11",
       "value": 1629,
       "data": {
-        "column": 45,
+        "column": 44,
         "fuel": 12712
       }
     },
@@ -1040,7 +1040,7 @@
       "date": "2026-10-11",
       "value": 1629,
       "data": {
-        "column": 45,
+        "column": 44,
         "fuel": 14341,
         "activeDays": 7
       }
@@ -1051,8 +1051,8 @@
       "date": "2026-10-11",
       "value": 1,
       "data": {
-        "from": 45,
-        "to": 46,
+        "from": 44,
+        "to": 45,
         "fuel": 14340
       }
     },
@@ -1062,7 +1062,7 @@
       "date": "2026-10-18",
       "value": 1632,
       "data": {
-        "column": 46,
+        "column": 45,
         "fuel": 14340
       }
     },
@@ -1072,7 +1072,7 @@
       "date": "2026-10-18",
       "value": 1632,
       "data": {
-        "column": 46,
+        "column": 45,
         "fuel": 15972,
         "activeDays": 7
       }
@@ -1083,8 +1083,8 @@
       "date": "2026-10-18",
       "value": 1,
       "data": {
-        "from": 46,
-        "to": 47,
+        "from": 45,
+        "to": 46,
         "fuel": 15971
       }
     },
@@ -1094,7 +1094,7 @@
       "date": "2026-10-25",
       "value": 2370,
       "data": {
-        "column": 47,
+        "column": 46,
         "fuel": 15971
       }
     },
@@ -1104,7 +1104,7 @@
       "date": "2026-10-25",
       "value": 2370,
       "data": {
-        "column": 47,
+        "column": 46,
         "fuel": 18341,
         "activeDays": 7
       }
@@ -1115,8 +1115,8 @@
       "date": "2026-10-25",
       "value": 1,
       "data": {
-        "from": 47,
-        "to": 48,
+        "from": 46,
+        "to": 47,
         "fuel": 18340
       }
     },
@@ -1126,7 +1126,7 @@
       "date": "2026-11-01",
       "value": 2793,
       "data": {
-        "column": 48,
+        "column": 47,
         "fuel": 18340
       }
     },
@@ -1136,7 +1136,7 @@
       "date": "2026-11-01",
       "value": 2793,
       "data": {
-        "column": 48,
+        "column": 47,
         "fuel": 21133,
         "activeDays": 7
       }
@@ -1147,8 +1147,8 @@
       "date": "2026-11-01",
       "value": 1,
       "data": {
-        "from": 48,
-        "to": 49,
+        "from": 47,
+        "to": 48,
         "fuel": 21132
       }
     },
@@ -1158,7 +1158,7 @@
       "date": "2026-11-08",
       "value": 3585,
       "data": {
-        "column": 49,
+        "column": 48,
         "fuel": 21132
       }
     },
@@ -1168,7 +1168,7 @@
       "date": "2026-11-08",
       "value": 3585,
       "data": {
-        "column": 49,
+        "column": 48,
         "fuel": 24717,
         "activeDays": 7
       }
@@ -1179,8 +1179,8 @@
       "date": "2026-11-08",
       "value": 1,
       "data": {
-        "from": 49,
-        "to": 50,
+        "from": 48,
+        "to": 49,
         "fuel": 24716
       }
     },
@@ -1190,7 +1190,7 @@
       "date": "2026-11-15",
       "value": 3230,
       "data": {
-        "column": 50,
+        "column": 49,
         "fuel": 24716
       }
     },
@@ -1200,7 +1200,7 @@
       "date": "2026-11-15",
       "value": 3230,
       "data": {
-        "column": 50,
+        "column": 49,
         "fuel": 27946,
         "activeDays": 7
       }
@@ -1211,8 +1211,8 @@
       "date": "2026-11-15",
       "value": 1,
       "data": {
-        "from": 50,
-        "to": 51,
+        "from": 49,
+        "to": 50,
         "fuel": 27945
       }
     },
@@ -1220,9 +1220,9 @@
       "time": 63.36000000000002,
       "type": "planet-arrive",
       "date": "2026-11-22",
-      "value": 2660,
+      "value": 2680,
       "data": {
-        "column": 51,
+        "column": 50,
         "fuel": 27945
       }
     },
@@ -1230,10 +1230,10 @@
       "time": 63.36000000000002,
       "type": "station-refuel",
       "date": "2026-11-22",
-      "value": 2660,
+      "value": 2680,
       "data": {
-        "column": 51,
-        "fuel": 30605,
+        "column": 50,
+        "fuel": 30625,
         "activeDays": 7
       }
     },
@@ -1243,30 +1243,62 @@
       "date": "2026-11-22",
       "value": 1,
       "data": {
-        "from": 51,
-        "to": 52,
-        "fuel": 30604
+        "from": 50,
+        "to": 51,
+        "fuel": 30624
       }
     },
     {
       "time": 65.07000000000002,
       "type": "planet-arrive",
       "date": "2026-11-29",
-      "value": 3253,
+      "value": 3588,
       "data": {
-        "column": 52,
-        "fuel": 30604
+        "column": 51,
+        "fuel": 30624
       }
     },
     {
       "time": 65.07000000000002,
       "type": "station-refuel",
       "date": "2026-11-29",
-      "value": 3253,
+      "value": 3588,
+      "data": {
+        "column": 51,
+        "fuel": 34212,
+        "activeDays": 7
+      }
+    },
+    {
+      "time": 65.92000000000002,
+      "type": "jump-depart",
+      "date": "2026-11-29",
+      "value": 1,
+      "data": {
+        "from": 51,
+        "to": 52,
+        "fuel": 34211
+      }
+    },
+    {
+      "time": 66.78000000000002,
+      "type": "planet-arrive",
+      "date": "2026-12-06",
+      "value": 233,
       "data": {
         "column": 52,
-        "fuel": 33857,
-        "activeDays": 7
+        "fuel": 34211
+      }
+    },
+    {
+      "time": 66.78000000000002,
+      "type": "station-refuel",
+      "date": "2026-12-06",
+      "value": 233,
+      "data": {
+        "column": 52,
+        "fuel": 34444,
+        "activeDays": 1
       }
     }
   ]
