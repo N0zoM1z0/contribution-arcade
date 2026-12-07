@@ -1,18 +1,18 @@
 {
   "username": "N0zoM1z0",
   "id": "archaeology",
-  "duration": 50.95,
+  "duration": 51.2,
   "metrics": {
-    "excavations": 188,
-    "ore": 34482,
+    "excavations": 189,
+    "ore": 34962,
     "treasure": 1,
-    "treasureStreak": 147,
+    "treasureStreak": 148,
     "ordering": "count-ascending"
   },
   "checkpoints": [
     1.8,
     24.62,
-    47.9075
+    48.1575
   ],
   "events": [
     {
@@ -2663,6 +2663,29 @@
     {
       "time": 29.75,
       "type": "shaft-enter",
+      "date": "2026-12-07",
+      "data": {
+        "column": 52,
+        "row": 1,
+        "x": 1062.3396226415093,
+        "y": 140.25
+      }
+    },
+    {
+      "time": 29.87,
+      "type": "ore-excavate",
+      "date": "2026-12-07",
+      "value": 187,
+      "data": {
+        "tier": "diamond",
+        "x": 1062.3396226415093,
+        "y": 140.25,
+        "removed": true
+      }
+    },
+    {
+      "time": 30,
+      "type": "shaft-enter",
       "date": "2026-10-15",
       "data": {
         "column": 44,
@@ -2672,7 +2695,7 @@
       }
     },
     {
-      "time": 29.87,
+      "time": 30.12,
       "type": "ore-excavate",
       "date": "2026-10-15",
       "value": 198,
@@ -2684,7 +2707,7 @@
       }
     },
     {
-      "time": 30,
+      "time": 30.25,
       "type": "shaft-enter",
       "date": "2026-11-03",
       "data": {
@@ -2695,7 +2718,7 @@
       }
     },
     {
-      "time": 30.12,
+      "time": 30.37,
       "type": "ore-excavate",
       "date": "2026-11-03",
       "value": 198,
@@ -2707,7 +2730,7 @@
       }
     },
     {
-      "time": 30.25,
+      "time": 30.5,
       "type": "shaft-enter",
       "date": "2026-07-26",
       "data": {
@@ -2718,7 +2741,7 @@
       }
     },
     {
-      "time": 30.37,
+      "time": 30.62,
       "type": "ore-excavate",
       "date": "2026-07-26",
       "value": 204,
@@ -2730,7 +2753,7 @@
       }
     },
     {
-      "time": 30.5,
+      "time": 30.75,
       "type": "shaft-enter",
       "date": "2026-10-13",
       "data": {
@@ -2741,7 +2764,7 @@
       }
     },
     {
-      "time": 30.62,
+      "time": 30.87,
       "type": "ore-excavate",
       "date": "2026-10-13",
       "value": 206,
@@ -2753,7 +2776,7 @@
       }
     },
     {
-      "time": 30.75,
+      "time": 31,
       "type": "shaft-enter",
       "date": "2026-07-28",
       "data": {
@@ -2764,7 +2787,7 @@
       }
     },
     {
-      "time": 30.87,
+      "time": 31.12,
       "type": "ore-excavate",
       "date": "2026-07-28",
       "value": 211,
@@ -2776,7 +2799,7 @@
       }
     },
     {
-      "time": 31,
+      "time": 31.25,
       "type": "shaft-enter",
       "date": "2026-08-17",
       "data": {
@@ -2787,7 +2810,7 @@
       }
     },
     {
-      "time": 31.12,
+      "time": 31.37,
       "type": "ore-excavate",
       "date": "2026-08-17",
       "value": 212,
@@ -2799,7 +2822,7 @@
       }
     },
     {
-      "time": 31.25,
+      "time": 31.5,
       "type": "shaft-enter",
       "date": "2026-09-20",
       "data": {
@@ -2810,7 +2833,7 @@
       }
     },
     {
-      "time": 31.37,
+      "time": 31.62,
       "type": "ore-excavate",
       "date": "2026-09-20",
       "value": 212,
@@ -2822,7 +2845,7 @@
       }
     },
     {
-      "time": 31.5,
+      "time": 31.75,
       "type": "shaft-enter",
       "date": "2026-10-14",
       "data": {
@@ -2833,7 +2856,7 @@
       }
     },
     {
-      "time": 31.62,
+      "time": 31.87,
       "type": "ore-excavate",
       "date": "2026-10-14",
       "value": 214,
@@ -2845,7 +2868,7 @@
       }
     },
     {
-      "time": 31.75,
+      "time": 32,
       "type": "shaft-enter",
       "date": "2026-09-21",
       "data": {
@@ -2856,7 +2879,7 @@
       }
     },
     {
-      "time": 31.87,
+      "time": 32.12,
       "type": "ore-excavate",
       "date": "2026-09-21",
       "value": 217,
@@ -2868,7 +2891,7 @@
       }
     },
     {
-      "time": 32,
+      "time": 32.25,
       "type": "shaft-enter",
       "date": "2026-09-12",
       "data": {
@@ -2879,7 +2902,7 @@
       }
     },
     {
-      "time": 32.12,
+      "time": 32.37,
       "type": "ore-excavate",
       "date": "2026-09-12",
       "value": 219,
@@ -2891,7 +2914,7 @@
       }
     },
     {
-      "time": 32.25,
+      "time": 32.5,
       "type": "shaft-enter",
       "date": "2026-08-22",
       "data": {
@@ -2902,7 +2925,7 @@
       }
     },
     {
-      "time": 32.37,
+      "time": 32.62,
       "type": "ore-excavate",
       "date": "2026-08-22",
       "value": 220,
@@ -2914,7 +2937,7 @@
       }
     },
     {
-      "time": 32.5,
+      "time": 32.75,
       "type": "shaft-enter",
       "date": "2026-10-16",
       "data": {
@@ -2925,7 +2948,7 @@
       }
     },
     {
-      "time": 32.62,
+      "time": 32.87,
       "type": "ore-excavate",
       "date": "2026-10-16",
       "value": 227,
@@ -2937,7 +2960,7 @@
       }
     },
     {
-      "time": 32.75,
+      "time": 33,
       "type": "shaft-enter",
       "date": "2026-10-08",
       "data": {
@@ -2948,7 +2971,7 @@
       }
     },
     {
-      "time": 32.87,
+      "time": 33.12,
       "type": "ore-excavate",
       "date": "2026-10-08",
       "value": 229,
@@ -2960,7 +2983,7 @@
       }
     },
     {
-      "time": 33,
+      "time": 33.25,
       "type": "shaft-enter",
       "date": "2026-11-22",
       "data": {
@@ -2971,7 +2994,7 @@
       }
     },
     {
-      "time": 33.12,
+      "time": 33.37,
       "type": "ore-excavate",
       "date": "2026-11-22",
       "value": 229,
@@ -2983,7 +3006,7 @@
       }
     },
     {
-      "time": 33.25,
+      "time": 33.5,
       "type": "shaft-enter",
       "date": "2026-07-17",
       "data": {
@@ -2994,7 +3017,7 @@
       }
     },
     {
-      "time": 33.37,
+      "time": 33.62,
       "type": "ore-excavate",
       "date": "2026-07-17",
       "value": 231,
@@ -3006,7 +3029,7 @@
       }
     },
     {
-      "time": 33.5,
+      "time": 33.75,
       "type": "shaft-enter",
       "date": "2026-07-27",
       "data": {
@@ -3017,7 +3040,7 @@
       }
     },
     {
-      "time": 33.62,
+      "time": 33.87,
       "type": "ore-excavate",
       "date": "2026-07-27",
       "value": 232,
@@ -3025,29 +3048,6 @@
         "tier": "diamond",
         "x": 695.2452830188679,
         "y": 140.25,
-        "removed": true
-      }
-    },
-    {
-      "time": 33.75,
-      "type": "shaft-enter",
-      "date": "2026-12-06",
-      "data": {
-        "column": 52,
-        "row": 0,
-        "x": 1062.3396226415093,
-        "y": 121.25
-      }
-    },
-    {
-      "time": 33.87,
-      "type": "ore-excavate",
-      "date": "2026-12-06",
-      "value": 233,
-      "data": {
-        "tier": "diamond",
-        "x": 1062.3396226415093,
-        "y": 121.25,
         "removed": true
       }
     },
@@ -3687,7 +3687,7 @@
       "time": 40.87,
       "type": "ore-excavate",
       "date": "2026-08-15",
-      "value": 391,
+      "value": 389,
       "data": {
         "tier": "diamond",
         "x": 733.8867924528302,
@@ -4043,6 +4043,29 @@
     {
       "time": 44.75,
       "type": "shaft-enter",
+      "date": "2026-12-06",
+      "data": {
+        "column": 52,
+        "row": 0,
+        "x": 1062.3396226415093,
+        "y": 121.25
+      }
+    },
+    {
+      "time": 44.87,
+      "type": "ore-excavate",
+      "date": "2026-12-06",
+      "value": 529,
+      "data": {
+        "tier": "diamond",
+        "x": 1062.3396226415093,
+        "y": 121.25,
+        "removed": true
+      }
+    },
+    {
+      "time": 45,
+      "type": "shaft-enter",
       "date": "2026-11-06",
       "data": {
         "column": 47,
@@ -4052,7 +4075,7 @@
       }
     },
     {
-      "time": 44.87,
+      "time": 45.12,
       "type": "ore-excavate",
       "date": "2026-11-06",
       "value": 538,
@@ -4064,7 +4087,7 @@
       }
     },
     {
-      "time": 45,
+      "time": 45.25,
       "type": "shaft-enter",
       "date": "2026-11-08",
       "data": {
@@ -4075,7 +4098,7 @@
       }
     },
     {
-      "time": 45.12,
+      "time": 45.37,
       "type": "ore-excavate",
       "date": "2026-11-08",
       "value": 542,
@@ -4087,7 +4110,7 @@
       }
     },
     {
-      "time": 45.25,
+      "time": 45.5,
       "type": "shaft-enter",
       "date": "2026-11-19",
       "data": {
@@ -4098,7 +4121,7 @@
       }
     },
     {
-      "time": 45.37,
+      "time": 45.62,
       "type": "ore-excavate",
       "date": "2026-11-19",
       "value": 558,
@@ -4110,7 +4133,7 @@
       }
     },
     {
-      "time": 45.5,
+      "time": 45.75,
       "type": "shaft-enter",
       "date": "2026-11-05",
       "data": {
@@ -4121,7 +4144,7 @@
       }
     },
     {
-      "time": 45.62,
+      "time": 45.87,
       "type": "ore-excavate",
       "date": "2026-11-05",
       "value": 579,
@@ -4133,7 +4156,7 @@
       }
     },
     {
-      "time": 45.75,
+      "time": 46,
       "type": "shaft-enter",
       "date": "2026-11-25",
       "data": {
@@ -4144,7 +4167,7 @@
       }
     },
     {
-      "time": 45.87,
+      "time": 46.12,
       "type": "ore-excavate",
       "date": "2026-11-25",
       "value": 579,
@@ -4156,7 +4179,7 @@
       }
     },
     {
-      "time": 46,
+      "time": 46.25,
       "type": "shaft-enter",
       "date": "2026-11-09",
       "data": {
@@ -4167,7 +4190,7 @@
       }
     },
     {
-      "time": 46.12,
+      "time": 46.37,
       "type": "ore-excavate",
       "date": "2026-11-09",
       "value": 586,
@@ -4179,7 +4202,7 @@
       }
     },
     {
-      "time": 46.25,
+      "time": 46.5,
       "type": "shaft-enter",
       "date": "2026-11-20",
       "data": {
@@ -4190,7 +4213,7 @@
       }
     },
     {
-      "time": 46.37,
+      "time": 46.62,
       "type": "ore-excavate",
       "date": "2026-11-20",
       "value": 596,
@@ -4202,7 +4225,7 @@
       }
     },
     {
-      "time": 46.5,
+      "time": 46.75,
       "type": "shaft-enter",
       "date": "2026-11-12",
       "data": {
@@ -4213,7 +4236,7 @@
       }
     },
     {
-      "time": 46.62,
+      "time": 46.87,
       "type": "ore-excavate",
       "date": "2026-11-12",
       "value": 618,
@@ -4225,7 +4248,7 @@
       }
     },
     {
-      "time": 46.75,
+      "time": 47,
       "type": "shaft-enter",
       "date": "2026-12-05",
       "data": {
@@ -4236,7 +4259,7 @@
       }
     },
     {
-      "time": 46.87,
+      "time": 47.12,
       "type": "ore-excavate",
       "date": "2026-12-05",
       "value": 622,
@@ -4248,7 +4271,7 @@
       }
     },
     {
-      "time": 47,
+      "time": 47.25,
       "type": "shaft-enter",
       "date": "2026-11-07",
       "data": {
@@ -4259,7 +4282,7 @@
       }
     },
     {
-      "time": 47.12,
+      "time": 47.37,
       "type": "ore-excavate",
       "date": "2026-11-07",
       "value": 648,
@@ -4271,7 +4294,7 @@
       }
     },
     {
-      "time": 47.25,
+      "time": 47.5,
       "type": "shaft-enter",
       "date": "2026-12-02",
       "data": {
@@ -4282,7 +4305,7 @@
       }
     },
     {
-      "time": 47.37,
+      "time": 47.62,
       "type": "ore-excavate",
       "date": "2026-12-02",
       "value": 758,
@@ -4294,7 +4317,7 @@
       }
     },
     {
-      "time": 47.5,
+      "time": 47.75,
       "type": "shaft-enter",
       "date": "2026-11-11",
       "data": {
@@ -4305,10 +4328,10 @@
       }
     },
     {
-      "time": 47.62,
+      "time": 47.87,
       "type": "ore-excavate",
       "date": "2026-11-11",
-      "value": 830,
+      "value": 829,
       "data": {
         "tier": "diamond",
         "x": 985.0566037735849,
@@ -4317,7 +4340,7 @@
       }
     },
     {
-      "time": 47.75,
+      "time": 48,
       "type": "shaft-enter",
       "date": "2026-12-03",
       "data": {
@@ -4328,7 +4351,7 @@
       }
     },
     {
-      "time": 47.87,
+      "time": 48.12,
       "type": "ore-excavate",
       "date": "2026-12-03",
       "value": 876,
@@ -4340,10 +4363,10 @@
       }
     },
     {
-      "time": 47.9075,
+      "time": 48.1575,
       "type": "treasure-unlock",
-      "date": "2026-12-06",
-      "value": 147,
+      "date": "2026-12-07",
+      "value": 148,
       "data": {
         "threshold": 5,
         "streakDates": [
@@ -4493,7 +4516,8 @@
           "2026-12-03",
           "2026-12-04",
           "2026-12-05",
-          "2026-12-06"
+          "2026-12-06",
+          "2026-12-07"
         ]
       }
     }
