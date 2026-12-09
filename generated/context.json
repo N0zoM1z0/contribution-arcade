@@ -1,10 +1,10 @@
 {
   "source": "github-public",
-  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-12-09 to 2026-12-08.",
+  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-12-10 to 2026-12-09.",
   "languages": [
     {
       "name": "C++",
-      "weight": 23520,
+      "weight": 23642,
       "color": "#f34b7d"
     },
     {
@@ -19,7 +19,7 @@
     },
     {
       "name": "Rust",
-      "weight": 774,
+      "weight": 776,
       "color": "#dea584"
     },
     {
@@ -64,7 +64,7 @@
     }
   ],
   "activity": {
-    "commits": 33219,
+    "commits": 33343,
     "issues": 493,
     "pullRequests": 1120,
     "reviews": 209
