@@ -1,18 +1,18 @@
 {
   "username": "N0zoM1z0",
   "id": "match3",
-  "duration": 7,
+  "duration": 10.21,
   "metrics": {
-    "swaps": 0,
-    "matchedDates": 154,
-    "contributions": 26272,
+    "swaps": 3,
+    "matchedDates": 163,
+    "contributions": 28681,
     "cascades": 2,
     "reserve": 0
   },
   "checkpoints": [
     1.25,
     2.42,
-    5.5
+    8.71
   ],
   "events": [
     {
@@ -2427,8 +2427,235 @@
     },
     {
       "time": 4.06,
+      "type": "swap",
+      "value": 287,
+      "data": {
+        "a": {
+          "x": 51,
+          "y": 3
+        },
+        "b": {
+          "x": 52,
+          "y": 3
+        },
+        "dates": [
+          "2026-11-29",
+          "2026-12-09"
+        ],
+        "matchSize": 3
+      }
+    },
+    {
+      "time": 4.51,
+      "type": "gem-match",
+      "date": "2026-12-08",
+      "value": 154,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 2,
+        "originalColumn": 52,
+        "originalRow": 2
+      }
+    },
+    {
+      "time": 4.51,
+      "type": "gem-match",
+      "date": "2026-11-29",
+      "value": 124,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 3,
+        "originalColumn": 51,
+        "originalRow": 0
+      }
+    },
+    {
+      "time": 4.51,
+      "type": "gem-match",
+      "date": "2026-12-10",
+      "value": 9,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 4,
+        "originalColumn": 52,
+        "originalRow": 4
+      }
+    },
+    {
+      "time": 5.109999999999999,
+      "type": "gravity",
+      "value": 2,
+      "data": {
+        "depth": 0,
+        "falls": [
+          {
+            "date": "2026-12-06",
+            "column": 52,
+            "fromRow": 0,
+            "row": 3
+          },
+          {
+            "date": "2026-12-07",
+            "column": 52,
+            "fromRow": 1,
+            "row": 4
+          }
+        ],
+        "refilledDates": []
+      }
+    },
+    {
+      "time": 5.61,
+      "type": "swap",
+      "value": 763,
+      "data": {
+        "a": {
+          "x": 50,
+          "y": 5
+        },
+        "b": {
+          "x": 51,
+          "y": 5
+        },
+        "dates": [
+          "2026-11-26",
+          "2026-12-04"
+        ],
+        "matchSize": 3
+      }
+    },
+    {
+      "time": 6.0600000000000005,
+      "type": "gem-match",
+      "date": "2026-12-09",
+      "value": 225,
+      "data": {
+        "depth": 0,
+        "column": 51,
+        "row": 3,
+        "originalColumn": 52,
+        "originalRow": 3
+      }
+    },
+    {
+      "time": 6.0600000000000005,
+      "type": "gem-match",
+      "date": "2026-11-30",
+      "value": 247,
+      "data": {
+        "depth": 0,
+        "column": 51,
+        "row": 4,
+        "originalColumn": 51,
+        "originalRow": 1
+      }
+    },
+    {
+      "time": 6.0600000000000005,
+      "type": "gem-match",
+      "date": "2026-11-26",
+      "value": 291,
+      "data": {
+        "depth": 0,
+        "column": 51,
+        "row": 5,
+        "originalColumn": 50,
+        "originalRow": 4
+      }
+    },
+    {
+      "time": 6.66,
+      "type": "gravity",
+      "value": 0,
+      "data": {
+        "depth": 0,
+        "falls": [],
+        "refilledDates": []
+      }
+    },
+    {
+      "time": 7.160000000000001,
+      "type": "swap",
+      "value": 1359,
+      "data": {
+        "a": {
+          "x": 49,
+          "y": 4
+        },
+        "b": {
+          "x": 50,
+          "y": 4
+        },
+        "dates": [
+          "2026-11-15",
+          "2026-11-25"
+        ],
+        "matchSize": 3
+      }
+    },
+    {
+      "time": 7.610000000000001,
+      "type": "gem-match",
+      "date": "2026-11-23",
+      "value": 483,
+      "data": {
+        "depth": 0,
+        "column": 50,
+        "row": 3,
+        "originalColumn": 50,
+        "originalRow": 1
+      }
+    },
+    {
+      "time": 7.610000000000001,
+      "type": "gem-match",
+      "date": "2026-11-15",
+      "value": 438,
+      "data": {
+        "depth": 0,
+        "column": 50,
+        "row": 4,
+        "originalColumn": 49,
+        "originalRow": 0
+      }
+    },
+    {
+      "time": 7.610000000000001,
+      "type": "gem-match",
+      "date": "2026-12-04",
+      "value": 438,
+      "data": {
+        "depth": 0,
+        "column": 50,
+        "row": 5,
+        "originalColumn": 51,
+        "originalRow": 5
+      }
+    },
+    {
+      "time": 8.21,
+      "type": "gravity",
+      "value": 1,
+      "data": {
+        "depth": 0,
+        "falls": [
+          {
+            "date": "2026-11-22",
+            "column": 50,
+            "fromRow": 2,
+            "row": 5
+          }
+        ],
+        "refilledDates": []
+      }
+    },
+    {
+      "time": 8.71,
       "type": "no-moves",
-      "value": 26272
+      "value": 28681
     }
   ]
 }
