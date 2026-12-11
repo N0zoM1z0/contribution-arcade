@@ -5,7 +5,7 @@
   "metrics": {
     "swaps": 3,
     "matchedDates": 163,
-    "contributions": 28681,
+    "contributions": 28744,
     "cascades": 2,
     "reserve": 0
   },
@@ -2428,7 +2428,7 @@
     {
       "time": 4.06,
       "type": "swap",
-      "value": 287,
+      "value": 350,
       "data": {
         "a": {
           "x": 51,
@@ -2475,7 +2475,7 @@
       "time": 4.51,
       "type": "gem-match",
       "date": "2026-12-10",
-      "value": 9,
+      "value": 72,
       "data": {
         "depth": 0,
         "column": 52,
@@ -2655,7 +2655,7 @@
     {
       "time": 8.71,
       "type": "no-moves",
-      "value": 28681
+      "value": 28744
     }
   ]
 }

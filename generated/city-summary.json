@@ -4,10 +4,10 @@
   "duration": 30,
   "metrics": {
     "buildings": 39,
-    "contributions": 35467,
+    "contributions": 36058,
     "tallest": 165.332,
     "peakWeek": 3588,
-    "floors": 384
+    "floors": 385
   },
   "checkpoints": [
     4,
@@ -1175,10 +1175,10 @@
       "time": 26.2,
       "type": "foundation",
       "date": "2026-12-06",
-      "value": 1224,
+      "value": 1815,
       "data": {
         "column": 52,
-        "height": 148.37751323034186
+        "height": 156.18304879549038
       }
     },
     {
@@ -1196,10 +1196,10 @@
       "time": 26.599999999999998,
       "type": "frame",
       "date": "2026-12-06",
-      "value": 1224,
+      "value": 1815,
       "data": {
         "column": 52,
-        "floors": 15
+        "floors": 16
       }
     },
     {
@@ -1217,11 +1217,11 @@
       "time": 27.45,
       "type": "building-complete",
       "date": "2026-12-06",
-      "value": 1224,
+      "value": 1815,
       "data": {
         "column": 52,
-        "height": 148.37751323034186,
-        "floors": 15
+        "height": 156.18304879549038,
+        "floors": 16
       }
     }
   ]
