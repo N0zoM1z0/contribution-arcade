@@ -4,7 +4,7 @@
   "duration": 30.5,
   "metrics": {
     "generations": 44,
-    "seedCells": 193,
+    "seedCells": 194,
     "finalPopulation": 16,
     "topology": "finite B3/S23 on actual dates"
   },
@@ -17,7 +17,7 @@
     {
       "time": 1.8,
       "type": "generation",
-      "value": 193,
+      "value": 194,
       "data": {
         "generation": 0,
         "alive": [
@@ -213,14 +213,15 @@
           "52,2",
           "52,3",
           "52,4",
-          "52,5"
+          "52,5",
+          "52,6"
         ]
       }
     },
     {
       "time": 2.38,
       "type": "generation",
-      "value": 35,
+      "value": 36,
       "data": {
         "generation": 1,
         "alive": [
@@ -258,7 +259,8 @@
           "29,5",
           "30,6",
           "31,0",
-          "52,0"
+          "52,0",
+          "52,6"
         ]
       }
     },

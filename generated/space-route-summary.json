@@ -5,9 +5,9 @@
   "metrics": {
     "planets": 53,
     "stations": 39,
-    "refueled": 36058,
+    "refueled": 37094,
     "fuelBurned": 38,
-    "fuelRemaining": 36020,
+    "fuelRemaining": 37056,
     "fuelPerJump": 1
   },
   "checkpoints": [
@@ -1284,7 +1284,7 @@
       "time": 66.78000000000002,
       "type": "planet-arrive",
       "date": "2026-12-06",
-      "value": 1815,
+      "value": 2851,
       "data": {
         "column": 52,
         "fuel": 34205
@@ -1294,11 +1294,11 @@
       "time": 66.78000000000002,
       "type": "station-refuel",
       "date": "2026-12-06",
-      "value": 1815,
+      "value": 2851,
       "data": {
         "column": 52,
-        "fuel": 36020,
-        "activeDays": 6
+        "fuel": 37056,
+        "activeDays": 7
       }
     }
   ]
