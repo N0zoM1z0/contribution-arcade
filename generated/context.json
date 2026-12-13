@@ -1,15 +1,15 @@
 {
   "source": "github-public",
-  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-12-13 to 2026-12-12.",
+  "coverage": "Observed public activity: up to 100 repositories per type and 100 commit days per repository. Languages use repository primary languages, weighted by sampled commits. Period: 2025-12-14 to 2026-12-13.",
   "languages": [
     {
       "name": "C++",
-      "weight": 25476,
+      "weight": 26126,
       "color": "#f34b7d"
     },
     {
       "name": "Python",
-      "weight": 6887,
+      "weight": 6893,
       "color": "#3572A5"
     },
     {
@@ -64,9 +64,9 @@
     }
   ],
   "activity": {
-    "commits": 35180,
+    "commits": 35836,
     "issues": 493,
-    "pullRequests": 1130,
+    "pullRequests": 1131,
     "reviews": 209
   }
 }

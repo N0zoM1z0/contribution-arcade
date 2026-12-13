@@ -1,23 +1,23 @@
 {
   "username": "N0zoM1z0",
   "id": "train",
-  "duration": 41.93,
+  "duration": 42.30500000000001,
   "metrics": {
     "weeks": 53,
-    "stops": 39,
-    "contributions": 37094,
+    "stops": 40,
+    "contributions": 37751,
     "seasonChanges": 5
   },
   "checkpoints": [
     1.2,
-    15.664999999999997,
-    38.93
+    16.04,
+    39.30500000000001
   ],
   "events": [
     {
       "time": 0.8,
       "type": "week-pass",
-      "date": "2025-12-07",
+      "date": "2025-12-14",
       "value": 0,
       "data": {
         "column": 0,
@@ -29,7 +29,7 @@
     {
       "time": 0.8,
       "type": "season-change",
-      "date": "2025-12-07",
+      "date": "2025-12-14",
       "data": {
         "season": "WINTER",
         "hemisphere": "northern"
@@ -38,7 +38,7 @@
     {
       "time": 0.8,
       "type": "train-depart",
-      "date": "2025-12-07",
+      "date": "2025-12-14",
       "data": {
         "column": 0,
         "nextColumn": 1
@@ -47,7 +47,7 @@
     {
       "time": 1.1600000000000001,
       "type": "week-pass",
-      "date": "2025-12-14",
+      "date": "2025-12-21",
       "value": 0,
       "data": {
         "column": 1,
@@ -59,7 +59,7 @@
     {
       "time": 1.1600000000000001,
       "type": "train-depart",
-      "date": "2025-12-14",
+      "date": "2025-12-21",
       "data": {
         "column": 1,
         "nextColumn": 2
@@ -68,7 +68,7 @@
     {
       "time": 1.52,
       "type": "week-pass",
-      "date": "2025-12-21",
+      "date": "2025-12-28",
       "value": 0,
       "data": {
         "column": 2,
@@ -80,7 +80,7 @@
     {
       "time": 1.52,
       "type": "train-depart",
-      "date": "2025-12-21",
+      "date": "2025-12-28",
       "data": {
         "column": 2,
         "nextColumn": 3
@@ -89,7 +89,7 @@
     {
       "time": 1.88,
       "type": "week-pass",
-      "date": "2025-12-28",
+      "date": "2026-01-04",
       "value": 0,
       "data": {
         "column": 3,
@@ -101,7 +101,7 @@
     {
       "time": 1.88,
       "type": "train-depart",
-      "date": "2025-12-28",
+      "date": "2026-01-04",
       "data": {
         "column": 3,
         "nextColumn": 4
@@ -110,7 +110,7 @@
     {
       "time": 2.2399999999999998,
       "type": "week-pass",
-      "date": "2026-01-04",
+      "date": "2026-01-11",
       "value": 0,
       "data": {
         "column": 4,
@@ -122,7 +122,7 @@
     {
       "time": 2.2399999999999998,
       "type": "train-depart",
-      "date": "2026-01-04",
+      "date": "2026-01-11",
       "data": {
         "column": 4,
         "nextColumn": 5
@@ -131,7 +131,7 @@
     {
       "time": 2.5999999999999996,
       "type": "week-pass",
-      "date": "2026-01-11",
+      "date": "2026-01-18",
       "value": 0,
       "data": {
         "column": 5,
@@ -143,7 +143,7 @@
     {
       "time": 2.5999999999999996,
       "type": "train-depart",
-      "date": "2026-01-11",
+      "date": "2026-01-18",
       "data": {
         "column": 5,
         "nextColumn": 6
@@ -152,7 +152,7 @@
     {
       "time": 2.9599999999999995,
       "type": "week-pass",
-      "date": "2026-01-18",
+      "date": "2026-01-25",
       "value": 0,
       "data": {
         "column": 6,
@@ -164,7 +164,7 @@
     {
       "time": 2.9599999999999995,
       "type": "train-depart",
-      "date": "2026-01-18",
+      "date": "2026-01-25",
       "data": {
         "column": 6,
         "nextColumn": 7
@@ -173,7 +173,7 @@
     {
       "time": 3.3199999999999994,
       "type": "week-pass",
-      "date": "2026-01-25",
+      "date": "2026-02-01",
       "value": 0,
       "data": {
         "column": 7,
@@ -185,7 +185,7 @@
     {
       "time": 3.3199999999999994,
       "type": "train-depart",
-      "date": "2026-01-25",
+      "date": "2026-02-01",
       "data": {
         "column": 7,
         "nextColumn": 8
@@ -193,102 +193,81 @@
     },
     {
       "time": 3.6799999999999993,
-      "type": "week-pass",
-      "date": "2026-02-01",
-      "value": 0,
+      "type": "station-stop",
+      "date": "2026-02-08",
+      "value": 1,
       "data": {
         "column": 8,
-        "activeDays": 0,
+        "activeDays": 1,
         "arrive": 3.6799999999999993,
-        "depart": 3.6799999999999993
+        "depart": 4.055
       }
     },
     {
-      "time": 3.6799999999999993,
+      "time": 4.055,
       "type": "train-depart",
-      "date": "2026-02-01",
+      "date": "2026-02-08",
       "data": {
         "column": 8,
         "nextColumn": 9
       }
     },
     {
-      "time": 4.039999999999999,
+      "time": 4.415,
       "type": "station-stop",
-      "date": "2026-02-08",
-      "value": 1,
+      "date": "2026-02-15",
+      "value": 3,
       "data": {
         "column": 9,
-        "activeDays": 1,
-        "arrive": 4.039999999999999,
-        "depart": 4.414999999999999
+        "activeDays": 2,
+        "arrive": 4.415,
+        "depart": 4.825
       }
     },
     {
-      "time": 4.414999999999999,
+      "time": 4.825,
       "type": "train-depart",
-      "date": "2026-02-08",
+      "date": "2026-02-15",
       "data": {
         "column": 9,
         "nextColumn": 10
       }
     },
     {
-      "time": 4.7749999999999995,
+      "time": 5.1850000000000005,
       "type": "station-stop",
-      "date": "2026-02-15",
-      "value": 3,
+      "date": "2026-02-22",
+      "value": 2,
       "data": {
         "column": 10,
         "activeDays": 2,
-        "arrive": 4.7749999999999995,
-        "depart": 5.185
+        "arrive": 5.1850000000000005,
+        "depart": 5.595000000000001
       }
     },
     {
-      "time": 5.185,
+      "time": 5.595000000000001,
       "type": "train-depart",
-      "date": "2026-02-15",
+      "date": "2026-02-22",
       "data": {
         "column": 10,
         "nextColumn": 11
       }
     },
     {
-      "time": 5.545,
-      "type": "station-stop",
-      "date": "2026-02-22",
-      "value": 2,
-      "data": {
-        "column": 11,
-        "activeDays": 2,
-        "arrive": 5.545,
-        "depart": 5.955
-      }
-    },
-    {
-      "time": 5.955,
-      "type": "train-depart",
-      "date": "2026-02-22",
-      "data": {
-        "column": 11,
-        "nextColumn": 12
-      }
-    },
-    {
-      "time": 6.315,
+      "time": 5.955000000000001,
       "type": "week-pass",
       "date": "2026-03-01",
       "value": 0,
       "data": {
-        "column": 12,
+        "column": 11,
         "activeDays": 0,
-        "arrive": 6.315,
-        "depart": 6.315
+        "arrive": 5.955000000000001,
+        "depart": 5.955000000000001
       }
     },
     {
-      "time": 6.315,
+      "time": 5.955000000000001,
       "type": "season-change",
       "date": "2026-03-01",
       "data": {
@@ -297,301 +276,301 @@
       }
     },
     {
-      "time": 6.315,
+      "time": 5.955000000000001,
       "type": "train-depart",
       "date": "2026-03-01",
+      "data": {
+        "column": 11,
+        "nextColumn": 12
+      }
+    },
+    {
+      "time": 6.315000000000001,
+      "type": "station-stop",
+      "date": "2026-03-08",
+      "value": 24,
+      "data": {
+        "column": 12,
+        "activeDays": 2,
+        "arrive": 6.315000000000001,
+        "depart": 6.725000000000001
+      }
+    },
+    {
+      "time": 6.725000000000001,
+      "type": "train-depart",
+      "date": "2026-03-08",
       "data": {
         "column": 12,
         "nextColumn": 13
       }
     },
     {
-      "time": 6.675000000000001,
-      "type": "station-stop",
-      "date": "2026-03-08",
-      "value": 24,
+      "time": 7.085000000000002,
+      "type": "week-pass",
+      "date": "2026-03-15",
+      "value": 0,
       "data": {
         "column": 13,
-        "activeDays": 2,
-        "arrive": 6.675000000000001,
-        "depart": 7.085000000000001
+        "activeDays": 0,
+        "arrive": 7.085000000000002,
+        "depart": 7.085000000000002
       }
     },
     {
-      "time": 7.085000000000001,
+      "time": 7.085000000000002,
       "type": "train-depart",
-      "date": "2026-03-08",
+      "date": "2026-03-15",
       "data": {
         "column": 13,
         "nextColumn": 14
       }
     },
     {
-      "time": 7.445000000000001,
+      "time": 7.445000000000002,
       "type": "week-pass",
-      "date": "2026-03-15",
+      "date": "2026-03-22",
       "value": 0,
       "data": {
         "column": 14,
         "activeDays": 0,
-        "arrive": 7.445000000000001,
-        "depart": 7.445000000000001
+        "arrive": 7.445000000000002,
+        "depart": 7.445000000000002
       }
     },
     {
-      "time": 7.445000000000001,
+      "time": 7.445000000000002,
       "type": "train-depart",
-      "date": "2026-03-15",
+      "date": "2026-03-22",
       "data": {
         "column": 14,
         "nextColumn": 15
       }
     },
     {
-      "time": 7.8050000000000015,
-      "type": "week-pass",
-      "date": "2026-03-22",
-      "value": 0,
+      "time": 7.805000000000002,
+      "type": "station-stop",
+      "date": "2026-03-29",
+      "value": 1,
       "data": {
         "column": 15,
-        "activeDays": 0,
-        "arrive": 7.8050000000000015,
-        "depart": 7.8050000000000015
+        "activeDays": 1,
+        "arrive": 7.805000000000002,
+        "depart": 8.180000000000003
       }
     },
     {
-      "time": 7.8050000000000015,
+      "time": 8.180000000000003,
       "type": "train-depart",
-      "date": "2026-03-22",
+      "date": "2026-03-29",
       "data": {
         "column": 15,
         "nextColumn": 16
       }
     },
     {
-      "time": 8.165000000000001,
-      "type": "station-stop",
-      "date": "2026-03-29",
-      "value": 1,
+      "time": 8.540000000000003,
+      "type": "week-pass",
+      "date": "2026-04-05",
+      "value": 0,
       "data": {
         "column": 16,
-        "activeDays": 1,
-        "arrive": 8.165000000000001,
-        "depart": 8.540000000000001
+        "activeDays": 0,
+        "arrive": 8.540000000000003,
+        "depart": 8.540000000000003
       }
     },
     {
-      "time": 8.540000000000001,
+      "time": 8.540000000000003,
       "type": "train-depart",
-      "date": "2026-03-29",
+      "date": "2026-04-05",
       "data": {
         "column": 16,
         "nextColumn": 17
       }
     },
     {
-      "time": 8.9,
-      "type": "week-pass",
-      "date": "2026-04-05",
-      "value": 0,
+      "time": 8.900000000000002,
+      "type": "station-stop",
+      "date": "2026-04-12",
+      "value": 10,
       "data": {
         "column": 17,
-        "activeDays": 0,
-        "arrive": 8.9,
-        "depart": 8.9
+        "activeDays": 2,
+        "arrive": 8.900000000000002,
+        "depart": 9.310000000000002
       }
     },
     {
-      "time": 8.9,
+      "time": 9.310000000000002,
       "type": "train-depart",
-      "date": "2026-04-05",
+      "date": "2026-04-12",
       "data": {
         "column": 17,
         "nextColumn": 18
       }
     },
     {
-      "time": 9.26,
+      "time": 9.670000000000002,
       "type": "station-stop",
-      "date": "2026-04-12",
-      "value": 10,
+      "date": "2026-04-19",
+      "value": 31,
       "data": {
         "column": 18,
-        "activeDays": 2,
-        "arrive": 9.26,
-        "depart": 9.67
+        "activeDays": 5,
+        "arrive": 9.670000000000002,
+        "depart": 10.185000000000002
       }
     },
     {
-      "time": 9.67,
+      "time": 10.185000000000002,
       "type": "train-depart",
-      "date": "2026-04-12",
+      "date": "2026-04-19",
       "data": {
         "column": 18,
         "nextColumn": 19
       }
     },
     {
-      "time": 10.03,
+      "time": 10.545000000000002,
       "type": "station-stop",
-      "date": "2026-04-19",
-      "value": 31,
+      "date": "2026-04-26",
+      "value": 33,
       "data": {
         "column": 19,
-        "activeDays": 5,
-        "arrive": 10.03,
-        "depart": 10.545
+        "activeDays": 4,
+        "arrive": 10.545000000000002,
+        "depart": 11.025000000000002
       }
     },
     {
-      "time": 10.545,
+      "time": 11.025000000000002,
       "type": "train-depart",
-      "date": "2026-04-19",
+      "date": "2026-04-26",
       "data": {
         "column": 19,
         "nextColumn": 20
       }
     },
     {
-      "time": 10.905,
+      "time": 11.385000000000002,
       "type": "station-stop",
-      "date": "2026-04-26",
-      "value": 33,
+      "date": "2026-05-03",
+      "value": 40,
       "data": {
         "column": 20,
-        "activeDays": 4,
-        "arrive": 10.905,
-        "depart": 11.385
+        "activeDays": 3,
+        "arrive": 11.385000000000002,
+        "depart": 11.830000000000002
       }
     },
     {
-      "time": 11.385,
+      "time": 11.830000000000002,
       "type": "train-depart",
-      "date": "2026-04-26",
+      "date": "2026-05-03",
       "data": {
         "column": 20,
         "nextColumn": 21
       }
     },
     {
-      "time": 11.745,
+      "time": 12.190000000000001,
       "type": "station-stop",
-      "date": "2026-05-03",
-      "value": 40,
+      "date": "2026-05-10",
+      "value": 3,
       "data": {
         "column": 21,
         "activeDays": 3,
-        "arrive": 11.745,
-        "depart": 12.19
+        "arrive": 12.190000000000001,
+        "depart": 12.635000000000002
       }
     },
     {
-      "time": 12.19,
+      "time": 12.635000000000002,
       "type": "train-depart",
-      "date": "2026-05-03",
+      "date": "2026-05-10",
       "data": {
         "column": 21,
         "nextColumn": 22
       }
     },
     {
-      "time": 12.549999999999999,
+      "time": 12.995000000000001,
       "type": "station-stop",
-      "date": "2026-05-10",
-      "value": 3,
+      "date": "2026-05-17",
+      "value": 10,
       "data": {
         "column": 22,
-        "activeDays": 3,
-        "arrive": 12.549999999999999,
-        "depart": 12.995
+        "activeDays": 4,
+        "arrive": 12.995000000000001,
+        "depart": 13.475000000000001
       }
     },
     {
-      "time": 12.995,
+      "time": 13.475000000000001,
       "type": "train-depart",
-      "date": "2026-05-10",
+      "date": "2026-05-17",
       "data": {
         "column": 22,
         "nextColumn": 23
       }
     },
     {
-      "time": 13.354999999999999,
+      "time": 13.835,
       "type": "station-stop",
-      "date": "2026-05-17",
-      "value": 10,
+      "date": "2026-05-24",
+      "value": 1,
       "data": {
         "column": 23,
-        "activeDays": 4,
-        "arrive": 13.354999999999999,
-        "depart": 13.834999999999999
+        "activeDays": 1,
+        "arrive": 13.835,
+        "depart": 14.21
       }
     },
     {
-      "time": 13.834999999999999,
+      "time": 14.21,
       "type": "train-depart",
-      "date": "2026-05-17",
+      "date": "2026-05-24",
       "data": {
         "column": 23,
         "nextColumn": 24
       }
     },
     {
-      "time": 14.194999999999999,
+      "time": 14.57,
       "type": "station-stop",
-      "date": "2026-05-24",
-      "value": 1,
+      "date": "2026-05-31",
+      "value": 3,
       "data": {
         "column": 24,
         "activeDays": 1,
-        "arrive": 14.194999999999999,
-        "depart": 14.569999999999999
+        "arrive": 14.57,
+        "depart": 14.945
       }
     },
     {
-      "time": 14.569999999999999,
+      "time": 14.945,
       "type": "train-depart",
-      "date": "2026-05-24",
+      "date": "2026-05-31",
       "data": {
         "column": 24,
         "nextColumn": 25
       }
     },
     {
-      "time": 14.929999999999998,
-      "type": "station-stop",
-      "date": "2026-05-31",
-      "value": 3,
-      "data": {
-        "column": 25,
-        "activeDays": 1,
-        "arrive": 14.929999999999998,
-        "depart": 15.304999999999998
-      }
-    },
-    {
-      "time": 15.304999999999998,
-      "type": "train-depart",
-      "date": "2026-05-31",
-      "data": {
-        "column": 25,
-        "nextColumn": 26
-      }
-    },
-    {
-      "time": 15.664999999999997,
+      "time": 15.305,
       "type": "station-stop",
       "date": "2026-06-07",
       "value": 18,
       "data": {
-        "column": 26,
+        "column": 25,
         "activeDays": 1,
-        "arrive": 15.664999999999997,
-        "depart": 16.04
+        "arrive": 15.305,
+        "depart": 15.68
       }
     },
     {
-      "time": 15.664999999999997,
+      "time": 15.305,
       "type": "season-change",
       "date": "2026-06-07",
       "data": {
@@ -600,51 +579,72 @@
       }
     },
     {
-      "time": 16.04,
+      "time": 15.68,
       "type": "train-depart",
       "date": "2026-06-07",
+      "data": {
+        "column": 25,
+        "nextColumn": 26
+      }
+    },
+    {
+      "time": 16.04,
+      "type": "station-stop",
+      "date": "2026-06-14",
+      "value": 28,
+      "data": {
+        "column": 26,
+        "activeDays": 4,
+        "arrive": 16.04,
+        "depart": 16.52
+      }
+    },
+    {
+      "time": 16.52,
+      "type": "train-depart",
+      "date": "2026-06-14",
       "data": {
         "column": 26,
         "nextColumn": 27
       }
     },
     {
-      "time": 16.4,
+      "time": 16.88,
       "type": "station-stop",
-      "date": "2026-06-14",
-      "value": 28,
+      "date": "2026-06-21",
+      "value": 29,
       "data": {
         "column": 27,
-        "activeDays": 4,
-        "arrive": 16.4,
-        "depart": 16.88
+        "activeDays": 1,
+        "arrive": 16.88,
+        "depart": 17.255
       }
     },
     {
-      "time": 16.88,
+      "time": 17.255,
       "type": "train-depart",
-      "date": "2026-06-14",
+      "date": "2026-06-21",
       "data": {
         "column": 27,
         "nextColumn": 28
       }
     },
     {
-      "time": 17.24,
-      "type": "station-stop",
-      "date": "2026-06-21",
-      "value": 29,
+      "time": 17.615,
+      "type": "week-pass",
+      "date": "2026-06-28",
+      "value": 0,
       "data": {
         "column": 28,
-        "activeDays": 1,
-        "arrive": 17.24,
+        "activeDays": 0,
+        "arrive": 17.615,
         "depart": 17.615
       }
     },
     {
       "time": 17.615,
       "type": "train-depart",
-      "date": "2026-06-21",
+      "date": "2026-06-28",
       "data": {
         "column": 28,
         "nextColumn": 29
@@ -652,228 +652,207 @@
     },
     {
       "time": 17.974999999999998,
-      "type": "week-pass",
-      "date": "2026-06-28",
-      "value": 0,
+      "type": "station-stop",
+      "date": "2026-07-05",
+      "value": 23,
       "data": {
         "column": 29,
-        "activeDays": 0,
+        "activeDays": 4,
         "arrive": 17.974999999999998,
-        "depart": 17.974999999999998
+        "depart": 18.455
       }
     },
     {
-      "time": 17.974999999999998,
+      "time": 18.455,
       "type": "train-depart",
-      "date": "2026-06-28",
+      "date": "2026-07-05",
       "data": {
         "column": 29,
         "nextColumn": 30
       }
     },
     {
-      "time": 18.334999999999997,
+      "time": 18.814999999999998,
       "type": "station-stop",
-      "date": "2026-07-05",
-      "value": 23,
+      "date": "2026-07-12",
+      "value": 731,
       "data": {
         "column": 30,
-        "activeDays": 4,
-        "arrive": 18.334999999999997,
-        "depart": 18.814999999999998
+        "activeDays": 6,
+        "arrive": 18.814999999999998,
+        "depart": 19.365
       }
     },
     {
-      "time": 18.814999999999998,
+      "time": 19.365,
       "type": "train-depart",
-      "date": "2026-07-05",
+      "date": "2026-07-12",
       "data": {
         "column": 30,
         "nextColumn": 31
       }
     },
     {
-      "time": 19.174999999999997,
+      "time": 19.724999999999998,
       "type": "station-stop",
-      "date": "2026-07-12",
-      "value": 731,
+      "date": "2026-07-19",
+      "value": 469,
       "data": {
         "column": 31,
-        "activeDays": 6,
-        "arrive": 19.174999999999997,
-        "depart": 19.724999999999998
+        "activeDays": 7,
+        "arrive": 19.724999999999998,
+        "depart": 20.31
       }
     },
     {
-      "time": 19.724999999999998,
+      "time": 20.31,
       "type": "train-depart",
-      "date": "2026-07-12",
+      "date": "2026-07-19",
       "data": {
         "column": 31,
         "nextColumn": 32
       }
     },
     {
-      "time": 20.084999999999997,
+      "time": 20.669999999999998,
       "type": "station-stop",
-      "date": "2026-07-19",
-      "value": 469,
+      "date": "2026-07-26",
+      "value": 1047,
       "data": {
         "column": 32,
         "activeDays": 7,
-        "arrive": 20.084999999999997,
-        "depart": 20.669999999999998
+        "arrive": 20.669999999999998,
+        "depart": 21.255
       }
     },
     {
-      "time": 20.669999999999998,
+      "time": 21.255,
       "type": "train-depart",
-      "date": "2026-07-19",
+      "date": "2026-07-26",
       "data": {
         "column": 32,
         "nextColumn": 33
       }
     },
     {
-      "time": 21.029999999999998,
+      "time": 21.615,
       "type": "station-stop",
-      "date": "2026-07-26",
-      "value": 1047,
+      "date": "2026-08-02",
+      "value": 560,
       "data": {
         "column": 33,
         "activeDays": 7,
-        "arrive": 21.029999999999998,
-        "depart": 21.615
+        "arrive": 21.615,
+        "depart": 22.2
       }
     },
     {
-      "time": 21.615,
+      "time": 22.2,
       "type": "train-depart",
-      "date": "2026-07-26",
+      "date": "2026-08-02",
       "data": {
         "column": 33,
         "nextColumn": 34
       }
     },
     {
-      "time": 21.974999999999998,
+      "time": 22.56,
       "type": "station-stop",
-      "date": "2026-08-02",
-      "value": 560,
+      "date": "2026-08-09",
+      "value": 1602,
       "data": {
         "column": 34,
         "activeDays": 7,
-        "arrive": 21.974999999999998,
-        "depart": 22.56
+        "arrive": 22.56,
+        "depart": 23.145
       }
     },
     {
-      "time": 22.56,
+      "time": 23.145,
       "type": "train-depart",
-      "date": "2026-08-02",
+      "date": "2026-08-09",
       "data": {
         "column": 34,
         "nextColumn": 35
       }
     },
     {
-      "time": 22.919999999999998,
+      "time": 23.505,
       "type": "station-stop",
-      "date": "2026-08-09",
-      "value": 1602,
+      "date": "2026-08-16",
+      "value": 1865,
       "data": {
         "column": 35,
         "activeDays": 7,
-        "arrive": 22.919999999999998,
-        "depart": 23.505
+        "arrive": 23.505,
+        "depart": 24.09
       }
     },
     {
-      "time": 23.505,
+      "time": 24.09,
       "type": "train-depart",
-      "date": "2026-08-09",
+      "date": "2026-08-16",
       "data": {
         "column": 35,
         "nextColumn": 36
       }
     },
     {
-      "time": 23.865,
+      "time": 24.45,
       "type": "station-stop",
-      "date": "2026-08-16",
-      "value": 1865,
+      "date": "2026-08-23",
+      "value": 564,
       "data": {
         "column": 36,
         "activeDays": 7,
-        "arrive": 23.865,
-        "depart": 24.45
+        "arrive": 24.45,
+        "depart": 25.035
       }
     },
     {
-      "time": 24.45,
+      "time": 25.035,
       "type": "train-depart",
-      "date": "2026-08-16",
+      "date": "2026-08-23",
       "data": {
         "column": 36,
         "nextColumn": 37
       }
     },
     {
-      "time": 24.81,
+      "time": 25.395,
       "type": "station-stop",
-      "date": "2026-08-23",
-      "value": 564,
+      "date": "2026-08-30",
+      "value": 447,
       "data": {
         "column": 37,
         "activeDays": 7,
-        "arrive": 24.81,
-        "depart": 25.395
+        "arrive": 25.395,
+        "depart": 25.98
       }
     },
     {
-      "time": 25.395,
+      "time": 25.98,
       "type": "train-depart",
-      "date": "2026-08-23",
+      "date": "2026-08-30",
       "data": {
         "column": 37,
         "nextColumn": 38
       }
     },
     {
-      "time": 25.755,
-      "type": "station-stop",
-      "date": "2026-08-30",
-      "value": 447,
-      "data": {
-        "column": 38,
-        "activeDays": 7,
-        "arrive": 25.755,
-        "depart": 26.34
-      }
-    },
-    {
       "time": 26.34,
-      "type": "train-depart",
-      "date": "2026-08-30",
-      "data": {
-        "column": 38,
-        "nextColumn": 39
-      }
-    },
-    {
-      "time": 26.7,
       "type": "station-stop",
       "date": "2026-09-06",
       "value": 890,
       "data": {
-        "column": 39,
+        "column": 38,
         "activeDays": 7,
-        "arrive": 26.7,
-        "depart": 27.285
+        "arrive": 26.34,
+        "depart": 26.925
       }
     },
     {
-      "time": 26.7,
+      "time": 26.34,
       "type": "season-change",
       "date": "2026-09-06",
       "data": {
@@ -882,285 +861,306 @@
       }
     },
     {
-      "time": 27.285,
+      "time": 26.925,
       "type": "train-depart",
       "date": "2026-09-06",
+      "data": {
+        "column": 38,
+        "nextColumn": 39
+      }
+    },
+    {
+      "time": 27.285,
+      "type": "station-stop",
+      "date": "2026-09-13",
+      "value": 754,
+      "data": {
+        "column": 39,
+        "activeDays": 7,
+        "arrive": 27.285,
+        "depart": 27.87
+      }
+    },
+    {
+      "time": 27.87,
+      "type": "train-depart",
+      "date": "2026-09-13",
       "data": {
         "column": 39,
         "nextColumn": 40
       }
     },
     {
-      "time": 27.645,
+      "time": 28.23,
       "type": "station-stop",
-      "date": "2026-09-13",
-      "value": 754,
+      "date": "2026-09-20",
+      "value": 1197,
       "data": {
         "column": 40,
         "activeDays": 7,
-        "arrive": 27.645,
-        "depart": 28.23
+        "arrive": 28.23,
+        "depart": 28.815
       }
     },
     {
-      "time": 28.23,
+      "time": 28.815,
       "type": "train-depart",
-      "date": "2026-09-13",
+      "date": "2026-09-20",
       "data": {
         "column": 40,
         "nextColumn": 41
       }
     },
     {
-      "time": 28.59,
+      "time": 29.175,
       "type": "station-stop",
-      "date": "2026-09-20",
-      "value": 1197,
+      "date": "2026-09-27",
+      "value": 657,
       "data": {
         "column": 41,
         "activeDays": 7,
-        "arrive": 28.59,
-        "depart": 29.175
+        "arrive": 29.175,
+        "depart": 29.76
       }
     },
     {
-      "time": 29.175,
+      "time": 29.76,
       "type": "train-depart",
-      "date": "2026-09-20",
+      "date": "2026-09-27",
       "data": {
         "column": 41,
         "nextColumn": 42
       }
     },
     {
-      "time": 29.535,
+      "time": 30.12,
       "type": "station-stop",
-      "date": "2026-09-27",
-      "value": 657,
+      "date": "2026-10-04",
+      "value": 1694,
       "data": {
         "column": 42,
         "activeDays": 7,
-        "arrive": 29.535,
-        "depart": 30.12
+        "arrive": 30.12,
+        "depart": 30.705000000000002
       }
     },
     {
-      "time": 30.12,
+      "time": 30.705000000000002,
       "type": "train-depart",
-      "date": "2026-09-27",
+      "date": "2026-10-04",
       "data": {
         "column": 42,
         "nextColumn": 43
       }
     },
     {
-      "time": 30.48,
+      "time": 31.065,
       "type": "station-stop",
-      "date": "2026-10-04",
-      "value": 1694,
+      "date": "2026-10-11",
+      "value": 1629,
       "data": {
         "column": 43,
         "activeDays": 7,
-        "arrive": 30.48,
-        "depart": 31.065
+        "arrive": 31.065,
+        "depart": 31.650000000000002
       }
     },
     {
-      "time": 31.065,
+      "time": 31.650000000000002,
       "type": "train-depart",
-      "date": "2026-10-04",
+      "date": "2026-10-11",
       "data": {
         "column": 43,
         "nextColumn": 44
       }
     },
     {
-      "time": 31.425,
+      "time": 32.010000000000005,
       "type": "station-stop",
-      "date": "2026-10-11",
-      "value": 1629,
+      "date": "2026-10-18",
+      "value": 1632,
       "data": {
         "column": 44,
         "activeDays": 7,
-        "arrive": 31.425,
-        "depart": 32.01
+        "arrive": 32.010000000000005,
+        "depart": 32.595000000000006
       }
     },
     {
-      "time": 32.01,
+      "time": 32.595000000000006,
       "type": "train-depart",
-      "date": "2026-10-11",
+      "date": "2026-10-18",
       "data": {
         "column": 44,
         "nextColumn": 45
       }
     },
     {
-      "time": 32.37,
+      "time": 32.955000000000005,
       "type": "station-stop",
-      "date": "2026-10-18",
-      "value": 1632,
+      "date": "2026-10-25",
+      "value": 2370,
       "data": {
         "column": 45,
         "activeDays": 7,
-        "arrive": 32.37,
-        "depart": 32.955
+        "arrive": 32.955000000000005,
+        "depart": 33.540000000000006
       }
     },
     {
-      "time": 32.955,
+      "time": 33.540000000000006,
       "type": "train-depart",
-      "date": "2026-10-18",
+      "date": "2026-10-25",
       "data": {
         "column": 45,
         "nextColumn": 46
       }
     },
     {
-      "time": 33.315,
+      "time": 33.900000000000006,
       "type": "station-stop",
-      "date": "2026-10-25",
-      "value": 2370,
+      "date": "2026-11-01",
+      "value": 2793,
       "data": {
         "column": 46,
         "activeDays": 7,
-        "arrive": 33.315,
-        "depart": 33.9
+        "arrive": 33.900000000000006,
+        "depart": 34.48500000000001
       }
     },
     {
-      "time": 33.9,
+      "time": 34.48500000000001,
       "type": "train-depart",
-      "date": "2026-10-25",
+      "date": "2026-11-01",
       "data": {
         "column": 46,
         "nextColumn": 47
       }
     },
     {
-      "time": 34.26,
+      "time": 34.845000000000006,
       "type": "station-stop",
-      "date": "2026-11-01",
-      "value": 2793,
+      "date": "2026-11-08",
+      "value": 3584,
       "data": {
         "column": 47,
         "activeDays": 7,
-        "arrive": 34.26,
-        "depart": 34.845
+        "arrive": 34.845000000000006,
+        "depart": 35.43000000000001
       }
     },
     {
-      "time": 34.845,
+      "time": 35.43000000000001,
       "type": "train-depart",
-      "date": "2026-11-01",
+      "date": "2026-11-08",
       "data": {
         "column": 47,
         "nextColumn": 48
       }
     },
     {
-      "time": 35.205,
+      "time": 35.790000000000006,
       "type": "station-stop",
-      "date": "2026-11-08",
-      "value": 3584,
+      "date": "2026-11-15",
+      "value": 3230,
       "data": {
         "column": 48,
         "activeDays": 7,
-        "arrive": 35.205,
-        "depart": 35.79
+        "arrive": 35.790000000000006,
+        "depart": 36.37500000000001
       }
     },
     {
-      "time": 35.79,
+      "time": 36.37500000000001,
       "type": "train-depart",
-      "date": "2026-11-08",
+      "date": "2026-11-15",
       "data": {
         "column": 48,
         "nextColumn": 49
       }
     },
     {
-      "time": 36.15,
+      "time": 36.73500000000001,
       "type": "station-stop",
-      "date": "2026-11-15",
-      "value": 3230,
+      "date": "2026-11-22",
+      "value": 2680,
       "data": {
         "column": 49,
         "activeDays": 7,
-        "arrive": 36.15,
-        "depart": 36.735
+        "arrive": 36.73500000000001,
+        "depart": 37.32000000000001
       }
     },
     {
-      "time": 36.735,
+      "time": 37.32000000000001,
       "type": "train-depart",
-      "date": "2026-11-15",
+      "date": "2026-11-22",
       "data": {
         "column": 49,
         "nextColumn": 50
       }
     },
     {
-      "time": 37.095,
+      "time": 37.68000000000001,
       "type": "station-stop",
-      "date": "2026-11-22",
-      "value": 2680,
+      "date": "2026-11-29",
+      "value": 3588,
       "data": {
         "column": 50,
         "activeDays": 7,
-        "arrive": 37.095,
-        "depart": 37.68
+        "arrive": 37.68000000000001,
+        "depart": 38.26500000000001
       }
     },
     {
-      "time": 37.68,
+      "time": 38.26500000000001,
       "type": "train-depart",
-      "date": "2026-11-22",
+      "date": "2026-11-29",
       "data": {
         "column": 50,
         "nextColumn": 51
       }
     },
     {
-      "time": 38.04,
+      "time": 38.62500000000001,
       "type": "station-stop",
-      "date": "2026-11-29",
-      "value": 3588,
+      "date": "2026-12-06",
+      "value": 2945,
       "data": {
         "column": 51,
         "activeDays": 7,
-        "arrive": 38.04,
-        "depart": 38.625
+        "arrive": 38.62500000000001,
+        "depart": 39.21000000000001
       }
     },
     {
-      "time": 38.625,
+      "time": 38.62500000000001,
+      "type": "season-change",
+      "date": "2026-12-06",
+      "data": {
+        "season": "WINTER",
+        "hemisphere": "northern"
+      }
+    },
+    {
+      "time": 39.21000000000001,
       "type": "train-depart",
-      "date": "2026-11-29",
+      "date": "2026-12-06",
       "data": {
         "column": 51,
         "nextColumn": 52
       }
     },
     {
-      "time": 38.985,
+      "time": 39.57000000000001,
       "type": "station-stop",
-      "date": "2026-12-06",
-      "value": 2851,
+      "date": "2026-12-13",
+      "value": 563,
       "data": {
         "column": 52,
-        "activeDays": 7,
-        "arrive": 38.985,
-        "depart": 39.57
-      }
-    },
-    {
-      "time": 38.985,
-      "type": "season-change",
-      "date": "2026-12-06",
-      "data": {
-        "season": "WINTER",
-        "hemisphere": "northern"
+        "activeDays": 1,
+        "arrive": 39.57000000000001,
+        "depart": 39.94500000000001
       }
     }
   ]
