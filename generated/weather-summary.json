@@ -5,7 +5,7 @@
   "metrics": {
     "rainyWeeks": 13,
     "sunnyWeeks": 24,
-    "peakWeek": 3588,
+    "peakWeek": 3590,
     "records": 14
   },
   "checkpoints": [
@@ -377,7 +377,7 @@
     {
       "time": 27.72,
       "type": "sunny",
-      "value": 564,
+      "value": 563,
       "data": {
         "column": 36,
         "record": false,
@@ -497,7 +497,7 @@
     {
       "time": 36.36,
       "type": "sunny",
-      "value": 3230,
+      "value": 3231,
       "data": {
         "column": 48,
         "record": false,
@@ -507,7 +507,7 @@
     {
       "time": 37.08,
       "type": "sunny",
-      "value": 2680,
+      "value": 2684,
       "data": {
         "column": 49,
         "record": false,
@@ -517,7 +517,7 @@
     {
       "time": 37.8,
       "type": "sunny",
-      "value": 3588,
+      "value": 3590,
       "data": {
         "column": 50,
         "record": true,
@@ -537,11 +537,11 @@
     {
       "time": 39.239999999999995,
       "type": "sunny",
-      "value": 563,
+      "value": 1428,
       "data": {
         "column": 52,
         "record": false,
-        "streak": 154
+        "streak": 155
       }
     }
   ]

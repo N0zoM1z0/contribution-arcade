@@ -4,10 +4,10 @@
   "duration": 30,
   "metrics": {
     "buildings": 40,
-    "contributions": 37751,
-    "tallest": 165.332,
-    "peakWeek": 3588,
-    "floors": 399
+    "contributions": 38622,
+    "tallest": 165.337,
+    "peakWeek": 3590,
+    "floors": 401
   },
   "checkpoints": [
     4,
@@ -710,10 +710,10 @@
       "time": 18.507692307692306,
       "type": "foundation",
       "date": "2026-08-23",
-      "value": 564,
+      "value": 563,
       "data": {
         "column": 36,
-        "height": 128.7660799839952
+        "height": 128.71663000632708
       }
     },
     {
@@ -731,7 +731,7 @@
       "time": 18.907692307692304,
       "type": "frame",
       "date": "2026-08-23",
-      "value": 564,
+      "value": 563,
       "data": {
         "column": 36,
         "floors": 13
@@ -782,10 +782,10 @@
       "time": 19.757692307692306,
       "type": "building-complete",
       "date": "2026-08-23",
-      "value": 564,
+      "value": 563,
       "data": {
         "column": 36,
-        "height": 128.7660799839952,
+        "height": 128.71663000632708,
         "floors": 13
       }
     },
@@ -1082,10 +1082,10 @@
       "time": 24.276923076923076,
       "type": "foundation",
       "date": "2026-11-15",
-      "value": 3230,
+      "value": 3231,
       "data": {
         "column": 48,
-        "height": 164.27924027624434
+        "height": 164.28252406246696
       }
     },
     {
@@ -1103,7 +1103,7 @@
       "time": 24.676923076923075,
       "type": "frame",
       "date": "2026-11-15",
-      "value": 3230,
+      "value": 3231,
       "data": {
         "column": 48,
         "floors": 17
@@ -1113,10 +1113,10 @@
       "time": 24.757692307692306,
       "type": "foundation",
       "date": "2026-11-22",
-      "value": 2680,
+      "value": 2684,
       "data": {
         "column": 49,
-        "height": 162.0955136696359
+        "height": 162.11459774837905
       }
     },
     {
@@ -1134,7 +1134,7 @@
       "time": 25.157692307692304,
       "type": "frame",
       "date": "2026-11-22",
-      "value": 2680,
+      "value": 2684,
       "data": {
         "column": 49,
         "floors": 17
@@ -1144,20 +1144,20 @@
       "time": 25.23846153846154,
       "type": "foundation",
       "date": "2026-11-29",
-      "value": 3588,
+      "value": 3590,
       "data": {
         "column": 50,
-        "height": 165.3320817842145
+        "height": 165.33733545664043
       }
     },
     {
       "time": 25.526923076923076,
       "type": "building-complete",
       "date": "2026-11-15",
-      "value": 3230,
+      "value": 3231,
       "data": {
         "column": 48,
-        "height": 164.27924027624434,
+        "height": 164.28252406246696,
         "floors": 17
       }
     },
@@ -1165,7 +1165,7 @@
       "time": 25.638461538461538,
       "type": "frame",
       "date": "2026-11-29",
-      "value": 3588,
+      "value": 3590,
       "data": {
         "column": 50,
         "floors": 17
@@ -1185,10 +1185,10 @@
       "time": 26.007692307692306,
       "type": "building-complete",
       "date": "2026-11-22",
-      "value": 2680,
+      "value": 2684,
       "data": {
         "column": 49,
-        "height": 162.0955136696359,
+        "height": 162.11459774837905,
         "floors": 17
       }
     },
@@ -1206,20 +1206,20 @@
       "time": 26.2,
       "type": "foundation",
       "date": "2026-12-13",
-      "value": 563,
+      "value": 1428,
       "data": {
         "column": 52,
-        "height": 128.71663000632708
+        "height": 151.6399356108655
       }
     },
     {
       "time": 26.48846153846154,
       "type": "building-complete",
       "date": "2026-11-29",
-      "value": 3588,
+      "value": 3590,
       "data": {
         "column": 50,
-        "height": 165.3320817842145,
+        "height": 165.33733545664043,
         "floors": 17
       }
     },
@@ -1227,10 +1227,10 @@
       "time": 26.599999999999998,
       "type": "frame",
       "date": "2026-12-13",
-      "value": 563,
+      "value": 1428,
       "data": {
         "column": 52,
-        "floors": 13
+        "floors": 15
       }
     },
     {
@@ -1248,11 +1248,11 @@
       "time": 27.45,
       "type": "building-complete",
       "date": "2026-12-13",
-      "value": 563,
+      "value": 1428,
       "data": {
         "column": 52,
-        "height": 128.71663000632708,
-        "floors": 13
+        "height": 151.6399356108655,
+        "floors": 15
       }
     }
   ]

@@ -1,17 +1,17 @@
 {
   "username": "N0zoM1z0",
   "id": "train",
-  "duration": 42.30500000000001,
+  "duration": 42.34,
   "metrics": {
     "weeks": 53,
     "stops": 40,
-    "contributions": 37751,
+    "contributions": 38622,
     "seasonChanges": 5
   },
   "checkpoints": [
     1.2,
     16.04,
-    39.30500000000001
+    39.34
   ],
   "events": [
     {
@@ -801,7 +801,7 @@
       "time": 24.45,
       "type": "station-stop",
       "date": "2026-08-23",
-      "value": 564,
+      "value": 563,
       "data": {
         "column": 36,
         "activeDays": 7,
@@ -1062,7 +1062,7 @@
       "time": 35.790000000000006,
       "type": "station-stop",
       "date": "2026-11-15",
-      "value": 3230,
+      "value": 3231,
       "data": {
         "column": 48,
         "activeDays": 7,
@@ -1083,7 +1083,7 @@
       "time": 36.73500000000001,
       "type": "station-stop",
       "date": "2026-11-22",
-      "value": 2680,
+      "value": 2684,
       "data": {
         "column": 49,
         "activeDays": 7,
@@ -1104,7 +1104,7 @@
       "time": 37.68000000000001,
       "type": "station-stop",
       "date": "2026-11-29",
-      "value": 3588,
+      "value": 3590,
       "data": {
         "column": 50,
         "activeDays": 7,
@@ -1155,12 +1155,12 @@
       "time": 39.57000000000001,
       "type": "station-stop",
       "date": "2026-12-13",
-      "value": 563,
+      "value": 1428,
       "data": {
         "column": 52,
-        "activeDays": 1,
+        "activeDays": 2,
         "arrive": 39.57000000000001,
-        "depart": 39.94500000000001
+        "depart": 39.980000000000004
       }
     }
   ]
