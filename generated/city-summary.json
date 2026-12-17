@@ -4,7 +4,7 @@
   "duration": 30,
   "metrics": {
     "buildings": 40,
-    "contributions": 39305,
+    "contributions": 39503,
     "tallest": 165.337,
     "peakWeek": 3590,
     "floors": 402
@@ -1206,10 +1206,10 @@
       "time": 26.2,
       "type": "foundation",
       "date": "2026-12-13",
-      "value": 2111,
+      "value": 2309,
       "data": {
         "column": 52,
-        "height": 158.69432439958055
+        "height": 160.05331778841133
       }
     },
     {
@@ -1227,7 +1227,7 @@
       "time": 26.599999999999998,
       "type": "frame",
       "date": "2026-12-13",
-      "value": 2111,
+      "value": 2309,
       "data": {
         "column": 52,
         "floors": 16
@@ -1248,10 +1248,10 @@
       "time": 27.45,
       "type": "building-complete",
       "date": "2026-12-13",
-      "value": 2111,
+      "value": 2309,
       "data": {
         "column": 52,
-        "height": 158.69432439958055,
+        "height": 160.05331778841133,
         "floors": 16
       }
     }

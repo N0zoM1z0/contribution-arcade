@@ -4,7 +4,7 @@
   "duration": 35.04,
   "metrics": {
     "beats": 53,
-    "notes": 198,
+    "notes": 199,
     "rests": 13,
     "audio": "silent visual score"
   },
@@ -1300,7 +1300,7 @@
     {
       "time": 31.959999999999997,
       "type": "beat",
-      "value": 2111,
+      "value": 2309,
       "data": {
         "pitch": 7,
         "notes": [
@@ -1318,7 +1318,11 @@
           },
           {
             "date": "2026-12-16",
-            "count": 199
+            "count": 309
+          },
+          {
+            "date": "2026-12-17",
+            "count": 88
           }
         ]
       }
