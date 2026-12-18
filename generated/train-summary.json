@@ -5,7 +5,7 @@
   "metrics": {
     "weeks": 53,
     "stops": 40,
-    "contributions": 39503,
+    "contributions": 39531,
     "seasonChanges": 5
   },
   "checkpoints": [
@@ -1155,7 +1155,7 @@
       "time": 39.57000000000001,
       "type": "station-stop",
       "date": "2026-12-13",
-      "value": 2309,
+      "value": 2337,
       "data": {
         "column": 52,
         "activeDays": 5,
