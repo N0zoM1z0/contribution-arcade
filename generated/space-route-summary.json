@@ -5,9 +5,9 @@
   "metrics": {
     "planets": 53,
     "stations": 40,
-    "refueled": 39531,
+    "refueled": 39567,
     "fuelBurned": 39,
-    "fuelRemaining": 39492,
+    "fuelRemaining": 39528,
     "fuelPerJump": 1
   },
   "checkpoints": [
@@ -1188,7 +1188,7 @@
       "time": 61.65000000000002,
       "type": "planet-arrive",
       "date": "2026-11-15",
-      "value": 3231,
+      "value": 3234,
       "data": {
         "column": 48,
         "fuel": 24709
@@ -1198,10 +1198,10 @@
       "time": 61.65000000000002,
       "type": "station-refuel",
       "date": "2026-11-15",
-      "value": 3231,
+      "value": 3234,
       "data": {
         "column": 48,
-        "fuel": 27940,
+        "fuel": 27943,
         "activeDays": 7
       }
     },
@@ -1213,27 +1213,27 @@
       "data": {
         "from": 48,
         "to": 49,
-        "fuel": 27939
+        "fuel": 27942
       }
     },
     {
       "time": 63.36000000000002,
       "type": "planet-arrive",
       "date": "2026-11-22",
-      "value": 2684,
+      "value": 2686,
       "data": {
         "column": 49,
-        "fuel": 27939
+        "fuel": 27942
       }
     },
     {
       "time": 63.36000000000002,
       "type": "station-refuel",
       "date": "2026-11-22",
-      "value": 2684,
+      "value": 2686,
       "data": {
         "column": 49,
-        "fuel": 30623,
+        "fuel": 30628,
         "activeDays": 7
       }
     },
@@ -1245,7 +1245,7 @@
       "data": {
         "from": 49,
         "to": 50,
-        "fuel": 30622
+        "fuel": 30627
       }
     },
     {
@@ -1255,7 +1255,7 @@
       "value": 3590,
       "data": {
         "column": 50,
-        "fuel": 30622
+        "fuel": 30627
       }
     },
     {
@@ -1265,7 +1265,7 @@
       "value": 3590,
       "data": {
         "column": 50,
-        "fuel": 34212,
+        "fuel": 34217,
         "activeDays": 7
       }
     },
@@ -1277,7 +1277,7 @@
       "data": {
         "from": 50,
         "to": 51,
-        "fuel": 34211
+        "fuel": 34216
       }
     },
     {
@@ -1287,7 +1287,7 @@
       "value": 2945,
       "data": {
         "column": 51,
-        "fuel": 34211
+        "fuel": 34216
       }
     },
     {
@@ -1297,7 +1297,7 @@
       "value": 2945,
       "data": {
         "column": 51,
-        "fuel": 37156,
+        "fuel": 37161,
         "activeDays": 7
       }
     },
@@ -1309,28 +1309,28 @@
       "data": {
         "from": 51,
         "to": 52,
-        "fuel": 37155
+        "fuel": 37160
       }
     },
     {
       "time": 68.49000000000001,
       "type": "planet-arrive",
       "date": "2026-12-13",
-      "value": 2337,
+      "value": 2368,
       "data": {
         "column": 52,
-        "fuel": 37155
+        "fuel": 37160
       }
     },
     {
       "time": 68.49000000000001,
       "type": "station-refuel",
       "date": "2026-12-13",
-      "value": 2337,
+      "value": 2368,
       "data": {
         "column": 52,
-        "fuel": 39492,
-        "activeDays": 5
+        "fuel": 39528,
+        "activeDays": 7
       }
     }
   ]
