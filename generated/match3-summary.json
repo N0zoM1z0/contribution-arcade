@@ -4,8 +4,8 @@
   "duration": 9.39,
   "metrics": {
     "swaps": 3,
-    "matchedDates": 163,
-    "contributions": 27238,
+    "matchedDates": 166,
+    "contributions": 27597,
     "cascades": 1,
     "reserve": 0
   },
@@ -383,7 +383,7 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-08-27",
-      "value": 136,
+      "value": 135,
       "data": {
         "depth": 0,
         "column": 35,
@@ -715,6 +715,45 @@
         "row": 0,
         "originalColumn": 44,
         "originalRow": 0
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-12-20",
+      "value": 201,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 0,
+        "originalColumn": 52,
+        "originalRow": 0
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-12-21",
+      "value": 128,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 1,
+        "originalColumn": 52,
+        "originalRow": 1
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-12-22",
+      "value": 31,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 2,
+        "originalColumn": 52,
+        "originalRow": 2
       }
     },
     {
@@ -2618,7 +2657,7 @@
     {
       "time": 7.8900000000000015,
       "type": "no-moves",
-      "value": 27238
+      "value": 27597
     }
   ]
 }
