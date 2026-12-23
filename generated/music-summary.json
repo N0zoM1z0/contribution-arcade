@@ -4,7 +4,7 @@
   "duration": 35.04,
   "metrics": {
     "beats": 53,
-    "notes": 204,
+    "notes": 205,
     "rests": 12,
     "audio": "silent visual score"
   },
@@ -683,7 +683,7 @@
     {
       "time": 22.099999999999998,
       "type": "beat",
-      "value": 562,
+      "value": 561,
       "data": {
         "pitch": 7,
         "notes": [
@@ -713,7 +713,7 @@
           },
           {
             "date": "2026-08-29",
-            "count": 81
+            "count": 80
           }
         ]
       }
@@ -1177,7 +1177,7 @@
     {
       "time": 29.639999999999997,
       "type": "beat",
-      "value": 2686,
+      "value": 2693,
       "data": {
         "pitch": 7,
         "notes": [
@@ -1199,7 +1199,7 @@
           },
           {
             "date": "2026-11-26",
-            "count": 293
+            "count": 300
           },
           {
             "date": "2026-11-27",
@@ -1291,7 +1291,7 @@
     {
       "time": 31.38,
       "type": "beat",
-      "value": 2381,
+      "value": 2380,
       "data": {
         "pitch": 7,
         "notes": [
@@ -1317,7 +1317,7 @@
           },
           {
             "date": "2026-12-18",
-            "count": 28
+            "count": 27
           },
           {
             "date": "2026-12-19",
@@ -1329,7 +1329,7 @@
     {
       "time": 31.959999999999997,
       "type": "beat",
-      "value": 360,
+      "value": 772,
       "data": {
         "pitch": 7,
         "notes": [
@@ -1339,11 +1339,15 @@
           },
           {
             "date": "2026-12-21",
-            "count": 128
+            "count": 132
           },
           {
             "date": "2026-12-22",
-            "count": 31
+            "count": 260
+          },
+          {
+            "date": "2026-12-23",
+            "count": 179
           }
         ]
       }
