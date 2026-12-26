@@ -4,7 +4,7 @@
   "duration": 30,
   "metrics": {
     "buildings": 41,
-    "contributions": 40869,
+    "contributions": 40964,
     "tallest": 165.337,
     "peakWeek": 3590,
     "floors": 417
@@ -741,10 +741,10 @@
       "time": 18.507692307692306,
       "type": "foundation",
       "date": "2026-08-30",
-      "value": 444,
+      "value": 443,
       "data": {
         "column": 36,
-        "height": 121.99281900626957
+        "height": 121.92813499704418
       }
     },
     {
@@ -762,7 +762,7 @@
       "time": 18.907692307692304,
       "type": "frame",
       "date": "2026-08-30",
-      "value": 444,
+      "value": 443,
       "data": {
         "column": 36,
         "floors": 12
@@ -772,10 +772,10 @@
       "time": 18.98846153846154,
       "type": "foundation",
       "date": "2026-09-06",
-      "value": 890,
+      "value": 889,
       "data": {
         "column": 37,
-        "height": 140.8792744985829
+        "height": 140.85120774190156
       }
     },
     {
@@ -793,7 +793,7 @@
       "time": 19.388461538461538,
       "type": "frame",
       "date": "2026-09-06",
-      "value": 890,
+      "value": 889,
       "data": {
         "column": 37,
         "floors": 14
@@ -813,10 +813,10 @@
       "time": 19.757692307692306,
       "type": "building-complete",
       "date": "2026-08-30",
-      "value": 444,
+      "value": 443,
       "data": {
         "column": 36,
-        "height": 121.99281900626957,
+        "height": 121.92813499704418,
         "floors": 12
       }
     },
@@ -844,10 +844,10 @@
       "time": 20.23846153846154,
       "type": "building-complete",
       "date": "2026-09-06",
-      "value": 890,
+      "value": 889,
       "data": {
         "column": 37,
-        "height": 140.8792744985829,
+        "height": 140.85120774190156,
         "floors": 14
       }
     },
@@ -1237,10 +1237,10 @@
       "time": 26.2,
       "type": "foundation",
       "date": "2026-12-20",
-      "value": 1300,
+      "value": 1397,
       "data": {
         "column": 52,
-        "height": 149.6828696535761
+        "height": 151.19122827036594
       }
     },
     {
@@ -1258,7 +1258,7 @@
       "time": 26.599999999999998,
       "type": "frame",
       "date": "2026-12-20",
-      "value": 1300,
+      "value": 1397,
       "data": {
         "column": 52,
         "floors": 15
@@ -1279,10 +1279,10 @@
       "time": 27.45,
       "type": "building-complete",
       "date": "2026-12-20",
-      "value": 1300,
+      "value": 1397,
       "data": {
         "column": 52,
-        "height": 149.6828696535761,
+        "height": 151.19122827036594,
         "floors": 15
       }
     }

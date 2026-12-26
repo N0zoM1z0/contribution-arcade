@@ -4,7 +4,7 @@
   "duration": 35.04,
   "metrics": {
     "beats": 53,
-    "notes": 207,
+    "notes": 208,
     "rests": 12,
     "audio": "silent visual score"
   },
@@ -721,7 +721,7 @@
     {
       "time": 22.68,
       "type": "beat",
-      "value": 444,
+      "value": 443,
       "data": {
         "pitch": 7,
         "notes": [
@@ -751,7 +751,7 @@
           },
           {
             "date": "2026-09-05",
-            "count": 60
+            "count": 59
           }
         ]
       }
@@ -759,13 +759,13 @@
     {
       "time": 23.259999999999998,
       "type": "beat",
-      "value": 890,
+      "value": 889,
       "data": {
         "pitch": 7,
         "notes": [
           {
             "date": "2026-09-06",
-            "count": 87
+            "count": 86
           },
           {
             "date": "2026-09-07",
@@ -1329,7 +1329,7 @@
     {
       "time": 31.959999999999997,
       "type": "beat",
-      "value": 1300,
+      "value": 1397,
       "data": {
         "pitch": 7,
         "notes": [
@@ -1351,11 +1351,15 @@
           },
           {
             "date": "2026-12-24",
-            "count": 142
+            "count": 156
           },
           {
             "date": "2026-12-25",
-            "count": 113
+            "count": 163
+          },
+          {
+            "date": "2026-12-26",
+            "count": 33
           }
         ]
       }
