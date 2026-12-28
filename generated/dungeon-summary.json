@@ -1,13 +1,13 @@
 {
   "username": "N0zoM1z0",
   "id": "dungeon",
-  "duration": 105.31500000000392,
+  "duration": 106.96500000000412,
   "metrics": {
-    "rooms": 209,
-    "collectedRooms": 209,
-    "loot": 41040,
-    "revealed": 334,
-    "steps": 1773,
+    "rooms": 210,
+    "collectedRooms": 210,
+    "loot": 41111,
+    "revealed": 335,
+    "steps": 1803,
     "guardianHealth": 876,
     "finalEncounter": 1,
     "ordering": "count-ascending",
@@ -15,8 +15,8 @@
   },
   "checkpoints": [
     1.4,
-    59.31999999999972,
-    99.51500000000395
+    60.30999999999972,
+    101.16500000000416
   ],
   "events": [
     {
@@ -4684,655 +4684,7 @@
       }
     },
     {
-      "time": 23.844999999999903,
-      "type": "room-enter",
-      "data": {
-        "column": 51,
-        "row": 5,
-        "active": true
-      }
-    },
-    {
-      "time": 23.899999999999903,
-      "type": "room-enter",
-      "data": {
-        "column": 52,
-        "row": 5,
-        "active": false
-      }
-    },
-    {
-      "time": 23.954999999999902,
-      "type": "room-enter",
-      "data": {
-        "column": 52,
-        "row": 4,
-        "active": false
-      }
-    },
-    {
-      "time": 24.009999999999902,
-      "type": "room-enter",
-      "data": {
-        "column": 52,
-        "row": 3,
-        "active": false
-      }
-    },
-    {
-      "time": 24.064999999999902,
-      "type": "fog-reveal",
-      "data": {
-        "column": 51,
-        "row": 2
-      }
-    },
-    {
-      "time": 24.064999999999902,
-      "type": "room-enter",
-      "data": {
-        "column": 52,
-        "row": 2,
-        "active": false
-      }
-    },
-    {
-      "time": 24.1199999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 51,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.1199999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 52,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.1199999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 52,
-        "row": 1,
-        "active": false
-      }
-    },
-    {
-      "time": 24.1749999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 51,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.1749999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 52,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.1749999999999,
-      "type": "room-loot",
-      "date": "2026-12-27",
-      "value": 28,
-      "data": {
-        "column": 52,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.2299999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 50,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.2299999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 51,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.2849999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 49,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.2849999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 50,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.2849999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 50,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.3399999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 48,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.3399999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 49,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.3399999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 49,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.3949999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 47,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.3949999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 48,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.3949999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 48,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.4499999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 46,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.4499999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 47,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.4499999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 47,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.5049999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 45,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.5049999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 46,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.5049999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 46,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.5599999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 44,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.5599999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 45,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.5599999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 45,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.6149999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 43,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.6149999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 44,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.6149999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 44,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.6699999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 42,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.6699999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 43,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.6699999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 43,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.7249999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 41,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.7249999999999,
-      "type": "fog-reveal",
-      "data": {
-        "column": 42,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.7249999999999,
-      "type": "room-enter",
-      "data": {
-        "column": 42,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.779999999999898,
-      "type": "fog-reveal",
-      "data": {
-        "column": 40,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.779999999999898,
-      "type": "fog-reveal",
-      "data": {
-        "column": 41,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.779999999999898,
-      "type": "room-enter",
-      "data": {
-        "column": 41,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.834999999999898,
-      "type": "fog-reveal",
-      "data": {
-        "column": 39,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.834999999999898,
-      "type": "fog-reveal",
-      "data": {
-        "column": 40,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.834999999999898,
-      "type": "room-enter",
-      "data": {
-        "column": 40,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
       "time": 24.889999999999898,
-      "type": "fog-reveal",
-      "data": {
-        "column": 38,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.889999999999898,
-      "type": "fog-reveal",
-      "data": {
-        "column": 39,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.889999999999898,
-      "type": "room-enter",
-      "data": {
-        "column": 39,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.944999999999897,
-      "type": "fog-reveal",
-      "data": {
-        "column": 37,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.944999999999897,
-      "type": "fog-reveal",
-      "data": {
-        "column": 38,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.944999999999897,
-      "type": "room-enter",
-      "data": {
-        "column": 38,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 24.999999999999897,
-      "type": "fog-reveal",
-      "data": {
-        "column": 36,
-        "row": 0
-      }
-    },
-    {
-      "time": 24.999999999999897,
-      "type": "fog-reveal",
-      "data": {
-        "column": 37,
-        "row": 1
-      }
-    },
-    {
-      "time": 24.999999999999897,
-      "type": "room-enter",
-      "data": {
-        "column": 37,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 25.054999999999897,
-      "type": "fog-reveal",
-      "data": {
-        "column": 35,
-        "row": 0
-      }
-    },
-    {
-      "time": 25.054999999999897,
-      "type": "fog-reveal",
-      "data": {
-        "column": 36,
-        "row": 1
-      }
-    },
-    {
-      "time": 25.054999999999897,
-      "type": "room-enter",
-      "data": {
-        "column": 36,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 25.109999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 34,
-        "row": 0
-      }
-    },
-    {
-      "time": 25.109999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 35,
-        "row": 1
-      }
-    },
-    {
-      "time": 25.109999999999896,
-      "type": "room-enter",
-      "data": {
-        "column": 35,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 25.164999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 33,
-        "row": 0
-      }
-    },
-    {
-      "time": 25.164999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 34,
-        "row": 1
-      }
-    },
-    {
-      "time": 25.164999999999896,
-      "type": "room-enter",
-      "data": {
-        "column": 34,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 25.219999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 32,
-        "row": 0
-      }
-    },
-    {
-      "time": 25.219999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 33,
-        "row": 1
-      }
-    },
-    {
-      "time": 25.219999999999896,
-      "type": "room-enter",
-      "data": {
-        "column": 33,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 25.274999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 31,
-        "row": 0
-      }
-    },
-    {
-      "time": 25.274999999999896,
-      "type": "fog-reveal",
-      "data": {
-        "column": 32,
-        "row": 1
-      }
-    },
-    {
-      "time": 25.274999999999896,
-      "type": "room-enter",
-      "data": {
-        "column": 32,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 25.329999999999895,
-      "type": "fog-reveal",
-      "data": {
-        "column": 30,
-        "row": 0
-      }
-    },
-    {
-      "time": 25.329999999999895,
-      "type": "fog-reveal",
-      "data": {
-        "column": 31,
-        "row": 1
-      }
-    },
-    {
-      "time": 25.329999999999895,
-      "type": "room-enter",
-      "data": {
-        "column": 31,
-        "row": 0,
-        "active": true
-      }
-    },
-    {
-      "time": 25.384999999999895,
-      "type": "fog-reveal",
-      "data": {
-        "column": 30,
-        "row": 1
-      }
-    },
-    {
-      "time": 25.384999999999895,
-      "type": "room-enter",
-      "data": {
-        "column": 31,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 25.439999999999895,
-      "type": "room-enter",
-      "data": {
-        "column": 31,
-        "row": 2,
-        "active": true
-      }
-    },
-    {
-      "time": 25.659999999999894,
       "type": "room-loot",
       "date": "2026-08-08",
       "value": 29,
@@ -5342,7 +4694,65 @@
       }
     },
     {
-      "time": 25.989999999999892,
+      "time": 25.109999999999896,
+      "type": "fog-reveal",
+      "data": {
+        "column": 31,
+        "row": 1
+      }
+    },
+    {
+      "time": 25.109999999999896,
+      "type": "room-enter",
+      "data": {
+        "column": 31,
+        "row": 2,
+        "active": true
+      }
+    },
+    {
+      "time": 25.164999999999896,
+      "type": "fog-reveal",
+      "data": {
+        "column": 32,
+        "row": 1
+      }
+    },
+    {
+      "time": 25.164999999999896,
+      "type": "fog-reveal",
+      "data": {
+        "column": 30,
+        "row": 1
+      }
+    },
+    {
+      "time": 25.164999999999896,
+      "type": "fog-reveal",
+      "data": {
+        "column": 31,
+        "row": 0
+      }
+    },
+    {
+      "time": 25.164999999999896,
+      "type": "room-enter",
+      "data": {
+        "column": 31,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 25.219999999999896,
+      "type": "fog-reveal",
+      "data": {
+        "column": 30,
+        "row": 0
+      }
+    },
+    {
+      "time": 25.219999999999896,
       "type": "room-enter",
       "data": {
         "column": 30,
@@ -5351,7 +4761,7 @@
       }
     },
     {
-      "time": 26.04499999999989,
+      "time": 25.274999999999896,
       "type": "fog-reveal",
       "data": {
         "column": 29,
@@ -5359,7 +4769,7 @@
       }
     },
     {
-      "time": 26.04499999999989,
+      "time": 25.274999999999896,
       "type": "room-enter",
       "data": {
         "column": 29,
@@ -5368,7 +4778,7 @@
       }
     },
     {
-      "time": 26.26499999999989,
+      "time": 25.494999999999894,
       "type": "room-loot",
       "date": "2026-06-22",
       "value": 29,
@@ -5378,7 +4788,7 @@
       }
     },
     {
-      "time": 26.759999999999888,
+      "time": 25.989999999999892,
       "type": "room-loot",
       "date": "2026-05-06",
       "value": 31,
@@ -5388,7 +4798,7 @@
       }
     },
     {
-      "time": 27.419999999999884,
+      "time": 26.64999999999989,
       "type": "room-loot",
       "date": "2026-07-23",
       "value": 33,
@@ -5398,7 +4808,7 @@
       }
     },
     {
-      "time": 27.914999999999882,
+      "time": 27.144999999999886,
       "type": "room-loot",
       "date": "2026-09-18",
       "value": 33,
@@ -5408,7 +4818,7 @@
       }
     },
     {
-      "time": 28.13499999999988,
+      "time": 27.364999999999885,
       "type": "room-loot",
       "date": "2026-09-30",
       "value": 34,
@@ -5418,7 +4828,7 @@
       }
     },
     {
-      "time": 28.40999999999988,
+      "time": 27.639999999999883,
       "type": "room-loot",
       "date": "2026-09-03",
       "value": 37,
@@ -5428,7 +4838,15 @@
       }
     },
     {
-      "time": 28.629999999999878,
+      "time": 27.859999999999882,
+      "type": "fog-reveal",
+      "data": {
+        "column": 37,
+        "row": 1
+      }
+    },
+    {
+      "time": 27.859999999999882,
       "type": "room-enter",
       "data": {
         "column": 37,
@@ -5437,7 +4855,31 @@
       }
     },
     {
-      "time": 28.684999999999878,
+      "time": 27.914999999999882,
+      "type": "fog-reveal",
+      "data": {
+        "column": 38,
+        "row": 1
+      }
+    },
+    {
+      "time": 27.914999999999882,
+      "type": "fog-reveal",
+      "data": {
+        "column": 36,
+        "row": 1
+      }
+    },
+    {
+      "time": 27.914999999999882,
+      "type": "fog-reveal",
+      "data": {
+        "column": 37,
+        "row": 0
+      }
+    },
+    {
+      "time": 27.914999999999882,
       "type": "room-enter",
       "data": {
         "column": 37,
@@ -5446,7 +4888,32 @@
       }
     },
     {
-      "time": 28.739999999999878,
+      "time": 27.96999999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 38,
+        "row": 0
+      }
+    },
+    {
+      "time": 27.96999999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 36,
+        "row": 0
+      }
+    },
+    {
+      "time": 27.96999999999988,
+      "type": "room-enter",
+      "data": {
+        "column": 37,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 27.96999999999988,
       "type": "room-loot",
       "date": "2026-09-13",
       "value": 41,
@@ -5456,7 +4923,57 @@
       }
     },
     {
-      "time": 28.904999999999877,
+      "time": 28.02499999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 39,
+        "row": 0
+      }
+    },
+    {
+      "time": 28.02499999999988,
+      "type": "room-enter",
+      "data": {
+        "column": 38,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 28.07999999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 40,
+        "row": 0
+      }
+    },
+    {
+      "time": 28.07999999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 39,
+        "row": 1
+      }
+    },
+    {
+      "time": 28.07999999999988,
+      "type": "room-enter",
+      "data": {
+        "column": 39,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 28.13499999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 40,
+        "row": 1
+      }
+    },
+    {
+      "time": 28.13499999999988,
       "type": "room-enter",
       "data": {
         "column": 39,
@@ -5465,7 +4982,7 @@
       }
     },
     {
-      "time": 28.904999999999877,
+      "time": 28.13499999999988,
       "type": "room-loot",
       "date": "2026-09-28",
       "value": 42,
@@ -5475,7 +4992,7 @@
       }
     },
     {
-      "time": 28.959999999999877,
+      "time": 28.18999999999988,
       "type": "room-enter",
       "data": {
         "column": 38,
@@ -5484,7 +5001,15 @@
       }
     },
     {
-      "time": 29.069999999999876,
+      "time": 28.29999999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 35,
+        "row": 1
+      }
+    },
+    {
+      "time": 28.29999999999988,
       "type": "room-enter",
       "data": {
         "column": 36,
@@ -5493,7 +5018,23 @@
       }
     },
     {
-      "time": 29.124999999999876,
+      "time": 28.35499999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 34,
+        "row": 1
+      }
+    },
+    {
+      "time": 28.35499999999988,
+      "type": "fog-reveal",
+      "data": {
+        "column": 35,
+        "row": 0
+      }
+    },
+    {
+      "time": 28.35499999999988,
       "type": "room-enter",
       "data": {
         "column": 35,
@@ -5502,7 +5043,7 @@
       }
     },
     {
-      "time": 29.179999999999875,
+      "time": 28.40999999999988,
       "type": "room-enter",
       "data": {
         "column": 35,
@@ -5511,7 +5052,7 @@
       }
     },
     {
-      "time": 29.234999999999875,
+      "time": 28.46499999999988,
       "type": "room-loot",
       "date": "2026-09-02",
       "value": 42,
@@ -5521,7 +5062,7 @@
       }
     },
     {
-      "time": 29.564999999999873,
+      "time": 28.794999999999877,
       "type": "room-loot",
       "date": "2026-08-07",
       "value": 43,
@@ -5531,7 +5072,379 @@
       }
     },
     {
+      "time": 29.89499999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 51,
+        "row": 5,
+        "active": true
+      }
+    },
+    {
       "time": 29.94999999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 52,
+        "row": 5,
+        "active": false
+      }
+    },
+    {
+      "time": 30.00499999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 52,
+        "row": 4,
+        "active": false
+      }
+    },
+    {
+      "time": 30.05999999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 52,
+        "row": 3,
+        "active": false
+      }
+    },
+    {
+      "time": 30.11499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 51,
+        "row": 2
+      }
+    },
+    {
+      "time": 30.11499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 52,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.11499999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 52,
+        "row": 2,
+        "active": false
+      }
+    },
+    {
+      "time": 30.16999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 51,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.16999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 52,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.16999999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 52,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.16999999999987,
+      "type": "room-loot",
+      "date": "2026-12-28",
+      "value": 48,
+      "data": {
+        "column": 52,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.22499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 50,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.22499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 51,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.22499999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 51,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.27999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 49,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.27999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 50,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.27999999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 50,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.33499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 48,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.33499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 49,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.33499999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 49,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.38999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 47,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.38999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 48,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.38999999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 48,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.44499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 46,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.44499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 47,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.44499999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 47,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.49999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 45,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.49999999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 46,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.49999999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 46,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.55499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 44,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.55499999999987,
+      "type": "fog-reveal",
+      "data": {
+        "column": 45,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.55499999999987,
+      "type": "room-enter",
+      "data": {
+        "column": 45,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.609999999999868,
+      "type": "fog-reveal",
+      "data": {
+        "column": 43,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.609999999999868,
+      "type": "fog-reveal",
+      "data": {
+        "column": 44,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.609999999999868,
+      "type": "room-enter",
+      "data": {
+        "column": 44,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.664999999999868,
+      "type": "fog-reveal",
+      "data": {
+        "column": 42,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.664999999999868,
+      "type": "fog-reveal",
+      "data": {
+        "column": 43,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.664999999999868,
+      "type": "room-enter",
+      "data": {
+        "column": 43,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.719999999999867,
+      "type": "fog-reveal",
+      "data": {
+        "column": 41,
+        "row": 1
+      }
+    },
+    {
+      "time": 30.719999999999867,
+      "type": "fog-reveal",
+      "data": {
+        "column": 42,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.719999999999867,
+      "type": "room-enter",
+      "data": {
+        "column": 42,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.774999999999867,
+      "type": "fog-reveal",
+      "data": {
+        "column": 41,
+        "row": 0
+      }
+    },
+    {
+      "time": 30.774999999999867,
+      "type": "room-enter",
+      "data": {
+        "column": 41,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 30.829999999999867,
+      "type": "room-enter",
+      "data": {
+        "column": 40,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 31.159999999999865,
       "type": "room-loot",
       "date": "2026-09-17",
       "value": 50,
@@ -5541,101 +5454,143 @@
       }
     },
     {
-      "time": 30.22499999999987,
+      "time": 31.92999999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 51,
+        "row": 4,
+        "active": true
+      }
+    },
+    {
+      "time": 32.20499999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 52,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 32.20499999999986,
       "type": "room-loot",
-      "date": "2026-08-31",
-      "value": 52,
+      "date": "2026-12-27",
+      "value": 51,
       "data": {
-        "column": 35,
-        "row": 1
+        "column": 52,
+        "row": 0
       }
     },
     {
-      "time": 30.27999999999987,
+      "time": 32.25999999999986,
       "type": "room-enter",
       "data": {
-        "column": 34,
-        "row": 1,
+        "column": 51,
+        "row": 0,
         "active": true
       }
     },
     {
-      "time": 30.33499999999987,
+      "time": 32.31499999999986,
       "type": "room-enter",
       "data": {
-        "column": 34,
-        "row": 2,
+        "column": 50,
+        "row": 0,
         "active": true
       }
     },
     {
-      "time": 30.33499999999987,
-      "type": "room-loot",
-      "date": "2026-08-25",
-      "value": 52,
-      "data": {
-        "column": 34,
-        "row": 2
-      }
-    },
-    {
-      "time": 30.44499999999987,
+      "time": 32.36999999999986,
       "type": "room-enter",
       "data": {
-        "column": 33,
-        "row": 1,
+        "column": 49,
+        "row": 0,
         "active": true
       }
     },
     {
-      "time": 30.49999999999987,
+      "time": 32.42499999999986,
       "type": "room-enter",
       "data": {
-        "column": 32,
-        "row": 1,
+        "column": 48,
+        "row": 0,
         "active": true
       }
     },
     {
-      "time": 30.55499999999987,
-      "type": "room-loot",
-      "date": "2026-08-03",
-      "value": 52,
-      "data": {
-        "column": 31,
-        "row": 1
-      }
-    },
-    {
-      "time": 30.719999999999867,
+      "time": 32.47999999999986,
       "type": "room-enter",
       "data": {
-        "column": 29,
-        "row": 2,
+        "column": 47,
+        "row": 0,
         "active": true
       }
     },
     {
-      "time": 30.774999999999867,
-      "type": "room-loot",
-      "date": "2026-07-22",
-      "value": 52,
-      "data": {
-        "column": 29,
-        "row": 3
-      }
-    },
-    {
-      "time": 31.379999999999864,
+      "time": 32.53499999999986,
       "type": "room-enter",
       "data": {
-        "column": 39,
-        "row": 2,
+        "column": 46,
+        "row": 0,
         "active": true
       }
     },
     {
-      "time": 31.489999999999863,
+      "time": 32.58999999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 45,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 32.64499999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 44,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 32.69999999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 43,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 32.75499999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 42,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 32.80999999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 41,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 32.86499999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 40,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 32.91999999999986,
       "type": "room-loot",
       "date": "2026-09-27",
       "value": 52,
@@ -5645,25 +5600,142 @@
       }
     },
     {
-      "time": 31.98499999999986,
+      "time": 33.08499999999986,
       "type": "room-enter",
       "data": {
-        "column": 30,
+        "column": 36,
         "row": 0,
         "active": true
       }
     },
     {
-      "time": 32.039999999999864,
+      "time": 33.13999999999986,
+      "type": "fog-reveal",
+      "data": {
+        "column": 34,
+        "row": 0
+      }
+    },
+    {
+      "time": 33.13999999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 35,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 33.19499999999986,
+      "type": "room-loot",
+      "date": "2026-08-31",
+      "value": 52,
+      "data": {
+        "column": 35,
+        "row": 1
+      }
+    },
+    {
+      "time": 33.24999999999986,
+      "type": "fog-reveal",
+      "data": {
+        "column": 33,
+        "row": 1
+      }
+    },
+    {
+      "time": 33.24999999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 34,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 33.30499999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 34,
+        "row": 2,
+        "active": true
+      }
+    },
+    {
+      "time": 33.30499999999986,
+      "type": "room-loot",
+      "date": "2026-08-25",
+      "value": 52,
+      "data": {
+        "column": 34,
+        "row": 2
+      }
+    },
+    {
+      "time": 33.41499999999986,
+      "type": "fog-reveal",
+      "data": {
+        "column": 33,
+        "row": 0
+      }
+    },
+    {
+      "time": 33.41499999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 33,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 33.46999999999986,
+      "type": "fog-reveal",
+      "data": {
+        "column": 32,
+        "row": 0
+      }
+    },
+    {
+      "time": 33.46999999999986,
+      "type": "room-enter",
+      "data": {
+        "column": 32,
+        "row": 1,
+        "active": true
+      }
+    },
+    {
+      "time": 33.52499999999986,
+      "type": "room-loot",
+      "date": "2026-08-03",
+      "value": 52,
+      "data": {
+        "column": 31,
+        "row": 1
+      }
+    },
+    {
+      "time": 33.689999999999856,
       "type": "room-enter",
       "data": {
         "column": 29,
-        "row": 0,
+        "row": 2,
         "active": true
       }
     },
     {
-      "time": 32.149999999999864,
+      "time": 33.744999999999855,
+      "type": "room-loot",
+      "date": "2026-07-22",
+      "value": 52,
+      "data": {
+        "column": 29,
+        "row": 3
+      }
+    },
+    {
+      "time": 33.799999999999855,
       "type": "room-loot",
       "date": "2026-07-21",
       "value": 56,
@@ -5673,7 +5745,7 @@
       }
     },
     {
-      "time": 32.20499999999986,
+      "time": 33.854999999999855,
       "type": "room-enter",
       "data": {
         "column": 30,
@@ -5682,7 +5754,7 @@
       }
     },
     {
-      "time": 32.31499999999986,
+      "time": 33.964999999999854,
       "type": "room-enter",
       "data": {
         "column": 32,
@@ -5691,7 +5763,7 @@
       }
     },
     {
-      "time": 32.36999999999986,
+      "time": 34.019999999999854,
       "type": "room-enter",
       "data": {
         "column": 33,
@@ -5700,7 +5772,7 @@
       }
     },
     {
-      "time": 32.69999999999986,
+      "time": 34.34999999999985,
       "type": "room-loot",
       "date": "2026-09-05",
       "value": 59,
@@ -5710,7 +5782,7 @@
       }
     },
     {
-      "time": 33.08499999999986,
+      "time": 34.73499999999985,
       "type": "room-loot",
       "date": "2026-07-18",
       "value": 61,
@@ -5720,7 +5792,7 @@
       }
     },
     {
-      "time": 33.19499999999986,
+      "time": 34.84499999999985,
       "type": "room-loot",
       "date": "2026-08-01",
       "value": 69,
@@ -5730,7 +5802,25 @@
       }
     },
     {
-      "time": 33.579999999999856,
+      "time": 35.17499999999985,
+      "type": "room-enter",
+      "data": {
+        "column": 30,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 35.22999999999985,
+      "type": "room-enter",
+      "data": {
+        "column": 29,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 35.22999999999985,
       "type": "room-loot",
       "date": "2026-07-19",
       "value": 69,
@@ -5740,16 +5830,43 @@
       }
     },
     {
-      "time": 34.84499999999985,
+      "time": 35.33999999999985,
       "type": "room-enter",
       "data": {
-        "column": 51,
-        "row": 1,
+        "column": 31,
+        "row": 0,
         "active": true
       }
     },
     {
-      "time": 34.89999999999985,
+      "time": 35.39499999999985,
+      "type": "room-enter",
+      "data": {
+        "column": 32,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 35.44999999999985,
+      "type": "room-enter",
+      "data": {
+        "column": 33,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 35.504999999999846,
+      "type": "room-enter",
+      "data": {
+        "column": 34,
+        "row": 0,
+        "active": true
+      }
+    },
+    {
+      "time": 36.54999999999984,
       "type": "room-enter",
       "data": {
         "column": 51,
@@ -5758,7 +5875,7 @@
       }
     },
     {
-      "time": 34.95499999999985,
+      "time": 36.60499999999984,
       "type": "room-enter",
       "data": {
         "column": 51,
@@ -5767,16 +5884,7 @@
       }
     },
     {
-      "time": 35.00999999999985,
-      "type": "room-enter",
-      "data": {
-        "column": 51,
-        "row": 4,
-        "active": true
-      }
-    },
-    {
-      "time": 35.11999999999985,
+      "time": 36.76999999999984,
       "type": "room-enter",
       "data": {
         "column": 51,
@@ -5785,7 +5893,7 @@
       }
     },
     {
-      "time": 35.11999999999985,
+      "time": 36.76999999999984,
       "type": "room-loot",
       "date": "2026-12-26",
       "value": 70,
@@ -5795,7 +5903,7 @@
       }
     },
     {
-      "time": 35.39499999999985,
+      "time": 37.04499999999984,
       "type": "room-enter",
       "data": {
         "column": 50,
@@ -5804,7 +5912,7 @@
       }
     },
     {
-      "time": 35.44999999999985,
+      "time": 37.09999999999984,
       "type": "room-enter",
       "data": {
         "column": 49,
@@ -5813,7 +5921,7 @@
       }
     },
     {
-      "time": 35.504999999999846,
+      "time": 37.15499999999984,
       "type": "room-enter",
       "data": {
         "column": 48,
@@ -5822,7 +5930,7 @@
       }
     },
     {
-      "time": 35.559999999999846,
+      "time": 37.20999999999984,
       "type": "room-enter",
       "data": {
         "column": 47,
@@ -5831,7 +5939,7 @@
       }
     },
     {
-      "time": 35.614999999999846,
+      "time": 37.26499999999984,
       "type": "room-enter",
       "data": {
         "column": 46,
@@ -5840,7 +5948,7 @@
       }
     },
     {
-      "time": 35.669999999999845,
+      "time": 37.31999999999984,
       "type": "room-enter",
       "data": {
         "column": 45,
@@ -5849,7 +5957,7 @@
       }
     },
     {
-      "time": 35.724999999999845,
+      "time": 37.37499999999984,
       "type": "room-enter",
       "data": {
         "column": 44,
@@ -5858,7 +5966,7 @@
       }
     },
     {
-      "time": 35.779999999999845,
+      "time": 37.429999999999836,
       "type": "room-enter",
       "data": {
         "column": 43,
@@ -5867,7 +5975,7 @@
       }
     },
     {
-      "time": 35.834999999999845,
+      "time": 37.484999999999836,
       "type": "room-enter",
       "data": {
         "column": 42,
@@ -5876,7 +5984,7 @@
       }
     },
     {
-      "time": 35.889999999999844,
+      "time": 37.539999999999836,
       "type": "room-enter",
       "data": {
         "column": 41,
@@ -5885,7 +5993,7 @@
       }
     },
     {
-      "time": 35.944999999999844,
+      "time": 37.594999999999835,
       "type": "room-enter",
       "data": {
         "column": 40,
@@ -5894,7 +6002,16 @@
       }
     },
     {
-      "time": 36.05499999999984,
+      "time": 37.649999999999835,
+      "type": "room-enter",
+      "data": {
+        "column": 39,
+        "row": 2,
+        "active": true
+      }
+    },
+    {
+      "time": 37.704999999999835,
       "type": "room-enter",
       "data": {
         "column": 38,
@@ -5903,7 +6020,7 @@
       }
     },
     {
-      "time": 36.16499999999984,
+      "time": 37.814999999999834,
       "type": "room-enter",
       "data": {
         "column": 36,
@@ -5912,7 +6029,7 @@
       }
     },
     {
-      "time": 36.60499999999984,
+      "time": 38.25499999999983,
       "type": "room-loot",
       "date": "2026-07-14",
       "value": 71,
@@ -5922,7 +6039,7 @@
       }
     },
     {
-      "time": 37.869999999999834,
+      "time": 39.519999999999825,
       "type": "room-loot",
       "date": "2026-12-10",
       "value": 72,
@@ -5932,97 +6049,7 @@
       }
     },
     {
-      "time": 38.03499999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 49,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.08999999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 48,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.14499999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 47,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.19999999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 46,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.25499999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 45,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.30999999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 44,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.36499999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 43,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.41999999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 42,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.47499999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 41,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.52999999999983,
-      "type": "room-enter",
-      "data": {
-        "column": 40,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 38.85999999999983,
+      "time": 40.50999999999982,
       "type": "room-loot",
       "date": "2026-08-24",
       "value": 77,
@@ -6032,7 +6059,7 @@
       }
     },
     {
-      "time": 39.354999999999826,
+      "time": 41.00499999999982,
       "type": "room-loot",
       "date": "2026-07-24",
       "value": 77,
@@ -6042,7 +6069,7 @@
       }
     },
     {
-      "time": 39.409999999999826,
+      "time": 41.05999999999982,
       "type": "room-loot",
       "date": "2026-07-31",
       "value": 78,
@@ -6052,7 +6079,7 @@
       }
     },
     {
-      "time": 39.684999999999825,
+      "time": 41.334999999999816,
       "type": "room-loot",
       "date": "2026-08-29",
       "value": 80,
@@ -6062,7 +6089,7 @@
       }
     },
     {
-      "time": 40.01499999999982,
+      "time": 41.664999999999814,
       "type": "room-loot",
       "date": "2026-08-23",
       "value": 80,
@@ -6072,7 +6099,7 @@
       }
     },
     {
-      "time": 40.17999999999982,
+      "time": 41.829999999999814,
       "type": "room-loot",
       "date": "2026-08-10",
       "value": 83,
@@ -6082,7 +6109,7 @@
       }
     },
     {
-      "time": 40.34499999999982,
+      "time": 41.99499999999981,
       "type": "room-loot",
       "date": "2026-07-20",
       "value": 84,
@@ -6092,7 +6119,7 @@
       }
     },
     {
-      "time": 40.56499999999982,
+      "time": 42.21499999999981,
       "type": "room-loot",
       "date": "2026-08-05",
       "value": 86,
@@ -6102,7 +6129,7 @@
       }
     },
     {
-      "time": 41.00499999999982,
+      "time": 42.65499999999981,
       "type": "room-loot",
       "date": "2026-09-06",
       "value": 86,
@@ -6112,7 +6139,7 @@
       }
     },
     {
-      "time": 41.389999999999816,
+      "time": 43.03999999999981,
       "type": "room-loot",
       "date": "2026-08-04",
       "value": 90,
@@ -6122,7 +6149,7 @@
       }
     },
     {
-      "time": 41.99499999999981,
+      "time": 43.644999999999804,
       "type": "room-loot",
       "date": "2026-10-04",
       "value": 93,
@@ -6132,7 +6159,7 @@
       }
     },
     {
-      "time": 42.32499999999981,
+      "time": 43.9749999999998,
       "type": "room-loot",
       "date": "2026-09-08",
       "value": 94,
@@ -6142,7 +6169,7 @@
       }
     },
     {
-      "time": 42.92999999999981,
+      "time": 44.5799999999998,
       "type": "room-loot",
       "date": "2026-07-25",
       "value": 98,
@@ -6152,7 +6179,7 @@
       }
     },
     {
-      "time": 43.20499999999981,
+      "time": 44.8549999999998,
       "type": "room-loot",
       "date": "2026-08-21",
       "value": 99,
@@ -6162,7 +6189,7 @@
       }
     },
     {
-      "time": 43.589999999999804,
+      "time": 45.239999999999796,
       "type": "room-loot",
       "date": "2026-09-07",
       "value": 101,
@@ -6172,7 +6199,7 @@
       }
     },
     {
-      "time": 43.699999999999804,
+      "time": 45.349999999999795,
       "type": "room-loot",
       "date": "2026-09-09",
       "value": 103,
@@ -6182,7 +6209,7 @@
       }
     },
     {
-      "time": 44.1949999999998,
+      "time": 45.84499999999979,
       "type": "room-loot",
       "date": "2026-10-26",
       "value": 105,
@@ -6192,7 +6219,7 @@
       }
     },
     {
-      "time": 44.4699999999998,
+      "time": 46.11999999999979,
       "type": "room-loot",
       "date": "2026-09-29",
       "value": 111,
@@ -6202,7 +6229,7 @@
       }
     },
     {
-      "time": 44.5799999999998,
+      "time": 46.22999999999979,
       "type": "room-loot",
       "date": "2026-09-15",
       "value": 113,
@@ -6212,7 +6239,7 @@
       }
     },
     {
-      "time": 44.8549999999998,
+      "time": 46.50499999999979,
       "type": "room-loot",
       "date": "2026-08-11",
       "value": 113,
@@ -6222,7 +6249,7 @@
       }
     },
     {
-      "time": 45.0199999999998,
+      "time": 46.66999999999979,
       "type": "room-loot",
       "date": "2026-08-06",
       "value": 113,
@@ -6232,7 +6259,7 @@
       }
     },
     {
-      "time": 45.95499999999979,
+      "time": 47.604999999999784,
       "type": "room-loot",
       "date": "2026-11-01",
       "value": 114,
@@ -6242,7 +6269,7 @@
       }
     },
     {
-      "time": 46.44999999999979,
+      "time": 48.09999999999978,
       "type": "room-loot",
       "date": "2026-08-30",
       "value": 115,
@@ -6252,16 +6279,7 @@
       }
     },
     {
-      "time": 47.329999999999785,
-      "type": "room-enter",
-      "data": {
-        "column": 50,
-        "row": 1,
-        "active": true
-      }
-    },
-    {
-      "time": 47.494999999999784,
+      "time": 49.144999999999776,
       "type": "room-loot",
       "date": "2026-12-17",
       "value": 116,
@@ -6271,7 +6289,7 @@
       }
     },
     {
-      "time": 48.37499999999978,
+      "time": 50.02499999999977,
       "type": "room-loot",
       "date": "2026-09-14",
       "value": 119,
@@ -6281,7 +6299,7 @@
       }
     },
     {
-      "time": 48.64999999999978,
+      "time": 50.29999999999977,
       "type": "room-loot",
       "date": "2026-08-26",
       "value": 120,
@@ -6291,7 +6309,7 @@
       }
     },
     {
-      "time": 48.86999999999978,
+      "time": 50.51999999999977,
       "type": "room-loot",
       "date": "2026-07-29",
       "value": 121,
@@ -6301,7 +6319,7 @@
       }
     },
     {
-      "time": 50.02499999999977,
+      "time": 51.67499999999976,
       "type": "room-loot",
       "date": "2026-11-29",
       "value": 124,
@@ -6311,7 +6329,7 @@
       }
     },
     {
-      "time": 50.40999999999977,
+      "time": 52.05999999999976,
       "type": "room-loot",
       "date": "2026-10-27",
       "value": 129,
@@ -6321,7 +6339,7 @@
       }
     },
     {
-      "time": 50.90499999999977,
+      "time": 52.55499999999976,
       "type": "room-loot",
       "date": "2026-12-21",
       "value": 132,
@@ -6331,7 +6349,7 @@
       }
     },
     {
-      "time": 52.22499999999976,
+      "time": 53.87499999999975,
       "type": "room-loot",
       "date": "2026-07-30",
       "value": 132,
@@ -6341,7 +6359,7 @@
       }
     },
     {
-      "time": 52.38999999999976,
+      "time": 54.03999999999975,
       "type": "room-loot",
       "date": "2026-08-14",
       "value": 134,
@@ -6351,7 +6369,7 @@
       }
     },
     {
-      "time": 52.71999999999976,
+      "time": 54.36999999999975,
       "type": "room-loot",
       "date": "2026-09-01",
       "value": 134,
@@ -6361,7 +6379,7 @@
       }
     },
     {
-      "time": 52.884999999999756,
+      "time": 54.53499999999975,
       "type": "room-loot",
       "date": "2026-08-27",
       "value": 135,
@@ -6371,7 +6389,7 @@
       }
     },
     {
-      "time": 53.049999999999756,
+      "time": 54.69999999999975,
       "type": "room-loot",
       "date": "2026-09-11",
       "value": 136,
@@ -6381,7 +6399,7 @@
       }
     },
     {
-      "time": 53.59999999999975,
+      "time": 55.249999999999744,
       "type": "room-loot",
       "date": "2026-10-19",
       "value": 136,
@@ -6391,7 +6409,7 @@
       }
     },
     {
-      "time": 54.09499999999975,
+      "time": 55.74499999999974,
       "type": "room-loot",
       "date": "2026-11-27",
       "value": 144,
@@ -6401,7 +6419,7 @@
       }
     },
     {
-      "time": 55.194999999999744,
+      "time": 56.844999999999736,
       "type": "room-loot",
       "date": "2026-08-09",
       "value": 145,
@@ -6411,7 +6429,7 @@
       }
     },
     {
-      "time": 55.68999999999974,
+      "time": 57.33999999999973,
       "type": "room-loot",
       "date": "2026-10-05",
       "value": 146,
@@ -6421,7 +6439,7 @@
       }
     },
     {
-      "time": 56.23999999999974,
+      "time": 57.88999999999973,
       "type": "room-loot",
       "date": "2026-08-02",
       "value": 147,
@@ -6431,7 +6449,7 @@
       }
     },
     {
-      "time": 56.73499999999974,
+      "time": 58.38499999999973,
       "type": "room-loot",
       "date": "2026-09-10",
       "value": 149,
@@ -6441,7 +6459,7 @@
       }
     },
     {
-      "time": 57.009999999999735,
+      "time": 58.65999999999973,
       "type": "room-enter",
       "data": {
         "column": 39,
@@ -6450,7 +6468,7 @@
       }
     },
     {
-      "time": 57.009999999999735,
+      "time": 58.65999999999973,
       "type": "room-loot",
       "date": "2026-10-03",
       "value": 150,
@@ -6460,7 +6478,7 @@
       }
     },
     {
-      "time": 57.284999999999734,
+      "time": 58.934999999999725,
       "type": "room-loot",
       "date": "2026-09-16",
       "value": 154,
@@ -6470,7 +6488,7 @@
       }
     },
     {
-      "time": 57.99999999999973,
+      "time": 59.64999999999972,
       "type": "room-loot",
       "date": "2026-12-08",
       "value": 154,
@@ -6480,7 +6498,7 @@
       }
     },
     {
-      "time": 58.21999999999973,
+      "time": 59.86999999999972,
       "type": "room-loot",
       "date": "2026-12-24",
       "value": 156,
@@ -6490,7 +6508,7 @@
       }
     },
     {
-      "time": 59.044999999999725,
+      "time": 60.694999999999716,
       "type": "room-loot",
       "date": "2026-09-22",
       "value": 157,
@@ -6500,7 +6518,7 @@
       }
     },
     {
-      "time": 59.26499999999972,
+      "time": 60.914999999999715,
       "type": "room-loot",
       "date": "2026-10-12",
       "value": 158,
@@ -6510,7 +6528,7 @@
       }
     },
     {
-      "time": 59.64999999999972,
+      "time": 61.29999999999971,
       "type": "room-loot",
       "date": "2026-09-25",
       "value": 167,
@@ -6520,7 +6538,7 @@
       }
     },
     {
-      "time": 59.70499999999972,
+      "time": 61.35499999999971,
       "type": "room-enter",
       "data": {
         "column": 38,
@@ -6529,7 +6547,7 @@
       }
     },
     {
-      "time": 59.70499999999972,
+      "time": 61.35499999999971,
       "type": "room-loot",
       "date": "2026-09-26",
       "value": 169,
@@ -6539,7 +6557,7 @@
       }
     },
     {
-      "time": 60.36499999999972,
+      "time": 62.01499999999971,
       "type": "room-loot",
       "date": "2026-07-16",
       "value": 173,
@@ -6549,7 +6567,7 @@
       }
     },
     {
-      "time": 61.68499999999971,
+      "time": 63.3349999999997,
       "type": "room-loot",
       "date": "2026-12-25",
       "value": 175,
@@ -6559,7 +6577,7 @@
       }
     },
     {
-      "time": 62.34499999999971,
+      "time": 63.9949999999997,
       "type": "room-loot",
       "date": "2026-10-20",
       "value": 177,
@@ -6569,7 +6587,7 @@
       }
     },
     {
-      "time": 63.1699999999997,
+      "time": 64.8199999999998,
       "type": "room-loot",
       "date": "2026-07-15",
       "value": 187,
@@ -6579,7 +6597,7 @@
       }
     },
     {
-      "time": 63.9399999999997,
+      "time": 65.58999999999989,
       "type": "room-loot",
       "date": "2026-10-15",
       "value": 198,
@@ -6589,7 +6607,7 @@
       }
     },
     {
-      "time": 64.21499999999972,
+      "time": 65.86499999999992,
       "type": "room-loot",
       "date": "2026-11-03",
       "value": 198,
@@ -6599,7 +6617,7 @@
       }
     },
     {
-      "time": 64.70999999999978,
+      "time": 66.35999999999999,
       "type": "room-loot",
       "date": "2026-12-20",
       "value": 201,
@@ -6609,7 +6627,7 @@
       }
     },
     {
-      "time": 65.86499999999992,
+      "time": 67.51500000000013,
       "type": "room-loot",
       "date": "2026-07-26",
       "value": 204,
@@ -6619,7 +6637,7 @@
       }
     },
     {
-      "time": 66.58000000000001,
+      "time": 68.23000000000022,
       "type": "room-loot",
       "date": "2026-10-13",
       "value": 206,
@@ -6629,7 +6647,7 @@
       }
     },
     {
-      "time": 67.18500000000009,
+      "time": 68.83500000000029,
       "type": "room-loot",
       "date": "2026-07-28",
       "value": 211,
@@ -6639,7 +6657,7 @@
       }
     },
     {
-      "time": 67.40500000000011,
+      "time": 69.05500000000032,
       "type": "room-loot",
       "date": "2026-08-17",
       "value": 212,
@@ -6649,7 +6667,7 @@
       }
     },
     {
-      "time": 67.73500000000016,
+      "time": 69.38500000000036,
       "type": "room-loot",
       "date": "2026-09-20",
       "value": 212,
@@ -6659,7 +6677,7 @@
       }
     },
     {
-      "time": 68.0650000000002,
+      "time": 69.7150000000004,
       "type": "room-loot",
       "date": "2026-10-14",
       "value": 214,
@@ -6669,7 +6687,7 @@
       }
     },
     {
-      "time": 68.34000000000023,
+      "time": 69.99000000000044,
       "type": "room-loot",
       "date": "2026-09-21",
       "value": 217,
@@ -6679,7 +6697,7 @@
       }
     },
     {
-      "time": 68.72500000000028,
+      "time": 70.37500000000048,
       "type": "room-enter",
       "data": {
         "column": 36,
@@ -6688,7 +6706,7 @@
       }
     },
     {
-      "time": 68.72500000000028,
+      "time": 70.37500000000048,
       "type": "room-loot",
       "date": "2026-09-12",
       "value": 219,
@@ -6698,7 +6716,7 @@
       }
     },
     {
-      "time": 68.8900000000003,
+      "time": 70.5400000000005,
       "type": "room-loot",
       "date": "2026-08-22",
       "value": 220,
@@ -6708,7 +6726,7 @@
       }
     },
     {
-      "time": 69.11000000000033,
+      "time": 70.76000000000053,
       "type": "room-enter",
       "data": {
         "column": 37,
@@ -6717,7 +6735,7 @@
       }
     },
     {
-      "time": 69.27500000000035,
+      "time": 70.92500000000055,
       "type": "room-enter",
       "data": {
         "column": 40,
@@ -6726,7 +6744,7 @@
       }
     },
     {
-      "time": 69.33000000000035,
+      "time": 70.98000000000056,
       "type": "room-enter",
       "data": {
         "column": 41,
@@ -6735,7 +6753,7 @@
       }
     },
     {
-      "time": 69.38500000000036,
+      "time": 71.03500000000057,
       "type": "room-enter",
       "data": {
         "column": 42,
@@ -6744,7 +6762,7 @@
       }
     },
     {
-      "time": 69.44000000000037,
+      "time": 71.09000000000057,
       "type": "room-enter",
       "data": {
         "column": 43,
@@ -6753,7 +6771,7 @@
       }
     },
     {
-      "time": 69.49500000000037,
+      "time": 71.14500000000058,
       "type": "room-enter",
       "data": {
         "column": 44,
@@ -6762,7 +6780,7 @@
       }
     },
     {
-      "time": 69.55000000000038,
+      "time": 71.20000000000059,
       "type": "room-enter",
       "data": {
         "column": 45,
@@ -6771,7 +6789,7 @@
       }
     },
     {
-      "time": 69.60500000000039,
+      "time": 71.25500000000059,
       "type": "room-enter",
       "data": {
         "column": 46,
@@ -6780,7 +6798,7 @@
       }
     },
     {
-      "time": 69.6600000000004,
+      "time": 71.3100000000006,
       "type": "room-enter",
       "data": {
         "column": 47,
@@ -6789,7 +6807,7 @@
       }
     },
     {
-      "time": 69.7150000000004,
+      "time": 71.3650000000006,
       "type": "room-enter",
       "data": {
         "column": 48,
@@ -6798,7 +6816,7 @@
       }
     },
     {
-      "time": 69.77000000000041,
+      "time": 71.42000000000061,
       "type": "room-enter",
       "data": {
         "column": 49,
@@ -6807,7 +6825,7 @@
       }
     },
     {
-      "time": 69.93500000000043,
+      "time": 71.58500000000063,
       "type": "room-loot",
       "date": "2026-12-09",
       "value": 225,
@@ -6817,7 +6835,7 @@
       }
     },
     {
-      "time": 70.4850000000005,
+      "time": 72.1350000000007,
       "type": "room-loot",
       "date": "2026-10-16",
       "value": 227,
@@ -6827,7 +6845,7 @@
       }
     },
     {
-      "time": 70.59500000000051,
+      "time": 72.24500000000072,
       "type": "room-loot",
       "date": "2026-10-08",
       "value": 229,
@@ -6837,7 +6855,7 @@
       }
     },
     {
-      "time": 71.20000000000059,
+      "time": 72.85000000000079,
       "type": "room-loot",
       "date": "2026-11-22",
       "value": 229,
@@ -6847,7 +6865,7 @@
       }
     },
     {
-      "time": 72.24500000000072,
+      "time": 73.89500000000092,
       "type": "room-enter",
       "data": {
         "column": 28,
@@ -6856,7 +6874,7 @@
       }
     },
     {
-      "time": 72.52000000000075,
+      "time": 74.17000000000095,
       "type": "room-loot",
       "date": "2026-07-17",
       "value": 231,
@@ -6866,7 +6884,7 @@
       }
     },
     {
-      "time": 72.85000000000079,
+      "time": 74.500000000001,
       "type": "room-loot",
       "date": "2026-07-27",
       "value": 232,
@@ -6876,7 +6894,7 @@
       }
     },
     {
-      "time": 73.56500000000088,
+      "time": 75.21500000000108,
       "type": "room-loot",
       "date": "2026-10-18",
       "value": 243,
@@ -6886,7 +6904,7 @@
       }
     },
     {
-      "time": 73.95000000000093,
+      "time": 75.60000000000113,
       "type": "room-loot",
       "date": "2026-10-09",
       "value": 243,
@@ -6896,7 +6914,7 @@
       }
     },
     {
-      "time": 74.17000000000095,
+      "time": 75.82000000000116,
       "type": "room-loot",
       "date": "2026-09-19",
       "value": 244,
@@ -6906,7 +6924,7 @@
       }
     },
     {
-      "time": 74.61000000000101,
+      "time": 76.26000000000121,
       "type": "room-loot",
       "date": "2026-08-18",
       "value": 244,
@@ -6916,7 +6934,7 @@
       }
     },
     {
-      "time": 75.16000000000108,
+      "time": 76.81000000000128,
       "type": "room-loot",
       "date": "2026-10-21",
       "value": 248,
@@ -6926,7 +6944,7 @@
       }
     },
     {
-      "time": 75.60000000000113,
+      "time": 77.25000000000134,
       "type": "room-loot",
       "date": "2026-11-30",
       "value": 248,
@@ -6936,7 +6954,7 @@
       }
     },
     {
-      "time": 76.31500000000122,
+      "time": 77.96500000000142,
       "type": "room-loot",
       "date": "2026-10-02",
       "value": 254,
@@ -6946,7 +6964,7 @@
       }
     },
     {
-      "time": 76.48000000000124,
+      "time": 78.13000000000144,
       "type": "room-loot",
       "date": "2026-10-23",
       "value": 257,
@@ -6956,7 +6974,7 @@
       }
     },
     {
-      "time": 76.75500000000127,
+      "time": 78.40500000000148,
       "type": "room-loot",
       "date": "2026-09-24",
       "value": 259,
@@ -6966,7 +6984,7 @@
       }
     },
     {
-      "time": 77.14000000000132,
+      "time": 78.79000000000153,
       "type": "room-loot",
       "date": "2026-08-12",
       "value": 260,
@@ -6976,7 +6994,7 @@
       }
     },
     {
-      "time": 77.85500000000141,
+      "time": 79.50500000000162,
       "type": "room-loot",
       "date": "2026-10-24",
       "value": 262,
@@ -6986,7 +7004,7 @@
       }
     },
     {
-      "time": 78.24000000000146,
+      "time": 79.89000000000166,
       "type": "room-loot",
       "date": "2026-10-25",
       "value": 279,
@@ -6996,7 +7014,7 @@
       }
     },
     {
-      "time": 78.79000000000153,
+      "time": 80.44000000000173,
       "type": "room-loot",
       "date": "2026-12-22",
       "value": 292,
@@ -7006,7 +7024,7 @@
       }
     },
     {
-      "time": 79.61500000000163,
+      "time": 81.26500000000183,
       "type": "room-loot",
       "date": "2026-10-10",
       "value": 294,
@@ -7016,7 +7034,7 @@
       }
     },
     {
-      "time": 80.11000000000169,
+      "time": 81.7600000000019,
       "type": "room-loot",
       "date": "2026-11-26",
       "value": 300,
@@ -7026,7 +7044,7 @@
       }
     },
     {
-      "time": 80.55000000000175,
+      "time": 82.20000000000195,
       "type": "room-loot",
       "date": "2026-10-17",
       "value": 305,
@@ -7036,7 +7054,7 @@
       }
     },
     {
-      "time": 81.32000000000184,
+      "time": 82.97000000000205,
       "type": "room-loot",
       "date": "2026-08-16",
       "value": 305,
@@ -7046,7 +7064,7 @@
       }
     },
     {
-      "time": 82.09000000000194,
+      "time": 83.74000000000214,
       "type": "room-loot",
       "date": "2026-11-16",
       "value": 306,
@@ -7056,7 +7074,7 @@
       }
     },
     {
-      "time": 82.20000000000195,
+      "time": 83.85000000000215,
       "type": "room-loot",
       "date": "2026-11-10",
       "value": 306,
@@ -7066,7 +7084,7 @@
       }
     },
     {
-      "time": 82.47500000000198,
+      "time": 84.12500000000219,
       "type": "room-loot",
       "date": "2026-12-07",
       "value": 307,
@@ -7076,7 +7094,7 @@
       }
     },
     {
-      "time": 83.4650000000021,
+      "time": 85.11500000000231,
       "type": "room-loot",
       "date": "2026-08-19",
       "value": 307,
@@ -7086,7 +7104,7 @@
       }
     },
     {
-      "time": 84.1800000000022,
+      "time": 85.8300000000024,
       "type": "room-loot",
       "date": "2026-11-02",
       "value": 308,
@@ -7096,7 +7114,7 @@
       }
     },
     {
-      "time": 84.45500000000223,
+      "time": 86.10500000000243,
       "type": "room-loot",
       "date": "2026-10-22",
       "value": 309,
@@ -7106,7 +7124,7 @@
       }
     },
     {
-      "time": 84.95000000000229,
+      "time": 86.6000000000025,
       "type": "room-loot",
       "date": "2026-12-16",
       "value": 309,
@@ -7116,7 +7134,7 @@
       }
     },
     {
-      "time": 85.0050000000023,
+      "time": 86.6550000000025,
       "type": "room-loot",
       "date": "2026-12-15",
       "value": 309,
@@ -7126,7 +7144,7 @@
       }
     },
     {
-      "time": 85.61000000000237,
+      "time": 87.26000000000258,
       "type": "room-loot",
       "date": "2026-10-07",
       "value": 320,
@@ -7136,7 +7154,7 @@
       }
     },
     {
-      "time": 85.8300000000024,
+      "time": 87.4800000000026,
       "type": "room-loot",
       "date": "2026-10-11",
       "value": 321,
@@ -7146,7 +7164,7 @@
       }
     },
     {
-      "time": 86.32500000000246,
+      "time": 87.97500000000267,
       "type": "room-loot",
       "date": "2026-11-13",
       "value": 347,
@@ -7156,7 +7174,7 @@
       }
     },
     {
-      "time": 86.49000000000248,
+      "time": 88.14000000000269,
       "type": "room-loot",
       "date": "2026-11-18",
       "value": 349,
@@ -7166,7 +7184,7 @@
       }
     },
     {
-      "time": 86.71000000000251,
+      "time": 88.36000000000271,
       "type": "room-loot",
       "date": "2026-11-14",
       "value": 356,
@@ -7176,7 +7194,7 @@
       }
     },
     {
-      "time": 87.20500000000257,
+      "time": 88.85500000000278,
       "type": "room-loot",
       "date": "2026-10-06",
       "value": 369,
@@ -7186,7 +7204,7 @@
       }
     },
     {
-      "time": 87.86500000000265,
+      "time": 89.51500000000286,
       "type": "room-loot",
       "date": "2026-08-15",
       "value": 387,
@@ -7196,7 +7214,7 @@
       }
     },
     {
-      "time": 88.69000000000275,
+      "time": 90.34000000000296,
       "type": "room-loot",
       "date": "2026-11-04",
       "value": 408,
@@ -7206,7 +7224,7 @@
       }
     },
     {
-      "time": 88.85500000000278,
+      "time": 90.50500000000298,
       "type": "room-loot",
       "date": "2026-10-30",
       "value": 416,
@@ -7216,7 +7234,7 @@
       }
     },
     {
-      "time": 89.40500000000284,
+      "time": 91.05500000000305,
       "type": "room-loot",
       "date": "2026-12-23",
       "value": 420,
@@ -7226,7 +7244,7 @@
       }
     },
     {
-      "time": 89.79000000000289,
+      "time": 91.4400000000031,
       "type": "room-loot",
       "date": "2026-11-28",
       "value": 428,
@@ -7236,7 +7254,7 @@
       }
     },
     {
-      "time": 90.17500000000294,
+      "time": 91.82500000000314,
       "type": "room-loot",
       "date": "2026-11-15",
       "value": 437,
@@ -7246,7 +7264,7 @@
       }
     },
     {
-      "time": 90.56000000000299,
+      "time": 92.21000000000319,
       "type": "room-loot",
       "date": "2026-12-04",
       "value": 438,
@@ -7256,7 +7274,7 @@
       }
     },
     {
-      "time": 90.725000000003,
+      "time": 92.37500000000321,
       "type": "room-loot",
       "date": "2026-11-21",
       "value": 460,
@@ -7266,7 +7284,7 @@
       }
     },
     {
-      "time": 90.89000000000303,
+      "time": 92.54000000000323,
       "type": "room-loot",
       "date": "2026-10-31",
       "value": 460,
@@ -7276,7 +7294,7 @@
       }
     },
     {
-      "time": 91.05500000000305,
+      "time": 92.70500000000325,
       "type": "room-loot",
       "date": "2026-10-28",
       "value": 473,
@@ -7286,7 +7304,7 @@
       }
     },
     {
-      "time": 91.66000000000312,
+      "time": 93.31000000000333,
       "type": "room-loot",
       "date": "2026-08-20",
       "value": 478,
@@ -7296,7 +7314,7 @@
       }
     },
     {
-      "time": 91.71500000000313,
+      "time": 93.36500000000333,
       "type": "room-loot",
       "date": "2026-08-13",
       "value": 480,
@@ -7306,7 +7324,7 @@
       }
     },
     {
-      "time": 92.70500000000325,
+      "time": 94.35500000000346,
       "type": "room-loot",
       "date": "2026-11-23",
       "value": 485,
@@ -7316,7 +7334,7 @@
       }
     },
     {
-      "time": 93.0900000000033,
+      "time": 94.7400000000035,
       "type": "room-loot",
       "date": "2026-10-29",
       "value": 508,
@@ -7326,7 +7344,7 @@
       }
     },
     {
-      "time": 93.42000000000334,
+      "time": 95.07000000000355,
       "type": "room-loot",
       "date": "2026-11-24",
       "value": 515,
@@ -7336,7 +7354,7 @@
       }
     },
     {
-      "time": 93.47500000000335,
+      "time": 95.12500000000355,
       "type": "room-loot",
       "date": "2026-12-01",
       "value": 523,
@@ -7346,7 +7364,7 @@
       }
     },
     {
-      "time": 93.58500000000336,
+      "time": 95.23500000000357,
       "type": "room-loot",
       "date": "2026-11-17",
       "value": 523,
@@ -7356,7 +7374,7 @@
       }
     },
     {
-      "time": 93.8600000000034,
+      "time": 95.5100000000036,
       "type": "room-loot",
       "date": "2026-12-06",
       "value": 529,
@@ -7366,7 +7384,7 @@
       }
     },
     {
-      "time": 94.41000000000346,
+      "time": 96.06000000000367,
       "type": "room-loot",
       "date": "2026-11-06",
       "value": 538,
@@ -7376,7 +7394,7 @@
       }
     },
     {
-      "time": 94.7400000000035,
+      "time": 96.39000000000371,
       "type": "room-loot",
       "date": "2026-11-08",
       "value": 542,
@@ -7386,7 +7404,7 @@
       }
     },
     {
-      "time": 95.01500000000354,
+      "time": 96.66500000000374,
       "type": "room-loot",
       "date": "2026-11-19",
       "value": 558,
@@ -7396,7 +7414,7 @@
       }
     },
     {
-      "time": 95.12500000000355,
+      "time": 96.77500000000376,
       "type": "room-loot",
       "date": "2026-11-05",
       "value": 579,
@@ -7406,7 +7424,7 @@
       }
     },
     {
-      "time": 95.34500000000358,
+      "time": 96.99500000000378,
       "type": "room-loot",
       "date": "2026-11-25",
       "value": 581,
@@ -7416,7 +7434,7 @@
       }
     },
     {
-      "time": 95.56500000000361,
+      "time": 97.21500000000381,
       "type": "room-loot",
       "date": "2026-11-09",
       "value": 586,
@@ -7426,7 +7444,7 @@
       }
     },
     {
-      "time": 95.84000000000364,
+      "time": 97.49000000000385,
       "type": "room-loot",
       "date": "2026-11-20",
       "value": 600,
@@ -7436,7 +7454,7 @@
       }
     },
     {
-      "time": 95.95000000000366,
+      "time": 97.60000000000386,
       "type": "room-loot",
       "date": "2026-11-12",
       "value": 618,
@@ -7446,7 +7464,7 @@
       }
     },
     {
-      "time": 96.22500000000369,
+      "time": 97.8750000000039,
       "type": "room-loot",
       "date": "2026-12-05",
       "value": 622,
@@ -7456,7 +7474,7 @@
       }
     },
     {
-      "time": 96.44500000000372,
+      "time": 98.09500000000392,
       "type": "room-loot",
       "date": "2026-11-07",
       "value": 648,
@@ -7466,7 +7484,7 @@
       }
     },
     {
-      "time": 96.83000000000376,
+      "time": 98.48000000000397,
       "type": "room-loot",
       "date": "2026-12-02",
       "value": 759,
@@ -7476,7 +7494,7 @@
       }
     },
     {
-      "time": 96.99500000000378,
+      "time": 98.64500000000399,
       "type": "room-loot",
       "date": "2026-12-11",
       "value": 793,
@@ -7486,7 +7504,7 @@
       }
     },
     {
-      "time": 97.32500000000383,
+      "time": 98.97500000000403,
       "type": "room-loot",
       "date": "2026-12-13",
       "value": 793,
@@ -7496,7 +7514,7 @@
       }
     },
     {
-      "time": 97.38000000000383,
+      "time": 99.03000000000404,
       "type": "room-loot",
       "date": "2026-12-14",
       "value": 810,
@@ -7506,7 +7524,7 @@
       }
     },
     {
-      "time": 97.76500000000388,
+      "time": 99.41500000000408,
       "type": "room-loot",
       "date": "2026-11-11",
       "value": 829,
@@ -7516,7 +7534,7 @@
       }
     },
     {
-      "time": 98.15000000000393,
+      "time": 99.80000000000413,
       "type": "room-loot",
       "date": "2026-12-12",
       "value": 865,
@@ -7526,7 +7544,7 @@
       }
     },
     {
-      "time": 98.31500000000395,
+      "time": 99.96500000000415,
       "type": "room-loot",
       "date": "2026-12-03",
       "value": 876,
@@ -7536,18 +7554,18 @@
       }
     },
     {
-      "time": 99.11500000000395,
+      "time": 100.76500000000415,
       "type": "encounter-start",
       "date": "2026-12-03",
       "value": 876,
       "data": {
         "column": 48,
         "row": 4,
-        "collectedRooms": 209
+        "collectedRooms": 210
       }
     },
     {
-      "time": 99.91500000000394,
+      "time": 101.56500000000415,
       "type": "guardian-hit",
       "date": "2026-12-03",
       "value": 219,
@@ -7559,7 +7577,7 @@
       }
     },
     {
-      "time": 100.51500000000394,
+      "time": 102.16500000000414,
       "type": "guardian-hit",
       "date": "2026-12-03",
       "value": 219,
@@ -7571,7 +7589,7 @@
       }
     },
     {
-      "time": 101.11500000000393,
+      "time": 102.76500000000414,
       "type": "guardian-hit",
       "date": "2026-12-03",
       "value": 219,
@@ -7583,7 +7601,7 @@
       }
     },
     {
-      "time": 101.71500000000393,
+      "time": 103.36500000000413,
       "type": "guardian-hit",
       "date": "2026-12-03",
       "value": 219,
@@ -7595,7 +7613,7 @@
       }
     },
     {
-      "time": 102.31500000000392,
+      "time": 103.96500000000412,
       "type": "encounter-defeated",
       "date": "2026-12-03",
       "value": 876
