@@ -4,8 +4,8 @@
   "duration": 14.129999999999999,
   "metrics": {
     "swaps": 5,
-    "matchedDates": 184,
-    "contributions": 34291,
+    "matchedDates": 185,
+    "contributions": 34423,
     "cascades": 3,
     "reserve": 0
   },
@@ -812,13 +812,26 @@
       "time": 1.6,
       "type": "gem-match",
       "date": "2026-12-30",
-      "value": 94,
+      "value": 162,
       "data": {
         "depth": 0,
         "column": 52,
         "row": 3,
         "originalColumn": 52,
         "originalRow": 3
+      }
+    },
+    {
+      "time": 1.6,
+      "type": "gem-match",
+      "date": "2026-12-31",
+      "value": 64,
+      "data": {
+        "depth": 0,
+        "column": 52,
+        "row": 4,
+        "originalColumn": 52,
+        "originalRow": 4
       }
     },
     {
@@ -3142,7 +3155,7 @@
     {
       "time": 12.629999999999999,
       "type": "no-moves",
-      "value": 34291
+      "value": 34423
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "username": "N0zoM1z0",
   "id": "ants",
-  "duration": 163.38168763102738,
+  "duration": 165.31123689727474,
   "metrics": {
     "workers": 3,
-    "trips": 212,
-    "resources": 41468
+    "trips": 213,
+    "resources": 41600
   },
   "checkpoints": [
     1.9999999999999998,
@@ -1220,313 +1220,322 @@
       }
     },
     {
-      "time": 49.21565513626832,
+      "time": 49.62496331236894,
       "type": "harvest",
-      "date": "2026-07-19",
-      "value": 69,
+      "date": "2026-12-31",
+      "value": 64,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 49.44175576519913,
+      "time": 49.82496331236894,
       "type": "harvest",
-      "date": "2026-08-01",
+      "date": "2026-07-19",
       "value": 69,
       "data": {
         "ant": 2
       }
     },
     {
-      "time": 50.20644654088048,
-      "type": "deposit",
-      "date": "2026-07-19",
-      "value": 69,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 50.32734800838571,
-      "type": "deposit",
+      "time": 50.024963312368946,
+      "type": "harvest",
       "date": "2026-08-01",
       "value": 69,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 50.411682389937056,
-      "type": "harvest",
-      "date": "2026-12-26",
-      "value": 70,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 51.033548218029324,
-      "type": "harvest",
-      "date": "2026-07-14",
-      "value": 71,
+      "time": 50.815754716981104,
+      "type": "deposit",
+      "date": "2026-07-19",
+      "value": 69,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 50.910555555555526,
+      "type": "deposit",
+      "date": "2026-08-01",
+      "value": 69,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 51.025062893081724,
+      "type": "deposit",
+      "date": "2026-12-31",
+      "value": 64,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 51.56304507337523,
+      "time": 52.2614727463312,
+      "type": "harvest",
+      "date": "2026-12-26",
+      "value": 70,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 52.461472746331204,
+      "type": "harvest",
+      "date": "2026-07-14",
+      "value": 71,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 52.66147274633121,
       "type": "harvest",
       "date": "2026-12-10",
       "value": 72,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 51.748092243186534,
-      "type": "deposit",
-      "date": "2026-12-26",
-      "value": 70,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 51.96064989517817,
+      "time": 53.38857442348005,
       "type": "deposit",
       "date": "2026-07-14",
       "value": 71,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 53.59788259958068,
+      "type": "deposit",
+      "date": "2026-12-26",
+      "value": 70,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 52.53332809224314,
+      "time": 53.997169811320724,
+      "type": "deposit",
+      "date": "2026-12-10",
+      "value": 72,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 54.383118448637276,
       "type": "harvest",
       "date": "2026-07-24",
       "value": 77,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 52.898742138364746,
-      "type": "deposit",
-      "date": "2026-12-10",
-      "value": 72,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 52.93766771488467,
+      "time": 54.58311844863728,
       "type": "harvest",
       "date": "2026-08-24",
       "value": 77,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 53.41856394129974,
-      "type": "deposit",
-      "date": "2026-07-24",
-      "value": 77,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 53.705445492662435,
+      "time": 54.80387316561841,
       "type": "harvest",
       "date": "2026-07-31",
       "value": 78,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 54.014685534591166,
+      "time": 55.268354297693875,
       "type": "deposit",
-      "date": "2026-08-24",
+      "date": "2026-07-24",
       "value": 77,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 54.416692872117345,
+      "time": 55.66013626834378,
+      "type": "deposit",
+      "date": "2026-08-24",
+      "value": 77,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 55.7105765199161,
+      "type": "deposit",
+      "date": "2026-07-31",
+      "value": 78,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 56.26648322851148,
       "type": "harvest",
       "date": "2026-08-23",
       "value": 80,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 54.612148846960125,
-      "type": "deposit",
-      "date": "2026-07-31",
-      "value": 78,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 54.88614779874211,
+      "time": 56.53159853249472,
       "type": "harvest",
       "date": "2026-08-29",
       "value": 80,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 55.514821802934954,
-      "type": "deposit",
-      "date": "2026-08-23",
-      "value": 80,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 55.54623165618444,
+      "time": 56.73159853249472,
       "type": "harvest",
       "date": "2026-08-10",
       "value": 83,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 55.85761006289305,
+      "time": 57.36461215932909,
       "type": "deposit",
-      "date": "2026-08-29",
+      "date": "2026-08-23",
       "value": 80,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 56.384502096436,
+      "time": 57.50306079664566,
+      "type": "deposit",
+      "date": "2026-08-29",
+      "value": 80,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 57.76568134171904,
+      "type": "deposit",
+      "date": "2026-08-10",
+      "value": 83,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 58.23429245283014,
       "type": "harvest",
       "date": "2026-07-20",
       "value": 84,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 56.580314465408755,
-      "type": "deposit",
-      "date": "2026-08-10",
-      "value": 83,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 56.72800314465405,
+      "time": 58.43429245283014,
       "type": "harvest",
       "date": "2026-08-05",
       "value": 86,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 57.35418238993705,
-      "type": "deposit",
-      "date": "2026-07-20",
-      "value": 84,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 57.621378406708544,
+      "time": 58.80674528301883,
       "type": "harvest",
       "date": "2026-09-06",
       "value": 86,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 57.698396226415056,
+      "time": 59.20397274633119,
       "type": "deposit",
-      "date": "2026-08-05",
-      "value": 86,
+      "date": "2026-07-20",
+      "value": 84,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 58.245686582809164,
+      "time": 59.404685534591145,
+      "type": "deposit",
+      "date": "2026-08-05",
+      "value": 86,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 59.94780922431862,
+      "type": "deposit",
+      "date": "2026-09-06",
+      "value": 86,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 60.0954769392033,
       "type": "harvest",
       "date": "2026-08-04",
       "value": 90,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 58.762442348008335,
-      "type": "deposit",
-      "date": "2026-09-06",
-      "value": 86,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 58.8253301886792,
+      "time": 60.53161949685529,
       "type": "harvest",
       "date": "2026-10-04",
       "value": 93,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 59.23719077568128,
-      "type": "deposit",
-      "date": "2026-08-04",
-      "value": 90,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 59.7612840670859,
+      "time": 60.946650943396186,
       "type": "harvest",
       "date": "2026-09-08",
       "value": 94,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 60.05226415094335,
+      "time": 61.086981132075415,
       "type": "deposit",
-      "date": "2026-10-04",
-      "value": 93,
+      "date": "2026-08-04",
+      "value": 90,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 60.55840146750518,
-      "type": "harvest",
-      "date": "2026-12-30",
-      "value": 94,
+      "time": 61.75855345911944,
+      "type": "deposit",
+      "date": "2026-10-04",
+      "value": 93,
       "data": {
-        "ant": 0
+        "ant": 2
       }
     },
     {
-      "time": 60.81638888888884,
+      "time": 61.8511058700209,
       "type": "harvest",
       "date": "2026-07-25",
       "value": 98,
@@ -1535,16 +1544,25 @@
       }
     },
     {
-      "time": 60.86012578616347,
+      "time": 62.045492662473755,
       "type": "deposit",
       "date": "2026-09-08",
       "value": 94,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 62.6296593291404,
+      "type": "harvest",
+      "date": "2026-08-21",
+      "value": 99,
       "data": {
         "ant": 2
       }
     },
     {
-      "time": 61.680513626834326,
+      "time": 62.71523060796639,
       "type": "deposit",
       "date": "2026-07-25",
       "value": 98,
@@ -1553,8 +1571,17 @@
       }
     },
     {
-      "time": 61.731231656184434,
+      "time": 63.065445492662434,
       "type": "harvest",
+      "date": "2026-09-07",
+      "value": 101,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 63.600765199161366,
+      "type": "deposit",
       "date": "2026-08-21",
       "value": 99,
       "data": {
@@ -1562,2271 +1589,2262 @@
       }
     },
     {
-      "time": 61.97961215932908,
+      "time": 63.69296121593285,
+      "type": "harvest",
+      "date": "2026-09-09",
+      "value": 103,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 64.18539832285111,
+      "type": "deposit",
+      "date": "2026-09-07",
+      "value": 101,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 64.7706918238993,
+      "type": "deposit",
+      "date": "2026-09-09",
+      "value": 103,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 64.77099056603767,
+      "type": "harvest",
+      "date": "2026-10-26",
+      "value": 105,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 65.24864255765196,
+      "type": "harvest",
+      "date": "2026-09-29",
+      "value": 111,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 65.6199737945492,
+      "type": "harvest",
+      "date": "2026-08-06",
+      "value": 113,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 66.04121593291397,
+      "type": "deposit",
+      "date": "2026-10-26",
+      "value": 105,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 66.4118867924528,
+      "type": "deposit",
+      "date": "2026-09-29",
+      "value": 111,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 66.56925576519909,
+      "type": "deposit",
+      "date": "2026-08-06",
+      "value": 113,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 66.95418763102718,
+      "type": "harvest",
+      "date": "2026-08-11",
+      "value": 113,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 67.43219601677147,
+      "type": "harvest",
+      "date": "2026-09-15",
+      "value": 113,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 67.93268867924522,
+      "type": "harvest",
+      "date": "2026-12-28",
+      "value": 113,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 67.96715932914039,
+      "type": "deposit",
+      "date": "2026-08-11",
+      "value": 113,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 68.55250524109013,
+      "type": "deposit",
+      "date": "2026-09-15",
+      "value": 113,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 69.1799633123689,
+      "type": "harvest",
+      "date": "2026-11-01",
+      "value": 114,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 69.39612159329134,
+      "type": "deposit",
+      "date": "2026-12-28",
+      "value": 113,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 69.57210167714884,
+      "type": "harvest",
+      "date": "2026-08-30",
+      "value": 115,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 70.4927672955974,
+      "type": "deposit",
+      "date": "2026-11-01",
+      "value": 114,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 70.65328616352195,
+      "type": "harvest",
+      "date": "2026-12-17",
+      "value": 116,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 70.69169811320754,
+      "type": "deposit",
+      "date": "2026-08-30",
+      "value": 115,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 71.53418763102718,
+      "type": "harvest",
+      "date": "2026-09-14",
+      "value": 119,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 71.73418763102718,
+      "type": "harvest",
+      "date": "2026-08-26",
+      "value": 120,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 72.01045073375256,
+      "type": "deposit",
+      "date": "2026-12-17",
+      "value": 116,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 72.67560796645695,
+      "type": "deposit",
+      "date": "2026-09-14",
+      "value": 119,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 72.76898322851146,
+      "type": "deposit",
+      "date": "2026-08-26",
+      "value": 120,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 72.85937631027248,
+      "type": "harvest",
+      "date": "2026-07-29",
+      "value": 121,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 73.80830188679239,
+      "type": "deposit",
+      "date": "2026-07-29",
+      "value": 121,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 73.97428197064983,
+      "type": "harvest",
+      "date": "2026-11-29",
+      "value": 124,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 74.17428197064983,
+      "type": "harvest",
+      "date": "2026-10-27",
+      "value": 129,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 74.6361163522012,
+      "type": "harvest",
+      "date": "2026-07-30",
+      "value": 132,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 75.3729559748427,
+      "type": "deposit",
+      "date": "2026-11-29",
+      "value": 124,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 75.42339622641502,
+      "type": "deposit",
+      "date": "2026-10-27",
+      "value": 129,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 75.56393081761,
+      "type": "deposit",
+      "date": "2026-07-30",
+      "value": 132,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 76.71492138364773,
+      "type": "harvest",
+      "date": "2026-12-21",
+      "value": 132,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 76.91492138364774,
+      "type": "harvest",
+      "date": "2026-08-14",
+      "value": 134,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 77.11492138364774,
+      "type": "harvest",
+      "date": "2026-09-01",
+      "value": 134,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 77.86455974842761,
+      "type": "deposit",
+      "date": "2026-08-14",
+      "value": 134,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 78.15688679245277,
+      "type": "deposit",
+      "date": "2026-12-21",
+      "value": 132,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 78.19229559748422,
+      "type": "deposit",
+      "date": "2026-09-01",
+      "value": 134,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 79.07057127882594,
+      "type": "harvest",
+      "date": "2026-08-27",
+      "value": 135,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 79.27057127882594,
+      "type": "harvest",
+      "date": "2026-09-11",
+      "value": 136,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 79.47057127882594,
+      "type": "harvest",
+      "date": "2026-10-19",
+      "value": 136,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 80.0842557651991,
+      "type": "deposit",
+      "date": "2026-08-27",
+      "value": 135,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 80.30607966457018,
+      "type": "deposit",
+      "date": "2026-09-11",
+      "value": 136,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 80.71932914046116,
+      "type": "deposit",
+      "date": "2026-10-19",
+      "value": 136,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 81.25590670859533,
+      "type": "harvest",
+      "date": "2026-11-27",
+      "value": 144,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 81.45590670859534,
+      "type": "harvest",
+      "date": "2026-08-09",
+      "value": 145,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 81.8251519916142,
+      "type": "harvest",
+      "date": "2026-10-05",
+      "value": 146,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 82.51110062893076,
+      "type": "deposit",
+      "date": "2026-08-09",
+      "value": 145,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 82.52755765199156,
+      "type": "deposit",
+      "date": "2026-11-27",
+      "value": 144,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 83.03097484276725,
+      "type": "deposit",
+      "date": "2026-10-05",
+      "value": 146,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 83.4612840670859,
+      "type": "harvest",
+      "date": "2026-08-02",
+      "value": 147,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 83.6612840670859,
+      "type": "harvest",
+      "date": "2026-09-10",
+      "value": 149,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 84.00977463312366,
+      "type": "harvest",
+      "date": "2026-10-03",
+      "value": 150,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 84.49501048218023,
+      "type": "deposit",
+      "date": "2026-08-02",
+      "value": 147,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 84.71790356394125,
+      "type": "deposit",
+      "date": "2026-09-10",
+      "value": 149,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 85.08857442348005,
+      "type": "deposit",
+      "date": "2026-10-03",
+      "value": 150,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 85.49420859538779,
+      "type": "harvest",
+      "date": "2026-09-16",
+      "value": 154,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 85.995822851153,
+      "type": "harvest",
+      "date": "2026-12-08",
+      "value": 154,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 86.36720649895176,
+      "type": "harvest",
+      "date": "2026-12-24",
+      "value": 156,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 86.59340670859534,
+      "type": "deposit",
+      "date": "2026-09-16",
+      "value": 154,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 87.37374213836473,
+      "type": "deposit",
+      "date": "2026-12-08",
+      "value": 154,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 87.6351834381551,
+      "type": "harvest",
+      "date": "2026-09-22",
+      "value": 157,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 87.74583857442346,
+      "type": "deposit",
+      "date": "2026-12-24",
+      "value": 156,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 88.50103249475887,
+      "type": "harvest",
+      "date": "2026-10-12",
+      "value": 158,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 88.77696016771485,
+      "type": "deposit",
+      "date": "2026-09-22",
+      "value": 157,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 89.06704926624737,
+      "type": "harvest",
+      "date": "2026-12-30",
+      "value": 162,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 89.72832285115301,
+      "type": "deposit",
+      "date": "2026-10-12",
+      "value": 158,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 89.75540356394127,
+      "type": "harvest",
+      "date": "2026-09-25",
+      "value": 167,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 90.48825995807127,
       "type": "deposit",
       "date": "2026-12-30",
-      "value": 94,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 62.7023375262054,
-      "type": "deposit",
-      "date": "2026-08-21",
-      "value": 99,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 62.99956498951776,
-      "type": "harvest",
-      "date": "2026-09-07",
-      "value": 101,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 63.19956498951776,
-      "type": "harvest",
-      "date": "2026-09-09",
-      "value": 103,
+      "value": 162,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 63.87256289308171,
-      "type": "harvest",
-      "date": "2026-10-26",
-      "value": 105,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 64.11951781970643,
-      "type": "deposit",
-      "date": "2026-09-07",
-      "value": 101,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 64.27729559748421,
-      "type": "deposit",
-      "date": "2026-09-09",
-      "value": 103,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 65.14278825995801,
-      "type": "deposit",
-      "date": "2026-10-26",
-      "value": 105,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 65.18276205450728,
-      "type": "harvest",
-      "date": "2026-09-29",
-      "value": 111,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 65.38276205450728,
-      "type": "harvest",
-      "date": "2026-08-06",
-      "value": 113,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 66.05575995807122,
-      "type": "harvest",
-      "date": "2026-08-11",
-      "value": 113,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 66.33204402515717,
-      "type": "deposit",
-      "date": "2026-08-06",
-      "value": 113,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 66.34600628930812,
-      "type": "deposit",
-      "date": "2026-09-29",
-      "value": 111,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 67.06873165618443,
-      "type": "deposit",
-      "date": "2026-08-11",
-      "value": 113,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 67.36631551362679,
-      "type": "harvest",
-      "date": "2026-09-15",
-      "value": 113,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 67.6954769392033,
-      "type": "harvest",
-      "date": "2026-12-28",
-      "value": 113,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 68.28153563941294,
-      "type": "harvest",
-      "date": "2026-11-01",
-      "value": 114,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 68.48662473794545,
-      "type": "deposit",
-      "date": "2026-09-15",
-      "value": 113,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 69.15890985324943,
-      "type": "deposit",
-      "date": "2026-12-28",
-      "value": 113,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 69.50622117400415,
-      "type": "harvest",
-      "date": "2026-08-30",
-      "value": 115,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 69.59433962264144,
-      "type": "deposit",
-      "date": "2026-11-01",
-      "value": 114,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 70.41607442348004,
-      "type": "harvest",
-      "date": "2026-12-17",
-      "value": 116,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 70.62581761006285,
-      "type": "deposit",
-      "date": "2026-08-30",
-      "value": 115,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 70.63575995807122,
-      "type": "harvest",
-      "date": "2026-09-14",
-      "value": 119,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 71.56061320754714,
-      "type": "harvest",
-      "date": "2026-08-26",
-      "value": 120,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 71.77323899371065,
-      "type": "deposit",
-      "date": "2026-12-17",
-      "value": 116,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 71.77718029350099,
-      "type": "deposit",
-      "date": "2026-09-14",
-      "value": 119,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 72.59540880503141,
-      "type": "deposit",
-      "date": "2026-08-26",
-      "value": 120,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 72.62216457023057,
-      "type": "harvest",
-      "date": "2026-07-29",
-      "value": 121,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 73.07585429769387,
-      "type": "harvest",
-      "date": "2026-11-29",
-      "value": 124,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 73.57109014675048,
-      "type": "deposit",
-      "date": "2026-07-29",
-      "value": 121,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 73.74452306079661,
-      "type": "harvest",
-      "date": "2026-10-27",
-      "value": 129,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 74.39890461215928,
-      "type": "harvest",
-      "date": "2026-07-30",
-      "value": 132,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 74.47452830188674,
-      "type": "deposit",
-      "date": "2026-11-29",
-      "value": 124,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 74.9936373165618,
-      "type": "deposit",
-      "date": "2026-10-27",
-      "value": 129,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 75.32671907756809,
-      "type": "deposit",
-      "date": "2026-07-30",
-      "value": 132,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 75.81649371069177,
-      "type": "harvest",
-      "date": "2026-12-21",
-      "value": 132,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 76.01649371069178,
-      "type": "harvest",
-      "date": "2026-08-14",
-      "value": 134,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 76.30409329140457,
-      "type": "harvest",
-      "date": "2026-09-01",
-      "value": 134,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 76.96613207547165,
-      "type": "deposit",
-      "date": "2026-08-14",
-      "value": 134,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 77.2584591194968,
-      "type": "deposit",
-      "date": "2026-12-21",
-      "value": 132,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 77.38146750524105,
-      "type": "deposit",
-      "date": "2026-09-01",
-      "value": 134,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 78.17214360586998,
-      "type": "harvest",
-      "date": "2026-08-27",
-      "value": 135,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 78.37214360586998,
-      "type": "harvest",
-      "date": "2026-09-11",
-      "value": 136,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 78.57214360586998,
-      "type": "harvest",
-      "date": "2026-10-19",
-      "value": 136,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 79.18582809224314,
-      "type": "deposit",
-      "date": "2026-08-27",
-      "value": 135,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 79.40765199161422,
-      "type": "deposit",
-      "date": "2026-09-11",
-      "value": 136,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 79.8209014675052,
-      "type": "deposit",
-      "date": "2026-10-19",
-      "value": 136,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 80.35747903563937,
-      "type": "harvest",
-      "date": "2026-11-27",
-      "value": 144,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 80.55747903563937,
-      "type": "harvest",
-      "date": "2026-08-09",
-      "value": 145,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 80.92672431865824,
-      "type": "harvest",
-      "date": "2026-10-05",
-      "value": 146,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 81.6126729559748,
-      "type": "deposit",
-      "date": "2026-08-09",
-      "value": 145,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 81.6291299790356,
-      "type": "deposit",
-      "date": "2026-11-27",
-      "value": 144,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 82.13254716981129,
-      "type": "deposit",
-      "date": "2026-10-05",
-      "value": 146,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 82.56285639412994,
-      "type": "harvest",
-      "date": "2026-08-02",
-      "value": 147,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 82.76285639412994,
-      "type": "harvest",
-      "date": "2026-09-10",
-      "value": 149,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 83.1113469601677,
-      "type": "harvest",
-      "date": "2026-10-03",
-      "value": 150,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 83.59658280922427,
-      "type": "deposit",
-      "date": "2026-08-02",
-      "value": 147,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 83.81947589098529,
-      "type": "deposit",
-      "date": "2026-09-10",
-      "value": 149,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 84.1901467505241,
-      "type": "deposit",
-      "date": "2026-10-03",
-      "value": 150,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 84.59578092243183,
-      "type": "harvest",
-      "date": "2026-09-16",
-      "value": 154,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 85.09739517819703,
-      "type": "harvest",
-      "date": "2026-12-08",
-      "value": 154,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 85.4687788259958,
-      "type": "harvest",
-      "date": "2026-12-24",
-      "value": 156,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 85.69497903563938,
-      "type": "deposit",
-      "date": "2026-09-16",
-      "value": 154,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 86.47531446540877,
-      "type": "deposit",
-      "date": "2026-12-08",
-      "value": 154,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 86.73675576519913,
-      "type": "harvest",
-      "date": "2026-09-22",
-      "value": 157,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 86.8474109014675,
-      "type": "deposit",
-      "date": "2026-12-24",
-      "value": 156,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 87.60260482180291,
-      "type": "harvest",
-      "date": "2026-10-12",
-      "value": 158,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 87.82585429769392,
-      "type": "harvest",
-      "date": "2026-09-25",
-      "value": 167,
-      "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 87.87853249475889,
-      "type": "deposit",
-      "date": "2026-09-22",
-      "value": 157,
-      "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 88.82989517819705,
-      "type": "deposit",
-      "date": "2026-10-12",
-      "value": 158,
-      "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 88.8358647798742,
+      "time": 90.68565513626832,
       "type": "harvest",
       "date": "2026-09-26",
       "value": 169,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 88.90429769392034,
+      "time": 90.83384696016769,
       "type": "deposit",
       "date": "2026-09-25",
       "value": 167,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 89.61477463312367,
+      "time": 91.27313941299789,
       "type": "harvest",
       "date": "2026-07-16",
       "value": 173,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 89.89319706498951,
+      "time": 91.74298742138363,
       "type": "deposit",
       "date": "2026-09-26",
       "value": 169,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 90.16181865828094,
+      "time": 92.09136792452829,
       "type": "harvest",
       "date": "2026-12-25",
       "value": 175,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 90.49965408805029,
+      "time": 92.15801886792451,
       "type": "deposit",
       "date": "2026-07-16",
       "value": 173,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 91.02084381551362,
+      "time": 92.87063417190774,
       "type": "harvest",
       "date": "2026-10-20",
       "value": 177,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 91.30564465408803,
-      "type": "harvest",
-      "date": "2026-07-15",
-      "value": 187,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 91.51933962264152,
+      "time": 93.07063417190774,
+      "type": "harvest",
+      "date": "2026-07-15",
+      "value": 187,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 93.44888888888887,
       "type": "deposit",
       "date": "2026-12-25",
       "value": 175,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 92.21163522012576,
+      "time": 93.97662473794547,
       "type": "deposit",
       "date": "2026-07-15",
       "value": 187,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 92.24849056603772,
+      "time": 94.09828092243184,
       "type": "deposit",
       "date": "2026-10-20",
       "value": 177,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 92.86166142557654,
+      "time": 94.79121069182389,
       "type": "harvest",
       "date": "2026-12-29",
       "value": 197,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 93.31244758909851,
-      "type": "harvest",
-      "date": "2026-10-15",
-      "value": 198,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 93.51244758909851,
+      "time": 95.16223794549263,
       "type": "harvest",
-      "date": "2026-11-03",
+      "date": "2026-10-15",
       "value": 198,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 94.30398322851156,
+      "time": 95.36223794549264,
+      "type": "harvest",
+      "date": "2026-11-03",
+      "value": 198,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 96.2335324947589,
       "type": "deposit",
       "date": "2026-12-29",
       "value": 197,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 94.4764046121593,
+      "time": 96.32619496855342,
       "type": "deposit",
       "date": "2026-10-15",
       "value": 198,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 94.7830293501048,
+      "time": 96.63281970649892,
       "type": "deposit",
       "date": "2026-11-03",
       "value": 198,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 95.6670597484277,
+      "time": 97.59660901467505,
       "type": "harvest",
       "date": "2026-12-20",
       "value": 201,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 95.8670597484277,
-      "type": "harvest",
-      "date": "2026-07-26",
-      "value": 204,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 96.06705974842771,
+      "time": 97.79660901467506,
       "type": "harvest",
-      "date": "2026-10-13",
-      "value": 206,
+      "date": "2026-07-26",
+      "value": 204,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 96.87931865828095,
+      "time": 97.99660901467506,
+      "type": "harvest",
+      "date": "2026-10-13",
+      "value": 206,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 98.8088679245283,
       "type": "deposit",
       "date": "2026-07-26",
       "value": 204,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 97.13013626834385,
+      "time": 99.0596855345912,
       "type": "deposit",
       "date": "2026-12-20",
       "value": 201,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 97.27323899371073,
+      "time": 99.20278825995808,
       "type": "deposit",
       "date": "2026-10-13",
       "value": 206,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 98.00017295597488,
+      "time": 99.92972222222222,
       "type": "harvest",
       "date": "2026-07-28",
       "value": 211,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 98.20017295597488,
-      "type": "harvest",
-      "date": "2026-08-17",
-      "value": 212,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 98.40017295597488,
+      "time": 100.12972222222223,
       "type": "harvest",
-      "date": "2026-09-20",
+      "date": "2026-08-17",
       "value": 212,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 98.9702096436059,
+      "time": 100.32972222222223,
+      "type": "harvest",
+      "date": "2026-09-20",
+      "value": 212,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 100.89975890985325,
       "type": "deposit",
       "date": "2026-07-28",
       "value": 211,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 99.25572327044028,
+      "time": 101.18527253668763,
       "type": "deposit",
       "date": "2026-08-17",
       "value": 212,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 99.58417190775685,
+      "time": 101.5137211740042,
       "type": "deposit",
       "date": "2026-09-20",
       "value": 212,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 100.0552777777778,
+      "time": 101.98482704402517,
       "type": "harvest",
       "date": "2026-10-14",
       "value": 214,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 100.31861111111115,
-      "type": "harvest",
-      "date": "2026-09-21",
-      "value": 217,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 100.51861111111116,
+      "time": 102.2481603773585,
       "type": "harvest",
-      "date": "2026-09-12",
-      "value": 219,
+      "date": "2026-09-21",
+      "value": 217,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 101.2403459119497,
+      "time": 102.4481603773585,
+      "type": "harvest",
+      "date": "2026-09-12",
+      "value": 219,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 103.16989517819707,
       "type": "deposit",
       "date": "2026-10-14",
       "value": 214,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 101.48149895178202,
+      "time": 103.41104821802936,
       "type": "deposit",
       "date": "2026-09-21",
       "value": 217,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 101.53300838574428,
+      "time": 103.46255765199163,
       "type": "deposit",
       "date": "2026-09-12",
       "value": 219,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 102.09034067085956,
+      "time": 104.01988993710692,
       "type": "harvest",
       "date": "2026-08-22",
       "value": 220,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 102.73830712788265,
-      "type": "harvest",
-      "date": "2026-12-09",
-      "value": 225,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 102.93830712788265,
+      "time": 104.66785639413,
       "type": "harvest",
-      "date": "2026-10-16",
-      "value": 227,
+      "date": "2026-12-09",
+      "value": 225,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 103.04033542976941,
+      "time": 104.86785639413,
+      "type": "harvest",
+      "date": "2026-10-16",
+      "value": 227,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 104.96988469601678,
       "type": "deposit",
       "date": "2026-08-22",
       "value": 220,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 104.08115303983233,
+      "time": 106.01070230607968,
       "type": "deposit",
       "date": "2026-10-16",
       "value": 227,
       "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 104.08282494758913,
-      "type": "harvest",
-      "date": "2026-10-08",
-      "value": 229,
-      "data": {
         "ant": 1
       }
     },
     {
-      "time": 104.09511530398328,
+      "time": 106.0123742138365,
+      "type": "harvest",
+      "date": "2026-10-08",
+      "value": 229,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 106.02466457023063,
       "type": "deposit",
       "date": "2026-12-09",
       "value": 225,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 105.22531446540884,
+      "time": 107.1548637316562,
       "type": "deposit",
       "date": "2026-10-08",
       "value": 229,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 105.37232180293506,
+      "time": 107.30187106918241,
       "type": "harvest",
       "date": "2026-11-22",
       "value": 229,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 105.57232180293506,
-      "type": "harvest",
-      "date": "2026-07-17",
-      "value": 231,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 106.11646226415098,
+      "time": 107.50187106918241,
       "type": "harvest",
-      "date": "2026-07-27",
-      "value": 232,
+      "date": "2026-07-17",
+      "value": 231,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 106.43609014675057,
+      "time": 108.04601153039835,
+      "type": "harvest",
+      "date": "2026-07-27",
+      "value": 232,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 108.36563941299792,
       "type": "deposit",
       "date": "2026-07-17",
       "value": 231,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 106.74952830188684,
+      "time": 108.67907756813419,
       "type": "deposit",
       "date": "2026-11-22",
       "value": 229,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 107.10761006289312,
+      "time": 109.03715932914048,
       "type": "deposit",
       "date": "2026-07-27",
       "value": 232,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 107.77090670859545,
+      "time": 109.7004559748428,
       "type": "harvest",
       "date": "2026-10-09",
       "value": 243,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 107.97090670859545,
-      "type": "harvest",
-      "date": "2026-10-18",
-      "value": 243,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 108.17090670859545,
+      "time": 109.9004559748428,
       "type": "harvest",
-      "date": "2026-08-18",
-      "value": 244,
+      "date": "2026-10-18",
+      "value": 243,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 108.89228511530405,
+      "time": 110.1004559748428,
+      "type": "harvest",
+      "date": "2026-08-18",
+      "value": 244,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 110.8218343815514,
       "type": "deposit",
       "date": "2026-10-09",
       "value": 243,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 109.20534591194975,
+      "time": 111.1348951781971,
       "type": "deposit",
       "date": "2026-08-18",
       "value": 244,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 109.24077568134177,
+      "time": 111.17032494758912,
       "type": "deposit",
       "date": "2026-10-18",
       "value": 243,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 109.82814989517827,
+      "time": 111.75769916142562,
       "type": "harvest",
       "date": "2026-09-19",
       "value": 244,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 110.34731132075477,
-      "type": "harvest",
-      "date": "2026-10-21",
-      "value": 248,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 110.54731132075477,
+      "time": 112.27686058700212,
       "type": "harvest",
-      "date": "2026-11-30",
+      "date": "2026-10-21",
       "value": 248,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 110.86401467505249,
+      "time": 112.47686058700212,
+      "type": "harvest",
+      "date": "2026-11-30",
+      "value": 248,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 112.79356394129984,
       "type": "deposit",
       "date": "2026-09-19",
       "value": 244,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 111.55384696016776,
+      "time": 113.48339622641511,
       "type": "deposit",
       "date": "2026-10-21",
       "value": 248,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 111.86392557652,
+      "time": 113.79347484276735,
       "type": "harvest",
       "date": "2026-10-02",
       "value": 254,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 111.92487421383653,
+      "time": 113.85442348008388,
       "type": "deposit",
       "date": "2026-11-30",
       "value": 248,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 112.61816037735854,
+      "time": 114.54770964360588,
       "type": "harvest",
       "date": "2026-10-23",
       "value": 257,
       "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 112.92442872117407,
-      "type": "harvest",
-      "date": "2026-09-24",
-      "value": 259,
-      "data": {
         "ant": 1
       }
     },
     {
-      "time": 112.96383647798751,
+      "time": 114.85397798742142,
+      "type": "harvest",
+      "date": "2026-09-24",
+      "value": 259,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 114.89338574423486,
       "type": "deposit",
       "date": "2026-10-02",
       "value": 254,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 113.7824737945493,
+      "time": 115.71202306079665,
       "type": "deposit",
       "date": "2026-10-23",
       "value": 257,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 113.85569706498961,
+      "time": 115.78524633123696,
       "type": "harvest",
       "date": "2026-08-12",
       "value": 260,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 114.0239832285116,
+      "time": 115.95353249475895,
       "type": "deposit",
       "date": "2026-09-24",
       "value": 259,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 114.82567610062897,
+      "time": 116.75522536687632,
       "type": "harvest",
       "date": "2026-10-24",
       "value": 262,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 114.8475576519917,
+      "time": 116.77710691823906,
       "type": "deposit",
       "date": "2026-08-12",
       "value": 260,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 115.21531970649902,
+      "time": 117.14486897274637,
       "type": "harvest",
       "date": "2026-10-25",
       "value": 279,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 115.96887840670863,
+      "time": 117.89842767295598,
       "type": "deposit",
       "date": "2026-10-24",
       "value": 262,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 116.16841194968563,
+      "time": 118.09796121593298,
       "type": "harvest",
       "date": "2026-12-22",
       "value": 292,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 116.50665618448643,
+      "time": 118.43620545073378,
       "type": "deposit",
       "date": "2026-10-25",
       "value": 279,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 116.96914570230612,
+      "time": 118.89869496855347,
       "type": "harvest",
       "date": "2026-10-10",
       "value": 294,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 117.58926624737956,
+      "time": 119.5188155136269,
       "type": "deposit",
       "date": "2026-12-22",
       "value": 292,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 117.69941823899377,
+      "time": 119.62896750524112,
       "type": "harvest",
       "date": "2026-11-26",
       "value": 300,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 118.06941299790361,
+      "time": 119.99896226415096,
       "type": "deposit",
       "date": "2026-10-10",
       "value": 294,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 118.56592767295608,
+      "time": 120.49547693920343,
       "type": "harvest",
       "date": "2026-08-16",
       "value": 305,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 118.99218029350111,
+      "time": 120.92172955974846,
       "type": "deposit",
       "date": "2026-11-26",
       "value": 300,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 119.09114779874218,
+      "time": 121.02069706498953,
       "type": "harvest",
       "date": "2026-10-17",
       "value": 305,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 119.6425890985326,
+      "time": 121.57213836477995,
       "type": "deposit",
       "date": "2026-08-16",
       "value": 305,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 120.18422955974849,
+      "time": 122.11377882599584,
       "type": "harvest",
       "date": "2026-11-10",
       "value": 306,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 120.21288259958075,
+      "time": 122.1424318658281,
       "type": "deposit",
       "date": "2026-10-17",
       "value": 305,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 120.87721698113218,
+      "time": 122.80676624737953,
       "type": "harvest",
       "date": "2026-11-16",
       "value": 306,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 121.12621069182394,
-      "type": "harvest",
-      "date": "2026-08-19",
-      "value": 307,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 121.47627882599586,
+      "time": 123.05575995807129,
+      "type": "harvest",
+      "date": "2026-08-19",
+      "value": 307,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 123.40582809224321,
       "type": "deposit",
       "date": "2026-11-10",
       "value": 306,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 122.13953878406713,
+      "time": 124.06908805031448,
       "type": "deposit",
       "date": "2026-08-19",
       "value": 307,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 122.21184486373176,
+      "time": 124.1413941299791,
       "type": "deposit",
       "date": "2026-11-16",
       "value": 306,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 122.77530922431872,
+      "time": 124.70485849056607,
       "type": "harvest",
       "date": "2026-12-07",
       "value": 307,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 123.40353773584916,
-      "type": "harvest",
-      "date": "2026-11-02",
-      "value": 308,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 123.60353773584916,
+      "time": 125.3330870020965,
       "type": "harvest",
-      "date": "2026-10-22",
-      "value": 309,
+      "date": "2026-11-02",
+      "value": 308,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 124.17433962264157,
+      "time": 125.53308700209651,
+      "type": "harvest",
+      "date": "2026-10-22",
+      "value": 309,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 126.10388888888892,
       "type": "deposit",
       "date": "2026-12-07",
       "value": 307,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 124.69523060796655,
+      "time": 126.6247798742139,
       "type": "deposit",
       "date": "2026-11-02",
       "value": 308,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 124.78896226415104,
+      "time": 126.71851153039839,
       "type": "deposit",
       "date": "2026-10-22",
       "value": 309,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 125.4737264150944,
+      "time": 127.40327568134175,
       "type": "harvest",
       "date": "2026-12-15",
       "value": 309,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 125.97350628930828,
-      "type": "harvest",
-      "date": "2026-12-16",
-      "value": 309,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 126.17350628930828,
+      "time": 127.90305555555562,
       "type": "harvest",
-      "date": "2026-10-07",
-      "value": 320,
+      "date": "2026-12-16",
+      "value": 309,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 126.87311320754723,
+      "time": 128.1030555555556,
+      "type": "harvest",
+      "date": "2026-10-07",
+      "value": 320,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 128.80266247379458,
       "type": "deposit",
       "date": "2026-12-15",
       "value": 309,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 127.3371069182391,
+      "time": 129.26665618448644,
       "type": "deposit",
       "date": "2026-10-07",
       "value": 320,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 127.35178197065,
+      "time": 129.28133123689733,
       "type": "deposit",
       "date": "2026-12-16",
       "value": 309,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 128.0215146750525,
+      "time": 129.95106394129982,
       "type": "harvest",
       "date": "2026-10-11",
       "value": 321,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 128.48049790356404,
-      "type": "harvest",
-      "date": "2026-11-13",
-      "value": 347,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 128.68049790356403,
+      "time": 130.41004716981138,
       "type": "harvest",
-      "date": "2026-11-18",
-      "value": 349,
+      "date": "2026-11-13",
+      "value": 347,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 129.26991614255772,
+      "time": 130.61004716981137,
+      "type": "harvest",
+      "date": "2026-11-18",
+      "value": 349,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 131.19946540880505,
       "type": "deposit",
       "date": "2026-10-11",
       "value": 321,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 129.70921383647809,
+      "time": 131.63876310272542,
       "type": "deposit",
       "date": "2026-11-13",
       "value": 347,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 129.9729035639414,
+      "time": 131.90245283018874,
       "type": "deposit",
       "date": "2026-11-18",
       "value": 349,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 130.37752096436066,
+      "time": 132.307070230608,
       "type": "harvest",
       "date": "2026-11-14",
       "value": 356,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 130.79392557652002,
-      "type": "harvest",
-      "date": "2026-10-06",
-      "value": 369,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 130.99392557652,
+      "time": 132.72347484276736,
       "type": "harvest",
-      "date": "2026-08-15",
-      "value": 387,
+      "date": "2026-10-06",
+      "value": 369,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 131.5851257861636,
+      "time": 132.92347484276735,
+      "type": "harvest",
+      "date": "2026-08-15",
+      "value": 387,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 133.51467505241092,
       "type": "deposit",
       "date": "2026-11-14",
       "value": 356,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 131.92245283018877,
+      "time": 133.8520020964361,
       "type": "deposit",
       "date": "2026-08-15",
       "value": 387,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 131.97863731656196,
+      "time": 133.9081865828093,
       "type": "deposit",
       "date": "2026-10-06",
       "value": 369,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 132.73459643605878,
+      "time": 134.66414570230612,
       "type": "harvest",
       "date": "2026-11-04",
       "value": 408,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 133.06441823899382,
-      "type": "harvest",
-      "date": "2026-10-30",
-      "value": 416,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 133.2644182389938,
+      "time": 134.99396750524116,
       "type": "harvest",
-      "date": "2026-12-23",
-      "value": 420,
+      "date": "2026-10-30",
+      "value": 416,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 133.98406708595397,
+      "time": 135.19396750524115,
+      "type": "harvest",
+      "date": "2026-12-23",
+      "value": 420,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 135.9136163522013,
       "type": "deposit",
       "date": "2026-11-04",
       "value": 408,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 134.25019916142568,
+      "time": 136.17974842767302,
       "type": "deposit",
       "date": "2026-10-30",
       "value": 416,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 134.66416142557662,
+      "time": 136.59371069182396,
       "type": "deposit",
       "date": "2026-12-23",
       "value": 420,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 135.1346069182391,
+      "time": 137.06415618448642,
       "type": "harvest",
       "date": "2026-11-28",
       "value": 428,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 135.5059381551364,
-      "type": "harvest",
-      "date": "2026-11-15",
-      "value": 437,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 135.85727987421393,
+      "time": 137.43548742138373,
       "type": "harvest",
-      "date": "2026-12-04",
-      "value": 438,
+      "date": "2026-11-15",
+      "value": 437,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 136.3851467505242,
+      "time": 137.7868291404613,
+      "type": "harvest",
+      "date": "2026-12-04",
+      "value": 438,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 138.31469601677153,
       "type": "deposit",
       "date": "2026-11-28",
       "value": 428,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 136.8616771488471,
+      "time": 138.79122641509443,
       "type": "deposit",
       "date": "2026-11-15",
       "value": 437,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 137.15039832285123,
+      "time": 139.0799475890986,
       "type": "deposit",
       "date": "2026-12-04",
       "value": 438,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 137.44981656184495,
+      "time": 139.3793658280923,
       "type": "harvest",
       "date": "2026-10-31",
       "value": 460,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 137.99074947589114,
-      "type": "harvest",
-      "date": "2026-11-21",
-      "value": 460,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 138.27840146750532,
+      "time": 139.92029874213847,
       "type": "harvest",
-      "date": "2026-10-28",
-      "value": 473,
+      "date": "2026-11-21",
+      "value": 460,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 138.6144863731657,
+      "time": 140.20795073375268,
+      "type": "harvest",
+      "date": "2026-10-28",
+      "value": 473,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 140.54403563941304,
       "type": "deposit",
       "date": "2026-10-31",
       "value": 460,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 139.21982180293517,
+      "time": 141.1493710691825,
       "type": "deposit",
       "date": "2026-11-21",
       "value": 460,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 139.5064046121594,
+      "time": 141.43595387840676,
       "type": "deposit",
       "date": "2026-10-28",
       "value": 473,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 139.50670335429777,
+      "time": 141.43625262054513,
       "type": "harvest",
       "date": "2026-08-20",
       "value": 478,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 140.09057127882616,
-      "type": "harvest",
-      "date": "2026-08-13",
-      "value": 480,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 140.49892033542983,
+      "time": 142.0201205450735,
+      "type": "harvest",
+      "date": "2026-08-13",
+      "value": 480,
+      "data": {
+        "ant": 0
+      }
+    },
+    {
+      "time": 142.4284696016772,
       "type": "deposit",
       "date": "2026-08-20",
       "value": 478,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 140.76250000000007,
+      "time": 142.69204926624744,
       "type": "harvest",
       "date": "2026-11-23",
       "value": 485,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 141.06132075471714,
+      "time": 142.99087002096448,
       "type": "deposit",
       "date": "2026-08-13",
       "value": 480,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 141.6058123689728,
+      "time": 143.53536163522017,
       "type": "harvest",
       "date": "2026-10-29",
       "value": 508,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 142.11859538784074,
+      "time": 144.0481446540881,
       "type": "deposit",
       "date": "2026-11-23",
       "value": 485,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 142.2963050314467,
+      "time": 144.22585429769404,
       "type": "harvest",
       "date": "2026-11-24",
       "value": 515,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 142.81270440251578,
+      "time": 144.74225366876314,
       "type": "deposit",
       "date": "2026-10-29",
       "value": 508,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 143.33211215932923,
+      "time": 145.2616614255766,
       "type": "harvest",
       "date": "2026-11-17",
       "value": 523,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 143.63128930817626,
+      "time": 145.5608385744236,
       "type": "deposit",
       "date": "2026-11-24",
       "value": 515,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 144.06915618448645,
+      "time": 145.9987054507338,
       "type": "harvest",
       "date": "2026-12-01",
       "value": 523,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 144.6456289308177,
+      "time": 146.57517819706507,
       "type": "deposit",
       "date": "2026-11-17",
       "value": 523,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 144.95143081761023,
+      "time": 146.88098008385757,
       "type": "harvest",
       "date": "2026-12-06",
       "value": 529,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 145.4256079664571,
+      "time": 147.35515723270447,
       "type": "deposit",
       "date": "2026-12-01",
       "value": 523,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 145.75287735849068,
+      "time": 147.68242662473804,
       "type": "harvest",
       "date": "2026-11-06",
       "value": 538,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 146.3715723270442,
+      "time": 148.30112159329153,
       "type": "deposit",
       "date": "2026-12-06",
       "value": 529,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 146.6598794549267,
+      "time": 148.58942872117407,
       "type": "harvest",
       "date": "2026-11-08",
       "value": 542,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 146.96012578616364,
+      "time": 148.889675052411,
       "type": "deposit",
       "date": "2026-11-06",
       "value": 538,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 147.54286687631046,
+      "time": 149.4724161425578,
       "type": "harvest",
       "date": "2026-11-19",
       "value": 558,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 147.9941509433963,
+      "time": 149.92370020964367,
       "type": "deposit",
       "date": "2026-11-08",
       "value": 542,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 148.08848532494773,
+      "time": 150.0180345911951,
       "type": "harvest",
       "date": "2026-11-05",
       "value": 579,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 148.8141614255767,
+      "time": 150.74371069182405,
       "type": "deposit",
       "date": "2026-11-19",
       "value": 558,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 149.20802410901476,
+      "time": 151.13757337526212,
       "type": "harvest",
       "date": "2026-11-25",
       "value": 581,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 149.3168448637318,
+      "time": 151.24639412997917,
       "type": "deposit",
       "date": "2026-11-05",
       "value": 579,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 150.0273218029352,
+      "time": 151.95687106918254,
       "type": "harvest",
       "date": "2026-11-09",
       "value": 586,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 150.46702830188696,
-      "type": "harvest",
-      "date": "2026-11-20",
-      "value": 600,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 150.5218972746332,
+      "time": 152.39657756813432,
+      "type": "harvest",
+      "date": "2026-11-20",
+      "value": 600,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 152.45144654088057,
       "type": "deposit",
       "date": "2026-11-25",
       "value": 581,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 151.3404821802937,
+      "time": 153.27003144654103,
       "type": "deposit",
       "date": "2026-11-09",
       "value": 586,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 151.67172431865836,
+      "time": 153.60127358490573,
       "type": "harvest",
       "date": "2026-11-12",
       "value": 618,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 151.7172117400421,
+      "time": 153.64676100628947,
       "type": "deposit",
       "date": "2026-11-20",
       "value": 600,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 152.5124895178199,
+      "time": 154.44203878406722,
       "type": "harvest",
       "date": "2026-12-05",
       "value": 622,
       "data": {
-        "ant": 2
-      }
-    },
-    {
-      "time": 152.80334905660396,
-      "type": "harvest",
-      "date": "2026-11-07",
-      "value": 648,
-      "data": {
         "ant": 0
       }
     },
     {
-      "time": 152.92155136268352,
+      "time": 154.73289832285133,
+      "type": "harvest",
+      "date": "2026-11-07",
+      "value": 648,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 154.85110062893088,
       "type": "deposit",
       "date": "2026-11-12",
       "value": 618,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 153.78449685534608,
+      "time": 155.7140461215934,
       "type": "deposit",
       "date": "2026-12-05",
       "value": 622,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 153.98948637316582,
+      "time": 155.91903563941318,
       "type": "deposit",
       "date": "2026-11-07",
       "value": 648,
       "data": {
-        "ant": 0
+        "ant": 1
       }
     },
     {
-      "time": 154.15689203354307,
+      "time": 156.08644129979044,
       "type": "harvest",
       "date": "2026-12-02",
       "value": 759,
       "data": {
-        "ant": 1
-      }
-    },
-    {
-      "time": 154.9990828092245,
-      "type": "harvest",
-      "date": "2026-12-11",
-      "value": 793,
-      "data": {
         "ant": 2
       }
     },
     {
-      "time": 155.33109538784086,
+      "time": 156.92863207547182,
       "type": "harvest",
-      "date": "2026-12-13",
+      "date": "2026-12-11",
       "value": 793,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 155.49223270440262,
+      "time": 157.26064465408822,
+      "type": "harvest",
+      "date": "2026-12-13",
+      "value": 793,
+      "data": {
+        "ant": 1
+      }
+    },
+    {
+      "time": 157.42178197065,
       "type": "deposit",
       "date": "2026-12-02",
       "value": 759,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     },
     {
-      "time": 156.3136687631029,
+      "time": 158.24321802935023,
       "type": "deposit",
       "date": "2026-12-11",
       "value": 793,
       "data": {
-        "ant": 2
+        "ant": 0
       }
     },
     {
-      "time": 156.7727044025159,
+      "time": 158.70225366876326,
       "type": "deposit",
       "date": "2026-12-13",
       "value": 793,
       "data": {
-        "ant": 0
-      }
-    },
-    {
-      "time": 156.81273060796656,
-      "type": "harvest",
-      "date": "2026-12-14",
-      "value": 810,
-      "data": {
         "ant": 1
       }
     },
     {
-      "time": 157.48460691823917,
+      "time": 158.74227987421392,
       "type": "harvest",
-      "date": "2026-11-11",
-      "value": 829,
+      "date": "2026-12-14",
+      "value": 810,
       "data": {
         "ant": 2
       }
     },
     {
-      "time": 157.9661792452832,
+      "time": 159.4141561844865,
       "type": "harvest",
-      "date": "2026-12-12",
-      "value": 865,
+      "date": "2026-11-11",
+      "value": 829,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 158.23322851153048,
-      "type": "deposit",
-      "date": "2026-12-14",
-      "value": 810,
+      "time": 159.89572851153056,
+      "type": "harvest",
+      "date": "2026-12-12",
+      "value": 865,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 158.75554507337543,
+      "time": 160.16277777777785,
       "type": "deposit",
-      "date": "2026-11-11",
-      "value": 829,
+      "date": "2026-12-14",
+      "value": 810,
       "data": {
         "ant": 2
       }
     },
     {
-      "time": 159.2596540880505,
+      "time": 160.68509433962276,
       "type": "deposit",
-      "date": "2026-12-12",
-      "value": 865,
+      "date": "2026-11-11",
+      "value": 829,
       "data": {
         "ant": 0
       }
     },
     {
-      "time": 159.44745807127893,
-      "type": "harvest",
-      "date": "2026-12-03",
-      "value": 876,
+      "time": 161.18920335429786,
+      "type": "deposit",
+      "date": "2026-12-12",
+      "value": 865,
       "data": {
         "ant": 1
       }
     },
     {
-      "time": 160.76168763102737,
+      "time": 161.3770073375263,
+      "type": "harvest",
+      "date": "2026-12-03",
+      "value": 876,
+      "data": {
+        "ant": 2
+      }
+    },
+    {
+      "time": 162.69123689727473,
       "type": "deposit",
       "date": "2026-12-03",
       "value": 876,
       "data": {
-        "ant": 1
+        "ant": 2
       }
     }
   ]
