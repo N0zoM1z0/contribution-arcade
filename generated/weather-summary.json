@@ -377,7 +377,7 @@
     {
       "time": 27.72,
       "type": "sunny",
-      "value": 888,
+      "value": 887,
       "data": {
         "column": 36,
         "record": false,
@@ -537,11 +537,11 @@
     {
       "time": 39.239999999999995,
       "type": "sunny",
-      "value": 587,
+      "value": 722,
       "data": {
         "column": 52,
         "record": false,
-        "streak": 172
+        "streak": 173
       }
     }
   ]

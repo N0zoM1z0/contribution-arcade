@@ -4,7 +4,7 @@
   "duration": 35.04,
   "metrics": {
     "beats": 53,
-    "notes": 213,
+    "notes": 214,
     "rests": 11,
     "audio": "silent visual score"
   },
@@ -750,7 +750,7 @@
     {
       "time": 22.68,
       "type": "beat",
-      "value": 888,
+      "value": 887,
       "data": {
         "pitch": 7,
         "notes": [
@@ -768,7 +768,7 @@
           },
           {
             "date": "2026-09-09",
-            "count": 103
+            "count": 102
           },
           {
             "date": "2026-09-10",
@@ -1358,7 +1358,7 @@
     {
       "time": 31.959999999999997,
       "type": "beat",
-      "value": 587,
+      "value": 722,
       "data": {
         "pitch": 7,
         "notes": [
@@ -1380,7 +1380,11 @@
           },
           {
             "date": "2026-12-31",
-            "count": 64
+            "count": 120
+          },
+          {
+            "date": "2027-01-01",
+            "count": 79
           }
         ]
       }
